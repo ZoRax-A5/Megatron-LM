@@ -1,0 +1,21 @@
+{
+  "source": "unprofiled 50-step performance run log event records for Cdispatch and Cserial-dispatch",
+  "observations": 4000,
+  "checkpoint_instances": "layer 1 FC1, one selected instance per step and rank; includes warmup and steady steps",
+  "saved_tensor_bytes": {
+    "median": 22968832,
+    "p95": 27246592,
+    "min": 19172352,
+    "max": 28475392
+  },
+  "cached_output_bytes": {
+    "median": 16697344,
+    "p95": 20119552
+  },
+  "cache_lifetime_seconds": {
+    "median": 0.0506456233561039,
+    "p95": 0.07664947211742401,
+    "max": 1.0117376372218132
+  },
+  "limits": "Saved-tensor byte totals describe the graph cache payload. No matched C0 peak allocated/reserved comparison was collected, so these values do not establish a net training peak-memory reduction or extra peak allocation."
+}

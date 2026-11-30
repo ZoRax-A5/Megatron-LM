@@ -1,0 +1,341 @@
+{
+  "unprofiled_run": {
+    "samples": 40,
+    "wall_ms": {
+      "n": 40,
+      "mean": 1.16947195,
+      "sd": 0.21734021282748134,
+      "median": 1.1073085,
+      "min": 1.071966,
+      "max": 2.352745
+    },
+    "thread_cpu_ms": {
+      "n": 40,
+      "mean": 1.1678499,
+      "sd": 0.2158581219527403,
+      "median": 1.1047595000000001,
+      "min": 1.071964,
+      "max": 2.340741
+    },
+    "estimated_off_cpu_ms": {
+      "n": 40,
+      "mean": 0.001630675,
+      "sd": 0.0030904064323819436,
+      "median": 0.0004965,
+      "min": 0.0,
+      "max": 0.012816
+    },
+    "python_frame_self_cpu_ms": {
+      "n": 0,
+      "mean": null,
+      "sd": 0.0,
+      "median": null,
+      "min": null,
+      "max": null
+    },
+    "c_frame_self_cpu_ms": {
+      "n": 0,
+      "mean": null,
+      "sd": 0.0,
+      "median": null,
+      "min": null,
+      "max": null
+    }
+  },
+  "unprofiled_all_steps": {
+    "samples": 80,
+    "wall_ms": {
+      "n": 80,
+      "mean": 1.3446618125,
+      "sd": 0.4838141448732878,
+      "median": 1.1420935,
+      "min": 1.071966,
+      "max": 4.284063
+    },
+    "thread_cpu_ms": {
+      "n": 80,
+      "mean": 1.3077194,
+      "sd": 0.4065681824315712,
+      "median": 1.135599,
+      "min": 1.071964,
+      "max": 4.03989
+    },
+    "estimated_off_cpu_ms": {
+      "n": 80,
+      "mean": 0.036946725,
+      "sd": 0.1413062606596736,
+      "median": 0.000562,
+      "min": 0.0,
+      "max": 0.966955
+    },
+    "python_frame_self_cpu_ms": {
+      "n": 0,
+      "mean": null,
+      "sd": 0.0,
+      "median": null,
+      "min": null,
+      "max": null
+    },
+    "c_frame_self_cpu_ms": {
+      "n": 0,
+      "mean": null,
+      "sd": 0.0,
+      "median": null,
+      "min": null,
+      "max": null
+    }
+  },
+  "steady_step_ids": [
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "profiled_diagnostic": {
+    "samples": 24,
+    "wall_ms": {
+      "n": 24,
+      "mean": 5.8250145,
+      "sd": 0.9683748146653619,
+      "median": 5.4426855,
+      "min": 5.086239,
+      "max": 7.885944
+    },
+    "thread_cpu_ms": {
+      "n": 24,
+      "mean": 5.7885760416666665,
+      "sd": 0.9728956735930777,
+      "median": 5.4195215,
+      "min": 5.085625,
+      "max": 7.885471
+    },
+    "estimated_off_cpu_ms": {
+      "n": 24,
+      "mean": 0.03643845833333333,
+      "sd": 0.08149152468760927,
+      "median": 0.005967999999999999,
+      "min": 0.000473,
+      "max": 0.286097
+    },
+    "python_frame_self_cpu_ms": {
+      "n": 24,
+      "mean": 3.5052931666666667,
+      "sd": 0.5055362222455666,
+      "median": 3.3515430000000004,
+      "min": 3.223647,
+      "max": 5.134246
+    },
+    "c_frame_self_cpu_ms": {
+      "n": 24,
+      "mean": 1.8143721666666668,
+      "sd": 0.25836422755156885,
+      "median": 1.6485875,
+      "min": 1.592823,
+      "max": 2.468408
+    }
+  },
+  "profiled_diagnostic_caveat": "cProfile instrumentation itself substantially perturbs this Python-heavy path; use stacks qualitatively, not its durations as an unprofiled estimate.",
+  "profiled_top_self_functions": [
+    {
+      "file": "/usr/local/lib/python3.12/dist-packages/torch/cuda/memory.py",
+      "line": 314,
+      "function": "_recurse_add_to_result",
+      "calls": 966,
+      "self_cpu_ms": 3.3511780000000004,
+      "cumulative_cpu_ms": 4.6967680000000005
+    },
+    {
+      "file": "/usr/local/lib/python3.12/dist-packages/torch/cuda/memory.py",
+      "line": 314,
+      "function": "_recurse_add_to_result",
+      "calls": 966,
+      "self_cpu_ms": 3.3444010000000004,
+      "cumulative_cpu_ms": 4.677398
+    },
+    {
+      "file": "/usr/local/lib/python3.12/dist-packages/torch/cuda/memory.py",
+      "line": 314,
+      "function": "_recurse_add_to_result",
+      "calls": 966,
+      "self_cpu_ms": 2.230945,
+      "cumulative_cpu_ms": 3.1005220000000002
+    },
+    {
+      "file": "/usr/local/lib/python3.12/dist-packages/torch/cuda/memory.py",
+      "line": 314,
+      "function": "_recurse_add_to_result",
+      "calls": 966,
+      "self_cpu_ms": 2.2215200000000004,
+      "cumulative_cpu_ms": 3.080759
+    },
+    {
+      "file": "/usr/local/lib/python3.12/dist-packages/torch/cuda/memory.py",
+      "line": 314,
+      "function": "_recurse_add_to_result",
+      "calls": 966,
+      "self_cpu_ms": 2.220448,
+      "cumulative_cpu_ms": 3.0637100000000004
+    },
+    {
+      "file": "/usr/local/lib/python3.12/dist-packages/torch/cuda/memory.py",
+      "line": 314,
+      "function": "_recurse_add_to_result",
+      "calls": 966,
+      "self_cpu_ms": 2.1875410000000004,
+      "cumulative_cpu_ms": 3.0339810000000003
+    },
+    {
+      "file": "/usr/local/lib/python3.12/dist-packages/torch/cuda/memory.py",
+      "line": 314,
+      "function": "_recurse_add_to_result",
+      "calls": 966,
+      "self_cpu_ms": 2.176299,
+      "cumulative_cpu_ms": 3.0162430000000002
+    },
+    {
+      "file": "/usr/local/lib/python3.12/dist-packages/torch/cuda/memory.py",
+      "line": 314,
+      "function": "_recurse_add_to_result",
+      "calls": 966,
+      "self_cpu_ms": 2.1749490000000002,
+      "cumulative_cpu_ms": 3.0251560000000004
+    },
+    {
+      "file": "/usr/local/lib/python3.12/dist-packages/torch/cuda/memory.py",
+      "line": 314,
+      "function": "_recurse_add_to_result",
+      "calls": 966,
+      "self_cpu_ms": 2.1729040000000004,
+      "cumulative_cpu_ms": 3.017478
+    },
+    {
+      "file": "/usr/local/lib/python3.12/dist-packages/torch/cuda/memory.py",
+      "line": 314,
+      "function": "_recurse_add_to_result",
+      "calls": 966,
+      "self_cpu_ms": 2.1673690000000003,
+      "cumulative_cpu_ms": 3.1033890000000004
+    },
+    {
+      "file": "/usr/local/lib/python3.12/dist-packages/torch/cuda/memory.py",
+      "line": 314,
+      "function": "_recurse_add_to_result",
+      "calls": 966,
+      "self_cpu_ms": 2.166972,
+      "cumulative_cpu_ms": 3.015765
+    },
+    {
+      "file": "/usr/local/lib/python3.12/dist-packages/torch/cuda/memory.py",
+      "line": 314,
+      "function": "_recurse_add_to_result",
+      "calls": 966,
+      "self_cpu_ms": 2.1611110000000004,
+      "cumulative_cpu_ms": 3.0068710000000003
+    },
+    {
+      "file": "/usr/local/lib/python3.12/dist-packages/torch/cuda/memory.py",
+      "line": 314,
+      "function": "_recurse_add_to_result",
+      "calls": 966,
+      "self_cpu_ms": 2.157951,
+      "cumulative_cpu_ms": 3.004919
+    },
+    {
+      "file": "/usr/local/lib/python3.12/dist-packages/torch/cuda/memory.py",
+      "line": 314,
+      "function": "_recurse_add_to_result",
+      "calls": 966,
+      "self_cpu_ms": 2.14454,
+      "cumulative_cpu_ms": 2.9934640000000003
+    },
+    {
+      "file": "/usr/local/lib/python3.12/dist-packages/torch/cuda/memory.py",
+      "line": 314,
+      "function": "_recurse_add_to_result",
+      "calls": 966,
+      "self_cpu_ms": 2.141159,
+      "cumulative_cpu_ms": 2.97521
+    },
+    {
+      "file": "/usr/local/lib/python3.12/dist-packages/torch/cuda/memory.py",
+      "line": 314,
+      "function": "_recurse_add_to_result",
+      "calls": 966,
+      "self_cpu_ms": 2.1409890000000003,
+      "cumulative_cpu_ms": 2.984783
+    },
+    {
+      "file": "/usr/local/lib/python3.12/dist-packages/torch/cuda/memory.py",
+      "line": 314,
+      "function": "_recurse_add_to_result",
+      "calls": 966,
+      "self_cpu_ms": 2.128334,
+      "cumulative_cpu_ms": 2.9665990000000004
+    },
+    {
+      "file": "/usr/local/lib/python3.12/dist-packages/torch/cuda/memory.py",
+      "line": 314,
+      "function": "_recurse_add_to_result",
+      "calls": 966,
+      "self_cpu_ms": 1.9834550000000002,
+      "cumulative_cpu_ms": 2.820929
+    },
+    {
+      "file": "/usr/local/lib/python3.12/dist-packages/torch/cuda/memory.py",
+      "line": 314,
+      "function": "_recurse_add_to_result",
+      "calls": 966,
+      "self_cpu_ms": 1.9366160000000001,
+      "cumulative_cpu_ms": 2.7745200000000003
+    },
+    {
+      "file": "/usr/local/lib/python3.12/dist-packages/torch/cuda/memory.py",
+      "line": 314,
+      "function": "_recurse_add_to_result",
+      "calls": 966,
+      "self_cpu_ms": 1.9323710000000003,
+      "cumulative_cpu_ms": 2.7716730000000003
+    },
+    {
+      "file": "/usr/local/lib/python3.12/dist-packages/torch/cuda/memory.py",
+      "line": 314,
+      "function": "_recurse_add_to_result",
+      "calls": 966,
+      "self_cpu_ms": 1.9298710000000001,
+      "cumulative_cpu_ms": 2.773499
+    },
+    {
+      "file": "/usr/local/lib/python3.12/dist-packages/torch/cuda/memory.py",
+      "line": 314,
+      "function": "_recurse_add_to_result",
+      "calls": 966,
+      "self_cpu_ms": 1.9244180000000002,
+      "cumulative_cpu_ms": 2.7599020000000003
+    },
+    {
+      "file": "/usr/local/lib/python3.12/dist-packages/torch/cuda/memory.py",
+      "line": 314,
+      "function": "_recurse_add_to_result",
+      "calls": 966,
+      "self_cpu_ms": 1.913448,
+      "cumulative_cpu_ms": 2.7394920000000003
+    },
+    {
+      "file": "/usr/local/lib/python3.12/dist-packages/torch/cuda/memory.py",
+      "line": 314,
+      "function": "_recurse_add_to_result",
+      "calls": 966,
+      "self_cpu_ms": 1.907728,
+      "cumulative_cpu_ms": 2.7316100000000003
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method builtins.isinstance>",
+      "calls": 1079,
+      "self_cpu_ms": 0.669924,
+      "cumulative_cpu_ms": 0.6811
+    }
+  ]
+}

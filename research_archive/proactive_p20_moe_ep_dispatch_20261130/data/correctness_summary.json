@@ -1,0 +1,42 @@
+{
+  "comparison": "same deterministic EP8 C0 run versus the listed P20 mode, after the first update; full tensor element comparison on every rank",
+  "tolerance": "violation iff absdiff > 1e-5 + 1e-2 * abs(reference)",
+  "variants": {
+    "Cdispatch": {
+      "ranks": 8,
+      "initial_elements": 327807872,
+      "observed_elements": 868106248,
+      "different_elements": 0,
+      "tolerance_violations": 0,
+      "proactive_cache_instances_consumed_and_released": 24
+    },
+    "Cserial-dispatch": {
+      "ranks": 8,
+      "initial_elements": 327807872,
+      "observed_elements": 868106248,
+      "different_elements": 0,
+      "tolerance_violations": 0,
+      "proactive_cache_instances_consumed_and_released": 24
+    },
+    "Cdispatch-noop": {
+      "ranks": 8,
+      "initial_elements": 327807872,
+      "observed_elements": 868106248,
+      "different_elements": 0,
+      "tolerance_violations": 0,
+      "proactive_cache_instances_consumed_and_released": 24
+    }
+  },
+  "complete_tensor_sections": [
+    "input",
+    "output",
+    "loss",
+    "router results",
+    "expert input gradients",
+    "effective gradients",
+    "optimizer state",
+    "updated parameters",
+    "RNG state"
+  ],
+  "lifecycle": "24 target checkpoint instances over the 3-step correctness run; exactly one prefetch and one consumption for active Replay modes; released after consumption. Per-step live-checkpoint assertions passed in subsequent 50-step performance and NSYS runs."
+}

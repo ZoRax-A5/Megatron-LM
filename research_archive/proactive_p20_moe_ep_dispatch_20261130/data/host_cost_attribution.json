@@ -1,0 +1,34 @@
+{
+  "normal_performance_measurements": {
+    "Cdispatch": {
+      "independent_runs": 5,
+      "rank_step_samples": 1200,
+      "prefetch_wall_median_ms": 1.1468215,
+      "prefetch_thread_cpu_median_ms": 1.14596,
+      "estimated_off_cpu_median_ms": 0.000508
+    },
+    "Cserial-dispatch": {
+      "independent_runs": 5,
+      "rank_step_samples": 1200,
+      "prefetch_wall_median_ms": 1.1421075,
+      "prefetch_thread_cpu_median_ms": 1.140449,
+      "estimated_off_cpu_median_ms": 0.000528
+    },
+    "interpretation": "The main host thread was active for nearly the full measured wall interval. wall minus thread_cpu is not a pure synchronization metric; it also includes scheduling and clock noise."
+  },
+  "nsys_runtime_api_attribution": {
+    "independent_traces_per_mode": 3,
+    "Cdispatch_prefetch_nvtx_wall_median_ms_mean_across_traces": 1.2069,
+    "Cdispatch_runtime_api_duration_sum_median_ms_mean_across_traces": 0.0461,
+    "Cserial_dispatch_prefetch_nvtx_wall_median_ms_mean_across_traces": 1.1969,
+    "Cserial_dispatch_runtime_api_duration_sum_median_ms_mean_across_traces": 0.0465,
+    "largest_runtime_api_categories_per_prefetch_mean_ms": {
+      "cudaLaunchKernel": 0.0232,
+      "cudaEventRecord": 0.0130,
+      "cudaEventCreateWithFlags": 0.0050,
+      "cudaStreamIsCapturing": 0.0034,
+      "cudaStreamWaitEvent": 0.0020
+    }
+  },
+  "unresolved": "Python self-time versus Autograd, TE/PyTorch C++ work is not separated. Runtime API time is nested within prefetch wall and must not be added to it. cProfile duration was heavily perturbed and is only qualitative."
+}

@@ -1,0 +1,245 @@
+{
+  "trace": "/mnt/si002365wekc/zwx/code/recom/qwen3_bench/results/p20_20261130/nsys_dispatch/layer1_Cserial-dispatch_r1/trace.sqlite",
+  "event_count": 480,
+  "rank_steps": 80,
+  "steps": [
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+  ],
+  "kind_counts": {
+    "DISPATCH_METADATA_GATHER": 80,
+    "DISPATCH_A2A_token_payload": 80,
+    "DISPATCH_A2A_routing_probabilities": 80,
+    "PREFETCH": 80,
+    "DISPATCH_POSTPROCESS": 80,
+    "EXPERT_FC1_ENTRY": 80
+  },
+  "phase_host_medians_ms": {
+    "DISPATCH_A2A_routing_probabilities": 0.1532285,
+    "DISPATCH_A2A_token_payload": 0.190307,
+    "DISPATCH_METADATA_GATHER": 0.14558300000000002,
+    "DISPATCH_POSTPROCESS": 0.004103,
+    "EXPERT_FC1_ENTRY": 0.6090504999999999,
+    "PREFETCH": 1.1905540000000001
+  },
+  "rank_skew_by_step": [
+    {
+      "step": 20,
+      "collective": "DISPATCH_METADATA_GATHER",
+      "ranks": 8,
+      "kernel_start_skew_ms": 3.326279,
+      "kernel_completion_skew_ms": 0.000618
+    },
+    {
+      "step": 20,
+      "collective": "DISPATCH_A2A_token_payload",
+      "ranks": 8,
+      "kernel_start_skew_ms": 1.131868,
+      "kernel_completion_skew_ms": 0.04415
+    },
+    {
+      "step": 20,
+      "collective": "DISPATCH_A2A_routing_probabilities",
+      "ranks": 8,
+      "kernel_start_skew_ms": 0.184271,
+      "kernel_completion_skew_ms": 0.000956
+    },
+    {
+      "step": 21,
+      "collective": "DISPATCH_METADATA_GATHER",
+      "ranks": 8,
+      "kernel_start_skew_ms": 0.578366,
+      "kernel_completion_skew_ms": 0.000395
+    },
+    {
+      "step": 21,
+      "collective": "DISPATCH_A2A_token_payload",
+      "ranks": 8,
+      "kernel_start_skew_ms": 0.581149,
+      "kernel_completion_skew_ms": 0.013171
+    },
+    {
+      "step": 21,
+      "collective": "DISPATCH_A2A_routing_probabilities",
+      "ranks": 8,
+      "kernel_start_skew_ms": 0.235748,
+      "kernel_completion_skew_ms": 0.001228
+    },
+    {
+      "step": 22,
+      "collective": "DISPATCH_METADATA_GATHER",
+      "ranks": 8,
+      "kernel_start_skew_ms": 1.686518,
+      "kernel_completion_skew_ms": 0.000787
+    },
+    {
+      "step": 22,
+      "collective": "DISPATCH_A2A_token_payload",
+      "ranks": 8,
+      "kernel_start_skew_ms": 0.897726,
+      "kernel_completion_skew_ms": 0.01764
+    },
+    {
+      "step": 22,
+      "collective": "DISPATCH_A2A_routing_probabilities",
+      "ranks": 8,
+      "kernel_start_skew_ms": 0.220854,
+      "kernel_completion_skew_ms": 0.000447
+    },
+    {
+      "step": 23,
+      "collective": "DISPATCH_METADATA_GATHER",
+      "ranks": 8,
+      "kernel_start_skew_ms": 5.447456,
+      "kernel_completion_skew_ms": 0.001226
+    },
+    {
+      "step": 23,
+      "collective": "DISPATCH_A2A_token_payload",
+      "ranks": 8,
+      "kernel_start_skew_ms": 1.50676,
+      "kernel_completion_skew_ms": 0.061132
+    },
+    {
+      "step": 23,
+      "collective": "DISPATCH_A2A_routing_probabilities",
+      "ranks": 8,
+      "kernel_start_skew_ms": 0.226398,
+      "kernel_completion_skew_ms": 0.000691
+    },
+    {
+      "step": 24,
+      "collective": "DISPATCH_METADATA_GATHER",
+      "ranks": 8,
+      "kernel_start_skew_ms": 3.438873,
+      "kernel_completion_skew_ms": 0.000902
+    },
+    {
+      "step": 24,
+      "collective": "DISPATCH_A2A_token_payload",
+      "ranks": 8,
+      "kernel_start_skew_ms": 1.156765,
+      "kernel_completion_skew_ms": 0.018925
+    },
+    {
+      "step": 24,
+      "collective": "DISPATCH_A2A_routing_probabilities",
+      "ranks": 8,
+      "kernel_start_skew_ms": 0.245307,
+      "kernel_completion_skew_ms": 0.001108
+    },
+    {
+      "step": 25,
+      "collective": "DISPATCH_METADATA_GATHER",
+      "ranks": 8,
+      "kernel_start_skew_ms": 0.759215,
+      "kernel_completion_skew_ms": 0.000992
+    },
+    {
+      "step": 25,
+      "collective": "DISPATCH_A2A_token_payload",
+      "ranks": 8,
+      "kernel_start_skew_ms": 0.690642,
+      "kernel_completion_skew_ms": 0.01388
+    },
+    {
+      "step": 25,
+      "collective": "DISPATCH_A2A_routing_probabilities",
+      "ranks": 8,
+      "kernel_start_skew_ms": 0.106765,
+      "kernel_completion_skew_ms": 0.001613
+    },
+    {
+      "step": 26,
+      "collective": "DISPATCH_METADATA_GATHER",
+      "ranks": 8,
+      "kernel_start_skew_ms": 1.42074,
+      "kernel_completion_skew_ms": 0.001225
+    },
+    {
+      "step": 26,
+      "collective": "DISPATCH_A2A_token_payload",
+      "ranks": 8,
+      "kernel_start_skew_ms": 0.722119,
+      "kernel_completion_skew_ms": 0.028852
+    },
+    {
+      "step": 26,
+      "collective": "DISPATCH_A2A_routing_probabilities",
+      "ranks": 8,
+      "kernel_start_skew_ms": 0.159467,
+      "kernel_completion_skew_ms": 0.000834
+    },
+    {
+      "step": 27,
+      "collective": "DISPATCH_METADATA_GATHER",
+      "ranks": 8,
+      "kernel_start_skew_ms": 2.664357,
+      "kernel_completion_skew_ms": 0.001195
+    },
+    {
+      "step": 27,
+      "collective": "DISPATCH_A2A_token_payload",
+      "ranks": 8,
+      "kernel_start_skew_ms": 0.706272,
+      "kernel_completion_skew_ms": 0.012003
+    },
+    {
+      "step": 27,
+      "collective": "DISPATCH_A2A_routing_probabilities",
+      "ranks": 8,
+      "kernel_start_skew_ms": 0.134702,
+      "kernel_completion_skew_ms": 0.001243
+    },
+    {
+      "step": 28,
+      "collective": "DISPATCH_METADATA_GATHER",
+      "ranks": 8,
+      "kernel_start_skew_ms": 2.592571,
+      "kernel_completion_skew_ms": 0.001018
+    },
+    {
+      "step": 28,
+      "collective": "DISPATCH_A2A_token_payload",
+      "ranks": 8,
+      "kernel_start_skew_ms": 0.90749,
+      "kernel_completion_skew_ms": 0.028899
+    },
+    {
+      "step": 28,
+      "collective": "DISPATCH_A2A_routing_probabilities",
+      "ranks": 8,
+      "kernel_start_skew_ms": 0.188022,
+      "kernel_completion_skew_ms": 0.001428
+    },
+    {
+      "step": 29,
+      "collective": "DISPATCH_METADATA_GATHER",
+      "ranks": 8,
+      "kernel_start_skew_ms": 2.551181,
+      "kernel_completion_skew_ms": 0.000476
+    },
+    {
+      "step": 29,
+      "collective": "DISPATCH_A2A_token_payload",
+      "ranks": 8,
+      "kernel_start_skew_ms": 0.740013,
+      "kernel_completion_skew_ms": 0.017201
+    },
+    {
+      "step": 29,
+      "collective": "DISPATCH_A2A_routing_probabilities",
+      "ranks": 8,
+      "kernel_start_skew_ms": 0.110146,
+      "kernel_completion_skew_ms": 0.000923
+    }
+  ]
+}

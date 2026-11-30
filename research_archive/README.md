@@ -44,3 +44,9 @@
 ## P19：EP8 Combine × FC1 关键路径与资源竞争归因
 
 [P19 实验报告](proactive_p19_moe_ep_20261130/EXPERIMENT_REPORT.md) 审计并更正了 P18 的运行时并行组：Dense DP=8、Expert DP=1、每 rank 4 micro-batch；N=3 实际包含 layers 1/2/3 FC1（含目标 layer 3 FC1）。五组同 Replay Stream 配对没有稳定整步差异。12 条独立稳态 NSYS trace 均识别出真实并发；N=3 的 Kernel 交叠主要来自 layer 1，目标 layer 3 FC1 未交叠。Combine 后首个消费者约在 Replay 与 NCCL 都结束 0.59 ms 后启动，串行控制也有相似余量；NCCL residency 差异符号不稳定。新异步时机实验因跨线程 RNG 竞争导致 8-rank 张量差异而停止。P19 **PARTIAL**，P20 Combine 调度器 **NO-GO**；建议后续窄范围重审 Dispatch 依赖与消费者。
+
+## P20：EP8 Forward Dispatch × FC1 Replay
+
+[P20 实验报告](proactive_p20_moe_ep_dispatch_20261130/EXPERIMENT_REPORT.md) 在完整 8-rank 确定性对照下建立了 layer 3 Dispatch 两条 All-to-All 与 TEGroupedMLP FC1 消费者的消息/张量映射。Cdispatch 与 token payload NCCL Kernel 在 3 条独立 NSYS trace 中共 161/240 rank-step 真实交叠；Replay GEMM 约 53 μs，主机 `prefetch()` 约 1.2 ms。将 Replay 插入 payload 与 routing-probability A2A 之间会使第二条 A2A 的提交间隔增至约 1.34 ms，并伴随更长的概率通信 Kernel residency。五组无 Profiler 配对未显示稳定端到端收益。P20 **PASS（窄范围依赖及并发验证）**；P21 **NO-GO（暂不开发调度策略）**，优先评估更大 Expert 计算负载或其他通信候选。
+
+跨阶段观察：[Replay 主机与 GPU 成本记录](observations/replay_host_gpu_cost_20261130.md) 汇总 P19/P20 数据，强调分别测量 GPU Kernel、线程 CPU 时间、CUDA Runtime API 与未归因主机工作，不能把 `prefetch()` wall 时间直接叫作 Python 瓶颈。

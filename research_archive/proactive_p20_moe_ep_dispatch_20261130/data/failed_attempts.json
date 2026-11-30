@@ -1,0 +1,18 @@
+{
+  "attempts": [
+    {
+      "phase": "initial Gate A preprocess metadata capture",
+      "result": "discarded from final split statistics",
+      "failure": "The wrapper read a dispatcher tensor after the original implementation could move or reuse its storage, producing invalid split values.",
+      "resolution": "Removed that capture and recorded split vectors at each actual all_to_all call. Final Dispatch message statistics use only the per-call records.",
+      "evidence": "data/gate_a_trace_r1_pre_clean_split_capture.json is retained as a clearly labeled legacy analyzer output; data/gate_a_trace_r1_reanalyzed.json and dispatch_records_r3_summary.json are the valid analyses."
+    },
+    {
+      "phase": "initial Cdispatch harness launch",
+      "result": "failed before model training",
+      "failure": "UnboundLocalError for replay_stream in the token_dispatch wrapper",
+      "resolution": "declared replay_stream global in the P20-local wrapper and reran the full correctness comparison",
+      "evidence": "The first console failure was observed during the P20 session; the launch log was overwritten by the corrected retry. No training result was produced by the failed launch."
+    }
+  ]
+}
