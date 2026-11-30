@@ -36,3 +36,7 @@
 [P17 提前 Replay 静态审查](proactive_p17_moe_ep_20261124/legality_audit_20261125/EXPERIMENT_REPORT.md)：确认原生 MoE checkpoint 缺少提前图消费接口；本轮运行时合法性及三次成本归因尚未完成，PARTIAL、P18 NO-GO。
 
 [P17 MoE FC1 主动 Replay 与 EP Combine 并发（2026-11-27）](proactive_p17_moe_ep_20261124/active_fc1_overlap_20261127/EXPERIMENT_REPORT.md)：将现有 ProactiveCheckpoint 扩展到 TEGroupedMLP FC1。EP2 安全位置、EP8 完整张量正确性和缓存生命周期通过；EP8 前向 Combine 与早层 FC1 Replay 在真实 GPU Kernel 时间线上发生并发，同触发点串行对照无交叠。三次正常训练中并发配置比串行控制慢约 4.2%，整步差额尚未归因；本补充阶段 Gate A/B/C PASS，但没有加速结论。P18 **GO（窄范围）**，仅建议继续受控测量 EP8 Combine × FC1 Replay 的竞争，不启动通用调度器或完整矩阵。
+
+## P18：EP8 Combine × FC1 Replay 资源竞争
+
+[P18 实验报告](proactive_p18_moe_ep_20261127/EXPERIMENT_REPORT.md) 在 P17 基线上完成了真实 FC1 checkpoint 的 N=1/2/3 串行与并发对照。全 rank 完整张量正确性与 528 个缓存生命周期实例通过；NSYS 在 N=1 和 N=3 C2 中分别观察到 84/240 与 118/240 rank-step 的目标 NCCL/GEMM Kernel 同设备交叠。NCCL residency 配对中位差随 N 增加，但正常训练步时没有稳定加速或单调惩罚，不能将驻留直接视为网络服务时间或关键路径收益。P18 **PASS（受限负载）**，P19 **GO（继续受控竞争测量，先补全消费者关键路径证据）**。摘要数据、脚本和复现入口已归档；大型 trace 与完整张量留在报告附录所列本地路径。
