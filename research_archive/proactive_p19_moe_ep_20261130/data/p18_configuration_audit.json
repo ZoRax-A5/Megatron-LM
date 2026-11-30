@@ -1,0 +1,250 @@
+{
+  "source_commit": "5670a37dc3a0bea07cf88f0ede870ccaf3ba8da4",
+  "world_size": 8,
+  "tp_size": 1,
+  "pp_size": 1,
+  "cp_size": 1,
+  "ep_size": 8,
+  "dense_dp_size": 8,
+  "expert_dp_size": 1,
+  "formula": {
+    "dense_dp": "world_size / (TP*PP*CP)",
+    "expert_dp": "world_size / (expert_TP*EP*PP)"
+  },
+  "global_batch_size": 32,
+  "micro_batch_size": 1,
+  "runtime_num_microbatches_per_rank": 4,
+  "runtime_layer_forward_calls_per_step": {
+    "1": 4,
+    "2": 4,
+    "3": 4,
+    "4": 4,
+    "5": 4,
+    "6": 4
+  },
+  "rank_groups": [
+    {
+      "rank": 0,
+      "dp_ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "expert_dp_ranks": [
+        0
+      ],
+      "ep_ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "rank": 1,
+      "dp_ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "expert_dp_ranks": [
+        1
+      ],
+      "ep_ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "rank": 2,
+      "dp_ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "expert_dp_ranks": [
+        2
+      ],
+      "ep_ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "rank": 3,
+      "dp_ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "expert_dp_ranks": [
+        3
+      ],
+      "ep_ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "rank": 4,
+      "dp_ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "expert_dp_ranks": [
+        4
+      ],
+      "ep_ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "rank": 5,
+      "dp_ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "expert_dp_ranks": [
+        5
+      ],
+      "ep_ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "rank": 6,
+      "dp_ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "expert_dp_ranks": [
+        6
+      ],
+      "ep_ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "rank": 7,
+      "dp_ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "expert_dp_ranks": [
+        7
+      ],
+      "ep_ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    }
+  ],
+  "p18_report_correction": "P18 report stated Dense DP=1; source and runtime show Dense DP=8. Expert DP=1. Four microbatches per rank is correct.",
+  "p18_checkpoint_selection": {
+    "N1": [
+      1
+    ],
+    "N3": [
+      1,
+      2,
+      3
+    ],
+    "target_combine_layer": 3,
+    "n3_includes_target_layer_fc1": true
+  },
+  "selection_source": "selected_layers = set(range(1, n_replays + 1)); target_combine iff layer_id == 3",
+  "p18_report_correction_n3": "N=3 is not three layers strictly earlier than the target Combine. It includes layer 3 FC1, whose own target Combine is the measured communication."
+}

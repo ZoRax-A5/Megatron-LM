@@ -40,3 +40,7 @@
 ## P18：EP8 Combine × FC1 Replay 资源竞争
 
 [P18 实验报告](proactive_p18_moe_ep_20261127/EXPERIMENT_REPORT.md) 在 P17 基线上完成了真实 FC1 checkpoint 的 N=1/2/3 串行与并发对照。全 rank 完整张量正确性与 528 个缓存生命周期实例通过；NSYS 在 N=1 和 N=3 C2 中分别观察到 84/240 与 118/240 rank-step 的目标 NCCL/GEMM Kernel 同设备交叠。NCCL residency 配对中位差随 N 增加，但正常训练步时没有稳定加速或单调惩罚，不能将驻留直接视为网络服务时间或关键路径收益。P18 **PASS（受限负载）**，P19 **GO（继续受控竞争测量，先补全消费者关键路径证据）**。摘要数据、脚本和复现入口已归档；大型 trace 与完整张量留在报告附录所列本地路径。
+
+## P19：EP8 Combine × FC1 关键路径与资源竞争归因
+
+[P19 实验报告](proactive_p19_moe_ep_20261130/EXPERIMENT_REPORT.md) 审计并更正了 P18 的运行时并行组：Dense DP=8、Expert DP=1、每 rank 4 micro-batch；N=3 实际包含 layers 1/2/3 FC1（含目标 layer 3 FC1）。五组同 Replay Stream 配对没有稳定整步差异。12 条独立稳态 NSYS trace 均识别出真实并发；N=3 的 Kernel 交叠主要来自 layer 1，目标 layer 3 FC1 未交叠。Combine 后首个消费者约在 Replay 与 NCCL 都结束 0.59 ms 后启动，串行控制也有相似余量；NCCL residency 差异符号不稳定。新异步时机实验因跨线程 RNG 竞争导致 8-rank 张量差异而停止。P19 **PARTIAL**，P20 Combine 调度器 **NO-GO**；建议后续窄范围重审 Dispatch 依赖与消费者。
