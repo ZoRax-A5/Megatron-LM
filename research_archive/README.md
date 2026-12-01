@@ -60,3 +60,7 @@
 ## P21：通信原语 × 重计算 GEMM 的 GPU 资源竞争
 
 [P21 实验报告](p21_gpu_resource_contention_20261201/EXPERIMENT_REPORT.md) 与 [实验设计](p21_gpu_resource_contention_20261201/DESIGN.md) 记录独立 NCCL × BF16 GEMM 对照。8 卡固定负载下，五类原语均发生真实并发，但 GEMM 干扰和联合收益差别明显。RS 固定 Ring/LL128 后将 CTA 上限从 24 降至 8，通信变慢而联合时间缩短约 20%。固定原语速率模型未能稳定跨消息规模预测；优先复核 CTA、GEMM 分块和实际启动窗口对训练消费者的影响。**受控资源表征 PASS，训练调度器 NO-GO。** 逐 rank 原始计时、统计、NCCL 选择和 NSYS 节点摘要随分支归档，大型 trace 路径及复现命令见报告附录。
+
+## P22 前置调查：真实 Megatron 训练的 NCCL CTA
+
+[P22 前置调查报告](p22_megatron_nccl_cta_survey_20261201/EXPERIMENT_REPORT.md) 在默认 NCCL 调优下采集了 Qwen3-4B TP2/DP4、同架构 PP2 和小型 MoE EP8 的三条全 rank 训练 trace。Dense 主 AG/RS/AR 为 24 CTA，流水线批量 P2P 为 16 CTA。MoE 的 token A2A 为 29–32 CTA，probability A2A 为 8 CTA，metadata AG 为 1 CTA。同一 token A2A 在相同调用位置跨步也会改变 CTA。后续应按训练调用、消息和 split 校准资源模型。逐调用网格、消息、调优证据及历史复核已归档，原始 NSYS 路径见报告附录。

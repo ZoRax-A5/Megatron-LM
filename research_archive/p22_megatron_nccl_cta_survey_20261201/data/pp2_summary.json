@@ -1,0 +1,2818 @@
+{
+  "signatures": [
+    {
+      "phase": "backward",
+      "op": "AR",
+      "dtype": "torch.bfloat16",
+      "site": [],
+      "peers": [
+        0,
+        1
+      ],
+      "ctas": {
+        "24": 3168
+      },
+      "bytes_min_max_by_operand": [
+        [
+          10485760,
+          10485760
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          "RING",
+          "SIMPLE",
+          3168
+        ]
+      ],
+      "threads_per_block": {
+        "544": 3168
+      }
+    },
+    {
+      "phase": "backward",
+      "op": "AR",
+      "dtype": "torch.bfloat16",
+      "site": [],
+      "peers": [
+        2,
+        3
+      ],
+      "ctas": {
+        "24": 3168
+      },
+      "bytes_min_max_by_operand": [
+        [
+          10485760,
+          10485760
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          "RING",
+          "SIMPLE",
+          3168
+        ]
+      ],
+      "threads_per_block": {
+        "544": 3168
+      }
+    },
+    {
+      "phase": "backward",
+      "op": "AR",
+      "dtype": "torch.bfloat16",
+      "site": [],
+      "peers": [
+        4,
+        5
+      ],
+      "ctas": {
+        "24": 3456
+      },
+      "bytes_min_max_by_operand": [
+        [
+          10485760,
+          10485760
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          "RING",
+          "SIMPLE",
+          3456
+        ]
+      ],
+      "threads_per_block": {
+        "544": 3456
+      }
+    },
+    {
+      "phase": "backward",
+      "op": "AR",
+      "dtype": "torch.bfloat16",
+      "site": [],
+      "peers": [
+        6,
+        7
+      ],
+      "ctas": {
+        "24": 3456
+      },
+      "bytes_min_max_by_operand": [
+        [
+          10485760,
+          10485760
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          "RING",
+          "SIMPLE",
+          3456
+        ]
+      ],
+      "threads_per_block": {
+        "544": 3456
+      }
+    },
+    {
+      "phase": "backward",
+      "op": "AR",
+      "dtype": "torch.bfloat16",
+      "site": [
+        "layers.py:backward:565"
+      ],
+      "peers": [
+        4,
+        5
+      ],
+      "ctas": {
+        "24": 96
+      },
+      "bytes_min_max_by_operand": [
+        [
+          10485760,
+          10485760
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          "RING",
+          "SIMPLE",
+          96
+        ]
+      ],
+      "threads_per_block": {
+        "544": 96
+      }
+    },
+    {
+      "phase": "backward",
+      "op": "AR",
+      "dtype": "torch.bfloat16",
+      "site": [
+        "layers.py:backward:565"
+      ],
+      "peers": [
+        6,
+        7
+      ],
+      "ctas": {
+        "24": 96
+      },
+      "bytes_min_max_by_operand": [
+        [
+          10485760,
+          10485760
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          "RING",
+          "SIMPLE",
+          96
+        ]
+      ],
+      "threads_per_block": {
+        "544": 96
+      }
+    },
+    {
+      "phase": "backward",
+      "op": "AR",
+      "dtype": "torch.bfloat16",
+      "site": [
+        "random.py:backward:661"
+      ],
+      "peers": [
+        0,
+        1
+      ],
+      "ctas": {
+        "24": 288
+      },
+      "bytes_min_max_by_operand": [
+        [
+          10485760,
+          10485760
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          "RING",
+          "SIMPLE",
+          288
+        ]
+      ],
+      "threads_per_block": {
+        "544": 288
+      }
+    },
+    {
+      "phase": "backward",
+      "op": "AR",
+      "dtype": "torch.bfloat16",
+      "site": [
+        "random.py:backward:661"
+      ],
+      "peers": [
+        2,
+        3
+      ],
+      "ctas": {
+        "24": 288
+      },
+      "bytes_min_max_by_operand": [
+        [
+          10485760,
+          10485760
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          "RING",
+          "SIMPLE",
+          288
+        ]
+      ],
+      "threads_per_block": {
+        "544": 288
+      }
+    },
+    {
+      "phase": "backward",
+      "op": "RS",
+      "dtype": "torch.float32",
+      "site": [
+        "param_and_grad_buffer.py:start_grad_sync:659",
+        "param_and_grad_buffer.py:register_grad_ready:821",
+        "distributed_data_parallel.py:hook:477"
+      ],
+      "peers": [
+        0,
+        2
+      ],
+      "ctas": {
+        "24": 120
+      },
+      "bytes_min_max_by_operand": [
+        [
+          26225152,
+          389283840
+        ],
+        [
+          52450304,
+          778567680
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          "RING",
+          "SIMPLE",
+          120
+        ]
+      ],
+      "threads_per_block": {
+        "544": 120
+      }
+    },
+    {
+      "phase": "backward",
+      "op": "RS",
+      "dtype": "torch.float32",
+      "site": [
+        "param_and_grad_buffer.py:start_grad_sync:659",
+        "param_and_grad_buffer.py:register_grad_ready:821",
+        "distributed_data_parallel.py:hook:477"
+      ],
+      "peers": [
+        1,
+        3
+      ],
+      "ctas": {
+        "24": 120
+      },
+      "bytes_min_max_by_operand": [
+        [
+          26225152,
+          389283840
+        ],
+        [
+          52450304,
+          778567680
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          "RING",
+          "SIMPLE",
+          120
+        ]
+      ],
+      "threads_per_block": {
+        "544": 120
+      }
+    },
+    {
+      "phase": "forward",
+      "op": "AR",
+      "dtype": "torch.bfloat16",
+      "site": [
+        "mappings.py:_reduce:31",
+        "mappings.py:forward:228",
+        "mappings.py:reduce_from_tensor_model_parallel_region:497"
+      ],
+      "peers": [
+        0,
+        1
+      ],
+      "ctas": {
+        "24": 96
+      },
+      "bytes_min_max_by_operand": [
+        [
+          10485760,
+          10485760
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          "RING",
+          "SIMPLE",
+          96
+        ]
+      ],
+      "threads_per_block": {
+        "544": 96
+      }
+    },
+    {
+      "phase": "forward",
+      "op": "AR",
+      "dtype": "torch.bfloat16",
+      "site": [
+        "mappings.py:_reduce:31",
+        "mappings.py:forward:228",
+        "mappings.py:reduce_from_tensor_model_parallel_region:497"
+      ],
+      "peers": [
+        2,
+        3
+      ],
+      "ctas": {
+        "24": 96
+      },
+      "bytes_min_max_by_operand": [
+        [
+          10485760,
+          10485760
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          "RING",
+          "SIMPLE",
+          96
+        ]
+      ],
+      "threads_per_block": {
+        "544": 96
+      }
+    },
+    {
+      "phase": "forward",
+      "op": "AR",
+      "dtype": "torch.bfloat16",
+      "site": [
+        "transformer_engine.py:forward:955",
+        "attention.py:forward:1616",
+        "transformer_layer.py:_forward_attention:665"
+      ],
+      "peers": [
+        0,
+        1
+      ],
+      "ctas": {
+        "24": 1728
+      },
+      "bytes_min_max_by_operand": [
+        [
+          10485760,
+          10485760
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          "RING",
+          "SIMPLE",
+          1728
+        ]
+      ],
+      "threads_per_block": {
+        "544": 1728
+      }
+    },
+    {
+      "phase": "forward",
+      "op": "AR",
+      "dtype": "torch.bfloat16",
+      "site": [
+        "transformer_engine.py:forward:955",
+        "attention.py:forward:1616",
+        "transformer_layer.py:_forward_attention:665"
+      ],
+      "peers": [
+        2,
+        3
+      ],
+      "ctas": {
+        "24": 1728
+      },
+      "bytes_min_max_by_operand": [
+        [
+          10485760,
+          10485760
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          "RING",
+          "SIMPLE",
+          1728
+        ]
+      ],
+      "threads_per_block": {
+        "544": 1728
+      }
+    },
+    {
+      "phase": "forward",
+      "op": "AR",
+      "dtype": "torch.bfloat16",
+      "site": [
+        "transformer_engine.py:forward:955",
+        "attention.py:forward:1616",
+        "transformer_layer.py:_forward_attention:665"
+      ],
+      "peers": [
+        4,
+        5
+      ],
+      "ctas": {
+        "24": 1728
+      },
+      "bytes_min_max_by_operand": [
+        [
+          10485760,
+          10485760
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          "RING",
+          "SIMPLE",
+          1728
+        ]
+      ],
+      "threads_per_block": {
+        "544": 1728
+      }
+    },
+    {
+      "phase": "forward",
+      "op": "AR",
+      "dtype": "torch.bfloat16",
+      "site": [
+        "transformer_engine.py:forward:955",
+        "attention.py:forward:1616",
+        "transformer_layer.py:_forward_attention:665"
+      ],
+      "peers": [
+        6,
+        7
+      ],
+      "ctas": {
+        "24": 1728
+      },
+      "bytes_min_max_by_operand": [
+        [
+          10485760,
+          10485760
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          "RING",
+          "SIMPLE",
+          1728
+        ]
+      ],
+      "threads_per_block": {
+        "544": 1728
+      }
+    },
+    {
+      "phase": "forward",
+      "op": "AR",
+      "dtype": "torch.bfloat16",
+      "site": [
+        "transformer_engine.py:forward:955",
+        "mlp.py:forward:298",
+        "transformer_layer.py:_forward_mlp:883"
+      ],
+      "peers": [
+        0,
+        1
+      ],
+      "ctas": {
+        "24": 1728
+      },
+      "bytes_min_max_by_operand": [
+        [
+          10485760,
+          10485760
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          "RING",
+          "SIMPLE",
+          1728
+        ]
+      ],
+      "threads_per_block": {
+        "544": 1728
+      }
+    },
+    {
+      "phase": "forward",
+      "op": "AR",
+      "dtype": "torch.bfloat16",
+      "site": [
+        "transformer_engine.py:forward:955",
+        "mlp.py:forward:298",
+        "transformer_layer.py:_forward_mlp:883"
+      ],
+      "peers": [
+        2,
+        3
+      ],
+      "ctas": {
+        "24": 1728
+      },
+      "bytes_min_max_by_operand": [
+        [
+          10485760,
+          10485760
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          "RING",
+          "SIMPLE",
+          1728
+        ]
+      ],
+      "threads_per_block": {
+        "544": 1728
+      }
+    },
+    {
+      "phase": "forward",
+      "op": "AR",
+      "dtype": "torch.bfloat16",
+      "site": [
+        "transformer_engine.py:forward:955",
+        "mlp.py:forward:298",
+        "transformer_layer.py:_forward_mlp:883"
+      ],
+      "peers": [
+        4,
+        5
+      ],
+      "ctas": {
+        "24": 1728
+      },
+      "bytes_min_max_by_operand": [
+        [
+          10485760,
+          10485760
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          "RING",
+          "SIMPLE",
+          1728
+        ]
+      ],
+      "threads_per_block": {
+        "544": 1728
+      }
+    },
+    {
+      "phase": "forward",
+      "op": "AR",
+      "dtype": "torch.bfloat16",
+      "site": [
+        "transformer_engine.py:forward:955",
+        "mlp.py:forward:298",
+        "transformer_layer.py:_forward_mlp:883"
+      ],
+      "peers": [
+        6,
+        7
+      ],
+      "ctas": {
+        "24": 1728
+      },
+      "bytes_min_max_by_operand": [
+        [
+          10485760,
+          10485760
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          "RING",
+          "SIMPLE",
+          1728
+        ]
+      ],
+      "threads_per_block": {
+        "544": 1728
+      }
+    },
+    {
+      "phase": "forward",
+      "op": "AR",
+      "dtype": "torch.float32",
+      "site": [
+        "cross_entropy.py:forward:130",
+        "cross_entropy.py:vocab_parallel_cross_entropy:233",
+        "language_module.py:compute_language_model_loss:183"
+      ],
+      "peers": [
+        4,
+        5
+      ],
+      "ctas": {
+        "1": 96
+      },
+      "bytes_min_max_by_operand": [
+        [
+          8192,
+          8192
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          "RING",
+          "LL",
+          96
+        ]
+      ],
+      "threads_per_block": {
+        "512": 96
+      }
+    },
+    {
+      "phase": "forward",
+      "op": "AR",
+      "dtype": "torch.float32",
+      "site": [
+        "cross_entropy.py:forward:130",
+        "cross_entropy.py:vocab_parallel_cross_entropy:233",
+        "language_module.py:compute_language_model_loss:183"
+      ],
+      "peers": [
+        6,
+        7
+      ],
+      "ctas": {
+        "1": 96
+      },
+      "bytes_min_max_by_operand": [
+        [
+          8192,
+          8192
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          "RING",
+          "LL",
+          96
+        ]
+      ],
+      "threads_per_block": {
+        "512": 96
+      }
+    },
+    {
+      "phase": "forward",
+      "op": "AR",
+      "dtype": "torch.float32",
+      "site": [
+        "cross_entropy.py:forward:146",
+        "cross_entropy.py:vocab_parallel_cross_entropy:233",
+        "language_module.py:compute_language_model_loss:183"
+      ],
+      "peers": [
+        4,
+        5
+      ],
+      "ctas": {
+        "1": 96
+      },
+      "bytes_min_max_by_operand": [
+        [
+          8192,
+          8192
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          "RING",
+          "LL",
+          96
+        ]
+      ],
+      "threads_per_block": {
+        "512": 96
+      }
+    },
+    {
+      "phase": "forward",
+      "op": "AR",
+      "dtype": "torch.float32",
+      "site": [
+        "cross_entropy.py:forward:146",
+        "cross_entropy.py:vocab_parallel_cross_entropy:233",
+        "language_module.py:compute_language_model_loss:183"
+      ],
+      "peers": [
+        6,
+        7
+      ],
+      "ctas": {
+        "1": 96
+      },
+      "bytes_min_max_by_operand": [
+        [
+          8192,
+          8192
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          "RING",
+          "LL",
+          96
+        ]
+      ],
+      "threads_per_block": {
+        "512": 96
+      }
+    },
+    {
+      "phase": "forward",
+      "op": "AR",
+      "dtype": "torch.float32",
+      "site": [
+        "cross_entropy.py:forward:150",
+        "cross_entropy.py:vocab_parallel_cross_entropy:233",
+        "language_module.py:compute_language_model_loss:183"
+      ],
+      "peers": [
+        4,
+        5
+      ],
+      "ctas": {
+        "1": 96
+      },
+      "bytes_min_max_by_operand": [
+        [
+          8192,
+          8192
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          "RING",
+          "LL",
+          96
+        ]
+      ],
+      "threads_per_block": {
+        "512": 96
+      }
+    },
+    {
+      "phase": "forward",
+      "op": "AR",
+      "dtype": "torch.float32",
+      "site": [
+        "cross_entropy.py:forward:150",
+        "cross_entropy.py:vocab_parallel_cross_entropy:233",
+        "language_module.py:compute_language_model_loss:183"
+      ],
+      "peers": [
+        6,
+        7
+      ],
+      "ctas": {
+        "1": 96
+      },
+      "bytes_min_max_by_operand": [
+        [
+          8192,
+          8192
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          "RING",
+          "LL",
+          96
+        ]
+      ],
+      "threads_per_block": {
+        "512": 96
+      }
+    },
+    {
+      "phase": "optimizer",
+      "op": "AG",
+      "dtype": "torch.bfloat16",
+      "site": [
+        "param_and_grad_buffer.py:start_param_sync:476",
+        "distributed_data_parallel.py:_start_bucket_group_param_sync:507",
+        "distrib_optimizer.py:start_param_sync_for_bucket_group_subset:3054"
+      ],
+      "peers": [
+        0,
+        2
+      ],
+      "ctas": {
+        "24": 120
+      },
+      "bytes_min_max_by_operand": [
+        [
+          26225152,
+          389283840
+        ],
+        [
+          13112576,
+          194641920
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          "RING",
+          "SIMPLE",
+          120
+        ]
+      ],
+      "threads_per_block": {
+        "544": 120
+      }
+    },
+    {
+      "phase": "optimizer",
+      "op": "AG",
+      "dtype": "torch.bfloat16",
+      "site": [
+        "param_and_grad_buffer.py:start_param_sync:476",
+        "distributed_data_parallel.py:_start_bucket_group_param_sync:507",
+        "distrib_optimizer.py:start_param_sync_for_bucket_group_subset:3054"
+      ],
+      "peers": [
+        1,
+        3
+      ],
+      "ctas": {
+        "24": 120
+      },
+      "bytes_min_max_by_operand": [
+        [
+          26225152,
+          389283840
+        ],
+        [
+          13112576,
+          194641920
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          "RING",
+          "SIMPLE",
+          120
+        ]
+      ],
+      "threads_per_block": {
+        "544": 120
+      }
+    },
+    {
+      "phase": "optimizer",
+      "op": "AG",
+      "dtype": "torch.bfloat16",
+      "site": [
+        "param_and_grad_buffer.py:start_param_sync:476",
+        "distributed_data_parallel.py:_start_bucket_group_param_sync:507",
+        "distrib_optimizer.py:start_param_sync_for_bucket_group_subset:3054"
+      ],
+      "peers": [
+        4,
+        6
+      ],
+      "ctas": {
+        "24": 12
+      },
+      "bytes_min_max_by_operand": [
+        [
+          389283840,
+          1816856576
+        ],
+        [
+          194641920,
+          908428288
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          "RING",
+          "SIMPLE",
+          12
+        ]
+      ],
+      "threads_per_block": {
+        "544": 12
+      }
+    },
+    {
+      "phase": "optimizer",
+      "op": "AG",
+      "dtype": "torch.bfloat16",
+      "site": [
+        "param_and_grad_buffer.py:start_param_sync:476",
+        "distributed_data_parallel.py:_start_bucket_group_param_sync:507",
+        "distrib_optimizer.py:start_param_sync_for_bucket_group_subset:3054"
+      ],
+      "peers": [
+        5,
+        7
+      ],
+      "ctas": {
+        "24": 12
+      },
+      "bytes_min_max_by_operand": [
+        [
+          389283840,
+          1816856576
+        ],
+        [
+          194641920,
+          908428288
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          "RING",
+          "SIMPLE",
+          12
+        ]
+      ],
+      "threads_per_block": {
+        "544": 12
+      }
+    },
+    {
+      "phase": "optimizer",
+      "op": "AR",
+      "dtype": "torch.float32",
+      "site": [
+        "clip_grads.py:get_grad_norm_fp32:136",
+        "optimizer.py:get_grad_norm:294",
+        "optimizer.py:get_grad_norm:1531"
+      ],
+      "peers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "ctas": {
+        "1": 24
+      },
+      "bytes_min_max_by_operand": [
+        [
+          4,
+          4
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          "RING",
+          "LL",
+          24
+        ]
+      ],
+      "threads_per_block": {
+        "128": 24
+      }
+    },
+    {
+      "phase": "pipeline",
+      "op": "P2P",
+      "dtype": "torch.bfloat16",
+      "site": [
+        "p2p_communication.py:_batched_p2p_ops:49",
+        "p2p_communication.py:_communicate:397",
+        "p2p_communication.py:recv_backward:471"
+      ],
+      "peers": [
+        0,
+        4
+      ],
+      "ctas": {
+        "16": 3
+      },
+      "bytes_min_max_by_operand": [
+        [
+          10485760,
+          10485760
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          null,
+          null,
+          3
+        ]
+      ],
+      "threads_per_block": {
+        "640": 3
+      }
+    },
+    {
+      "phase": "pipeline",
+      "op": "P2P",
+      "dtype": "torch.bfloat16",
+      "site": [
+        "p2p_communication.py:_batched_p2p_ops:49",
+        "p2p_communication.py:_communicate:397",
+        "p2p_communication.py:recv_backward:471"
+      ],
+      "peers": [
+        1,
+        5
+      ],
+      "ctas": {
+        "16": 3
+      },
+      "bytes_min_max_by_operand": [
+        [
+          10485760,
+          10485760
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          null,
+          null,
+          3
+        ]
+      ],
+      "threads_per_block": {
+        "640": 3
+      }
+    },
+    {
+      "phase": "pipeline",
+      "op": "P2P",
+      "dtype": "torch.bfloat16",
+      "site": [
+        "p2p_communication.py:_batched_p2p_ops:49",
+        "p2p_communication.py:_communicate:397",
+        "p2p_communication.py:recv_backward:471"
+      ],
+      "peers": [
+        2,
+        6
+      ],
+      "ctas": {
+        "16": 3
+      },
+      "bytes_min_max_by_operand": [
+        [
+          10485760,
+          10485760
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          null,
+          null,
+          3
+        ]
+      ],
+      "threads_per_block": {
+        "640": 3
+      }
+    },
+    {
+      "phase": "pipeline",
+      "op": "P2P",
+      "dtype": "torch.bfloat16",
+      "site": [
+        "p2p_communication.py:_batched_p2p_ops:49",
+        "p2p_communication.py:_communicate:397",
+        "p2p_communication.py:recv_backward:471"
+      ],
+      "peers": [
+        3,
+        7
+      ],
+      "ctas": {
+        "16": 3
+      },
+      "bytes_min_max_by_operand": [
+        [
+          10485760,
+          10485760
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          null,
+          null,
+          3
+        ]
+      ],
+      "threads_per_block": {
+        "640": 3
+      }
+    },
+    {
+      "phase": "pipeline",
+      "op": "P2P",
+      "dtype": "torch.bfloat16",
+      "site": [
+        "p2p_communication.py:_batched_p2p_ops:49",
+        "p2p_communication.py:_communicate:397",
+        "p2p_communication.py:recv_forward:440"
+      ],
+      "peers": [
+        0,
+        4
+      ],
+      "ctas": {
+        "16": 3
+      },
+      "bytes_min_max_by_operand": [
+        [
+          10485760,
+          10485760
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          null,
+          null,
+          3
+        ]
+      ],
+      "threads_per_block": {
+        "640": 3
+      }
+    },
+    {
+      "phase": "pipeline",
+      "op": "P2P",
+      "dtype": "torch.bfloat16",
+      "site": [
+        "p2p_communication.py:_batched_p2p_ops:49",
+        "p2p_communication.py:_communicate:397",
+        "p2p_communication.py:recv_forward:440"
+      ],
+      "peers": [
+        1,
+        5
+      ],
+      "ctas": {
+        "16": 3
+      },
+      "bytes_min_max_by_operand": [
+        [
+          10485760,
+          10485760
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          null,
+          null,
+          3
+        ]
+      ],
+      "threads_per_block": {
+        "640": 3
+      }
+    },
+    {
+      "phase": "pipeline",
+      "op": "P2P",
+      "dtype": "torch.bfloat16",
+      "site": [
+        "p2p_communication.py:_batched_p2p_ops:49",
+        "p2p_communication.py:_communicate:397",
+        "p2p_communication.py:recv_forward:440"
+      ],
+      "peers": [
+        2,
+        6
+      ],
+      "ctas": {
+        "16": 3
+      },
+      "bytes_min_max_by_operand": [
+        [
+          10485760,
+          10485760
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          null,
+          null,
+          3
+        ]
+      ],
+      "threads_per_block": {
+        "640": 3
+      }
+    },
+    {
+      "phase": "pipeline",
+      "op": "P2P",
+      "dtype": "torch.bfloat16",
+      "site": [
+        "p2p_communication.py:_batched_p2p_ops:49",
+        "p2p_communication.py:_communicate:397",
+        "p2p_communication.py:recv_forward:440"
+      ],
+      "peers": [
+        3,
+        7
+      ],
+      "ctas": {
+        "16": 3
+      },
+      "bytes_min_max_by_operand": [
+        [
+          10485760,
+          10485760
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          null,
+          null,
+          3
+        ]
+      ],
+      "threads_per_block": {
+        "640": 3
+      }
+    },
+    {
+      "phase": "pipeline",
+      "op": "P2P",
+      "dtype": "torch.bfloat16",
+      "site": [
+        "p2p_communication.py:_batched_p2p_ops:49",
+        "p2p_communication.py:_communicate:397",
+        "p2p_communication.py:send_backward:516"
+      ],
+      "peers": [
+        0,
+        4
+      ],
+      "ctas": {
+        "16": 3
+      },
+      "bytes_min_max_by_operand": [
+        [
+          10485760,
+          10485760
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          null,
+          null,
+          3
+        ]
+      ],
+      "threads_per_block": {
+        "640": 3
+      }
+    },
+    {
+      "phase": "pipeline",
+      "op": "P2P",
+      "dtype": "torch.bfloat16",
+      "site": [
+        "p2p_communication.py:_batched_p2p_ops:49",
+        "p2p_communication.py:_communicate:397",
+        "p2p_communication.py:send_backward:516"
+      ],
+      "peers": [
+        1,
+        5
+      ],
+      "ctas": {
+        "16": 3
+      },
+      "bytes_min_max_by_operand": [
+        [
+          10485760,
+          10485760
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          null,
+          null,
+          3
+        ]
+      ],
+      "threads_per_block": {
+        "640": 3
+      }
+    },
+    {
+      "phase": "pipeline",
+      "op": "P2P",
+      "dtype": "torch.bfloat16",
+      "site": [
+        "p2p_communication.py:_batched_p2p_ops:49",
+        "p2p_communication.py:_communicate:397",
+        "p2p_communication.py:send_backward:516"
+      ],
+      "peers": [
+        2,
+        6
+      ],
+      "ctas": {
+        "16": 3
+      },
+      "bytes_min_max_by_operand": [
+        [
+          10485760,
+          10485760
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          null,
+          null,
+          3
+        ]
+      ],
+      "threads_per_block": {
+        "640": 3
+      }
+    },
+    {
+      "phase": "pipeline",
+      "op": "P2P",
+      "dtype": "torch.bfloat16",
+      "site": [
+        "p2p_communication.py:_batched_p2p_ops:49",
+        "p2p_communication.py:_communicate:397",
+        "p2p_communication.py:send_backward:516"
+      ],
+      "peers": [
+        3,
+        7
+      ],
+      "ctas": {
+        "16": 3
+      },
+      "bytes_min_max_by_operand": [
+        [
+          10485760,
+          10485760
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          null,
+          null,
+          3
+        ]
+      ],
+      "threads_per_block": {
+        "640": 3
+      }
+    },
+    {
+      "phase": "pipeline",
+      "op": "P2P",
+      "dtype": "torch.bfloat16",
+      "site": [
+        "p2p_communication.py:_batched_p2p_ops:49",
+        "p2p_communication.py:_communicate:397",
+        "p2p_communication.py:send_backward_recv_forward:578"
+      ],
+      "peers": [
+        0,
+        4
+      ],
+      "ctas": {
+        "16": 45
+      },
+      "bytes_min_max_by_operand": [
+        [
+          10485760,
+          10485760
+        ],
+        [
+          10485760,
+          10485760
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          null,
+          null,
+          45
+        ]
+      ],
+      "threads_per_block": {
+        "640": 45
+      }
+    },
+    {
+      "phase": "pipeline",
+      "op": "P2P",
+      "dtype": "torch.bfloat16",
+      "site": [
+        "p2p_communication.py:_batched_p2p_ops:49",
+        "p2p_communication.py:_communicate:397",
+        "p2p_communication.py:send_backward_recv_forward:578"
+      ],
+      "peers": [
+        1,
+        5
+      ],
+      "ctas": {
+        "16": 45
+      },
+      "bytes_min_max_by_operand": [
+        [
+          10485760,
+          10485760
+        ],
+        [
+          10485760,
+          10485760
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          null,
+          null,
+          45
+        ]
+      ],
+      "threads_per_block": {
+        "640": 45
+      }
+    },
+    {
+      "phase": "pipeline",
+      "op": "P2P",
+      "dtype": "torch.bfloat16",
+      "site": [
+        "p2p_communication.py:_batched_p2p_ops:49",
+        "p2p_communication.py:_communicate:397",
+        "p2p_communication.py:send_backward_recv_forward:578"
+      ],
+      "peers": [
+        2,
+        6
+      ],
+      "ctas": {
+        "16": 45
+      },
+      "bytes_min_max_by_operand": [
+        [
+          10485760,
+          10485760
+        ],
+        [
+          10485760,
+          10485760
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          null,
+          null,
+          45
+        ]
+      ],
+      "threads_per_block": {
+        "640": 45
+      }
+    },
+    {
+      "phase": "pipeline",
+      "op": "P2P",
+      "dtype": "torch.bfloat16",
+      "site": [
+        "p2p_communication.py:_batched_p2p_ops:49",
+        "p2p_communication.py:_communicate:397",
+        "p2p_communication.py:send_backward_recv_forward:578"
+      ],
+      "peers": [
+        3,
+        7
+      ],
+      "ctas": {
+        "16": 45
+      },
+      "bytes_min_max_by_operand": [
+        [
+          10485760,
+          10485760
+        ],
+        [
+          10485760,
+          10485760
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          null,
+          null,
+          45
+        ]
+      ],
+      "threads_per_block": {
+        "640": 45
+      }
+    },
+    {
+      "phase": "pipeline",
+      "op": "P2P",
+      "dtype": "torch.bfloat16",
+      "site": [
+        "p2p_communication.py:_batched_p2p_ops:49",
+        "p2p_communication.py:_communicate:397",
+        "p2p_communication.py:send_forward:496"
+      ],
+      "peers": [
+        0,
+        4
+      ],
+      "ctas": {
+        "16": 3
+      },
+      "bytes_min_max_by_operand": [
+        [
+          10485760,
+          10485760
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          null,
+          null,
+          3
+        ]
+      ],
+      "threads_per_block": {
+        "640": 3
+      }
+    },
+    {
+      "phase": "pipeline",
+      "op": "P2P",
+      "dtype": "torch.bfloat16",
+      "site": [
+        "p2p_communication.py:_batched_p2p_ops:49",
+        "p2p_communication.py:_communicate:397",
+        "p2p_communication.py:send_forward:496"
+      ],
+      "peers": [
+        1,
+        5
+      ],
+      "ctas": {
+        "16": 3
+      },
+      "bytes_min_max_by_operand": [
+        [
+          10485760,
+          10485760
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          null,
+          null,
+          3
+        ]
+      ],
+      "threads_per_block": {
+        "640": 3
+      }
+    },
+    {
+      "phase": "pipeline",
+      "op": "P2P",
+      "dtype": "torch.bfloat16",
+      "site": [
+        "p2p_communication.py:_batched_p2p_ops:49",
+        "p2p_communication.py:_communicate:397",
+        "p2p_communication.py:send_forward:496"
+      ],
+      "peers": [
+        2,
+        6
+      ],
+      "ctas": {
+        "16": 3
+      },
+      "bytes_min_max_by_operand": [
+        [
+          10485760,
+          10485760
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          null,
+          null,
+          3
+        ]
+      ],
+      "threads_per_block": {
+        "640": 3
+      }
+    },
+    {
+      "phase": "pipeline",
+      "op": "P2P",
+      "dtype": "torch.bfloat16",
+      "site": [
+        "p2p_communication.py:_batched_p2p_ops:49",
+        "p2p_communication.py:_communicate:397",
+        "p2p_communication.py:send_forward:496"
+      ],
+      "peers": [
+        3,
+        7
+      ],
+      "ctas": {
+        "16": 3
+      },
+      "bytes_min_max_by_operand": [
+        [
+          10485760,
+          10485760
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          null,
+          null,
+          3
+        ]
+      ],
+      "threads_per_block": {
+        "640": 3
+      }
+    },
+    {
+      "phase": "pipeline",
+      "op": "P2P",
+      "dtype": "torch.bfloat16",
+      "site": [
+        "p2p_communication.py:_batched_p2p_ops:49",
+        "p2p_communication.py:_communicate:397",
+        "p2p_communication.py:send_forward_recv_backward:545"
+      ],
+      "peers": [
+        0,
+        4
+      ],
+      "ctas": {
+        "16": 45
+      },
+      "bytes_min_max_by_operand": [
+        [
+          10485760,
+          10485760
+        ],
+        [
+          10485760,
+          10485760
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          null,
+          null,
+          45
+        ]
+      ],
+      "threads_per_block": {
+        "640": 45
+      }
+    },
+    {
+      "phase": "pipeline",
+      "op": "P2P",
+      "dtype": "torch.bfloat16",
+      "site": [
+        "p2p_communication.py:_batched_p2p_ops:49",
+        "p2p_communication.py:_communicate:397",
+        "p2p_communication.py:send_forward_recv_backward:545"
+      ],
+      "peers": [
+        1,
+        5
+      ],
+      "ctas": {
+        "16": 45
+      },
+      "bytes_min_max_by_operand": [
+        [
+          10485760,
+          10485760
+        ],
+        [
+          10485760,
+          10485760
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          null,
+          null,
+          45
+        ]
+      ],
+      "threads_per_block": {
+        "640": 45
+      }
+    },
+    {
+      "phase": "pipeline",
+      "op": "P2P",
+      "dtype": "torch.bfloat16",
+      "site": [
+        "p2p_communication.py:_batched_p2p_ops:49",
+        "p2p_communication.py:_communicate:397",
+        "p2p_communication.py:send_forward_recv_backward:545"
+      ],
+      "peers": [
+        2,
+        6
+      ],
+      "ctas": {
+        "16": 45
+      },
+      "bytes_min_max_by_operand": [
+        [
+          10485760,
+          10485760
+        ],
+        [
+          10485760,
+          10485760
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          null,
+          null,
+          45
+        ]
+      ],
+      "threads_per_block": {
+        "640": 45
+      }
+    },
+    {
+      "phase": "pipeline",
+      "op": "P2P",
+      "dtype": "torch.bfloat16",
+      "site": [
+        "p2p_communication.py:_batched_p2p_ops:49",
+        "p2p_communication.py:_communicate:397",
+        "p2p_communication.py:send_forward_recv_backward:545"
+      ],
+      "peers": [
+        3,
+        7
+      ],
+      "ctas": {
+        "16": 45
+      },
+      "bytes_min_max_by_operand": [
+        [
+          10485760,
+          10485760
+        ],
+        [
+          10485760,
+          10485760
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          null,
+          null,
+          45
+        ]
+      ],
+      "threads_per_block": {
+        "640": 45
+      }
+    },
+    {
+      "phase": "step_other",
+      "op": "AR",
+      "dtype": "torch.float32",
+      "site": [
+        "common_utils.py:reduce_max_stat_across_model_parallel_group:270",
+        "training.py:train_step:2420",
+        "training.py:train:3732"
+      ],
+      "peers": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "ctas": {
+        "1": 12
+      },
+      "bytes_min_max_by_operand": [
+        [
+          4,
+          4
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          "RING",
+          "LL",
+          12
+        ]
+      ],
+      "threads_per_block": {
+        "128": 12
+      }
+    },
+    {
+      "phase": "step_other",
+      "op": "AR",
+      "dtype": "torch.float32",
+      "site": [
+        "common_utils.py:reduce_max_stat_across_model_parallel_group:270",
+        "training.py:train_step:2420",
+        "training.py:train:3732"
+      ],
+      "peers": [
+        2,
+        3,
+        6,
+        7
+      ],
+      "ctas": {
+        "1": 12
+      },
+      "bytes_min_max_by_operand": [
+        [
+          4,
+          4
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          "RING",
+          "LL",
+          12
+        ]
+      ],
+      "threads_per_block": {
+        "128": 12
+      }
+    },
+    {
+      "phase": "step_other",
+      "op": "AR",
+      "dtype": "torch.float32",
+      "site": [
+        "finalize_model_grads.py:_allreduce_embedding_grad:258",
+        "finalize_model_grads.py:_allreduce_word_embedding_grads:195",
+        "finalize_model_grads.py:finalize_model_grads:532"
+      ],
+      "peers": [
+        0,
+        4
+      ],
+      "ctas": {
+        "24": 6
+      },
+      "bytes_min_max_by_operand": [
+        [
+          778567680,
+          778567680
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          "RING",
+          "SIMPLE",
+          6
+        ]
+      ],
+      "threads_per_block": {
+        "544": 6
+      }
+    },
+    {
+      "phase": "step_other",
+      "op": "AR",
+      "dtype": "torch.float32",
+      "site": [
+        "finalize_model_grads.py:_allreduce_embedding_grad:258",
+        "finalize_model_grads.py:_allreduce_word_embedding_grads:195",
+        "finalize_model_grads.py:finalize_model_grads:532"
+      ],
+      "peers": [
+        1,
+        5
+      ],
+      "ctas": {
+        "24": 6
+      },
+      "bytes_min_max_by_operand": [
+        [
+          778567680,
+          778567680
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          "RING",
+          "SIMPLE",
+          6
+        ]
+      ],
+      "threads_per_block": {
+        "544": 6
+      }
+    },
+    {
+      "phase": "step_other",
+      "op": "AR",
+      "dtype": "torch.float32",
+      "site": [
+        "finalize_model_grads.py:_allreduce_embedding_grad:258",
+        "finalize_model_grads.py:_allreduce_word_embedding_grads:195",
+        "finalize_model_grads.py:finalize_model_grads:532"
+      ],
+      "peers": [
+        2,
+        6
+      ],
+      "ctas": {
+        "24": 6
+      },
+      "bytes_min_max_by_operand": [
+        [
+          778567680,
+          778567680
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          "RING",
+          "SIMPLE",
+          6
+        ]
+      ],
+      "threads_per_block": {
+        "544": 6
+      }
+    },
+    {
+      "phase": "step_other",
+      "op": "AR",
+      "dtype": "torch.float32",
+      "site": [
+        "finalize_model_grads.py:_allreduce_embedding_grad:258",
+        "finalize_model_grads.py:_allreduce_word_embedding_grads:195",
+        "finalize_model_grads.py:finalize_model_grads:532"
+      ],
+      "peers": [
+        3,
+        7
+      ],
+      "ctas": {
+        "24": 6
+      },
+      "bytes_min_max_by_operand": [
+        [
+          778567680,
+          778567680
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          "RING",
+          "SIMPLE",
+          6
+        ]
+      ],
+      "threads_per_block": {
+        "544": 6
+      }
+    },
+    {
+      "phase": "step_other",
+      "op": "AR",
+      "dtype": "torch.float32",
+      "site": [
+        "finalize_model_grads.py:_allreduce_non_tensor_model_parallel_grads:429",
+        "finalize_model_grads.py:finalize_model_grads:523",
+        "schedules.py:forward_backward_pipelining_without_interleaving:2687"
+      ],
+      "peers": [
+        0,
+        1
+      ],
+      "ctas": {
+        "2": 6
+      },
+      "bytes_min_max_by_operand": [
+        [
+          18432,
+          18432
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          "RING",
+          "LL",
+          6
+        ]
+      ],
+      "threads_per_block": {
+        "512": 6
+      }
+    },
+    {
+      "phase": "step_other",
+      "op": "AR",
+      "dtype": "torch.float32",
+      "site": [
+        "finalize_model_grads.py:_allreduce_non_tensor_model_parallel_grads:429",
+        "finalize_model_grads.py:finalize_model_grads:523",
+        "schedules.py:forward_backward_pipelining_without_interleaving:2687"
+      ],
+      "peers": [
+        2,
+        3
+      ],
+      "ctas": {
+        "2": 6
+      },
+      "bytes_min_max_by_operand": [
+        [
+          18432,
+          18432
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          "RING",
+          "LL",
+          6
+        ]
+      ],
+      "threads_per_block": {
+        "512": 6
+      }
+    },
+    {
+      "phase": "step_other",
+      "op": "AR",
+      "dtype": "torch.float32",
+      "site": [
+        "finalize_model_grads.py:_allreduce_non_tensor_model_parallel_grads:429",
+        "finalize_model_grads.py:finalize_model_grads:523",
+        "schedules.py:forward_backward_pipelining_without_interleaving:2687"
+      ],
+      "peers": [
+        4,
+        5
+      ],
+      "ctas": {
+        "2": 6
+      },
+      "bytes_min_max_by_operand": [
+        [
+          18432,
+          18432
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          "RING",
+          "LL",
+          6
+        ]
+      ],
+      "threads_per_block": {
+        "512": 6
+      }
+    },
+    {
+      "phase": "step_other",
+      "op": "AR",
+      "dtype": "torch.float32",
+      "site": [
+        "finalize_model_grads.py:_allreduce_non_tensor_model_parallel_grads:429",
+        "finalize_model_grads.py:finalize_model_grads:523",
+        "schedules.py:forward_backward_pipelining_without_interleaving:2687"
+      ],
+      "peers": [
+        6,
+        7
+      ],
+      "ctas": {
+        "2": 6
+      },
+      "bytes_min_max_by_operand": [
+        [
+          18432,
+          18432
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          "RING",
+          "LL",
+          6
+        ]
+      ],
+      "threads_per_block": {
+        "512": 6
+      }
+    },
+    {
+      "phase": "step_other",
+      "op": "AR",
+      "dtype": "torch.float32",
+      "site": [
+        "training.py:train_step:2453",
+        "training.py:train:3732",
+        "training.py:pretrain:1410"
+      ],
+      "peers": [
+        4,
+        6
+      ],
+      "ctas": {
+        "1": 6
+      },
+      "bytes_min_max_by_operand": [
+        [
+          8,
+          8
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          "RING",
+          "LL",
+          6
+        ]
+      ],
+      "threads_per_block": {
+        "128": 6
+      }
+    },
+    {
+      "phase": "step_other",
+      "op": "AR",
+      "dtype": "torch.float32",
+      "site": [
+        "training.py:train_step:2453",
+        "training.py:train:3732",
+        "training.py:pretrain:1410"
+      ],
+      "peers": [
+        5,
+        7
+      ],
+      "ctas": {
+        "1": 6
+      },
+      "bytes_min_max_by_operand": [
+        [
+          8,
+          8
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          "RING",
+          "LL",
+          6
+        ]
+      ],
+      "threads_per_block": {
+        "128": 6
+      }
+    },
+    {
+      "phase": "step_other",
+      "op": "AR",
+      "dtype": "torch.int32",
+      "site": [
+        "common_utils.py:logical_and_across_model_parallel_group:293",
+        "training.py:train_step:2417",
+        "training.py:train:3732"
+      ],
+      "peers": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "ctas": {
+        "1": 12
+      },
+      "bytes_min_max_by_operand": [
+        [
+          4,
+          4
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          "RING",
+          "LL",
+          12
+        ]
+      ],
+      "threads_per_block": {
+        "128": 12
+      }
+    },
+    {
+      "phase": "step_other",
+      "op": "AR",
+      "dtype": "torch.int32",
+      "site": [
+        "common_utils.py:logical_and_across_model_parallel_group:293",
+        "training.py:train_step:2417",
+        "training.py:train:3732"
+      ],
+      "peers": [
+        2,
+        3,
+        6,
+        7
+      ],
+      "ctas": {
+        "1": 12
+      },
+      "bytes_min_max_by_operand": [
+        [
+          4,
+          4
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          "RING",
+          "LL",
+          12
+        ]
+      ],
+      "threads_per_block": {
+        "128": 12
+      }
+    },
+    {
+      "phase": "step_other",
+      "op": "AR",
+      "dtype": "torch.int32",
+      "site": [
+        "rerun_state_machine.py:_reduce_any:268",
+        "rerun_state_machine.py:should_run_forward_backward:328",
+        "training.py:train_step:2267"
+      ],
+      "peers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "ctas": {
+        "1": 24
+      },
+      "bytes_min_max_by_operand": [
+        [
+          4,
+          4
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          "RING",
+          "LL",
+          24
+        ]
+      ],
+      "threads_per_block": {
+        "128": 24
+      }
+    },
+    {
+      "phase": "step_other",
+      "op": "RS",
+      "dtype": "torch.float32",
+      "site": [
+        "param_and_grad_buffer.py:start_grad_sync:659",
+        "distributed_data_parallel.py:start_grad_sync:546",
+        "schedules.py:forward_backward_pipelining_without_interleaving:2674"
+      ],
+      "peers": [
+        4,
+        6
+      ],
+      "ctas": {
+        "24": 12
+      },
+      "bytes_min_max_by_operand": [
+        [
+          389283840,
+          1816856576
+        ],
+        [
+          778567680,
+          3633713152
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          "RING",
+          "SIMPLE",
+          12
+        ]
+      ],
+      "threads_per_block": {
+        "544": 12
+      }
+    },
+    {
+      "phase": "step_other",
+      "op": "RS",
+      "dtype": "torch.float32",
+      "site": [
+        "param_and_grad_buffer.py:start_grad_sync:659",
+        "distributed_data_parallel.py:start_grad_sync:546",
+        "schedules.py:forward_backward_pipelining_without_interleaving:2674"
+      ],
+      "peers": [
+        5,
+        7
+      ],
+      "ctas": {
+        "24": 12
+      },
+      "bytes_min_max_by_operand": [
+        [
+          389283840,
+          1816856576
+        ],
+        [
+          778567680,
+          3633713152
+        ]
+      ],
+      "algorithm_protocol": [
+        [
+          "RING",
+          "SIMPLE",
+          12
+        ]
+      ],
+      "threads_per_block": {
+        "544": 12
+      }
+    }
+  ],
+  "ctas_by_phase": {
+    "pipeline/P2P": {
+      "16": 408
+    },
+    "forward/BCAST": {
+      "2": 576,
+      "1": 192
+    },
+    "forward/AR": {
+      "24": 14016,
+      "1": 576
+    },
+    "backward/AR": {
+      "24": 14016
+    },
+    "step_other/RS": {
+      "24": 24
+    },
+    "backward/RS": {
+      "24": 240
+    },
+    "step_other/AR": {
+      "2": 24,
+      "24": 24,
+      "1": 84
+    },
+    "optimizer/AR": {
+      "1": 24
+    },
+    "optimizer/AG": {
+      "24": 264
+    }
+  },
+  "ctas_by_site": {
+    "pipeline/P2P/torch.bfloat16/p2p_communication.py:_batched_p2p_ops:49": {
+      "16": 408
+    },
+    "forward/AR/torch.bfloat16/mappings.py:_reduce:31": {
+      "24": 192
+    },
+    "forward/AR/torch.bfloat16/transformer_engine.py:forward:955": {
+      "24": 13824
+    },
+    "forward/AR/torch.float32/cross_entropy.py:forward:130": {
+      "1": 192
+    },
+    "forward/AR/torch.float32/cross_entropy.py:forward:146": {
+      "1": 192
+    },
+    "forward/AR/torch.float32/cross_entropy.py:forward:150": {
+      "1": 192
+    },
+    "backward/AR/torch.bfloat16/layers.py:backward:565": {
+      "24": 192
+    },
+    "backward/AR/torch.bfloat16/": {
+      "24": 13248
+    },
+    "backward/AR/torch.bfloat16/random.py:backward:661": {
+      "24": 576
+    },
+    "step_other/RS/torch.float32/param_and_grad_buffer.py:start_grad_sync:659": {
+      "24": 24
+    },
+    "backward/RS/torch.float32/param_and_grad_buffer.py:start_grad_sync:659": {
+      "24": 240
+    },
+    "step_other/AR/torch.float32/finalize_model_grads.py:_allreduce_non_tensor_model_parallel_grads:429": {
+      "2": 24
+    },
+    "step_other/AR/torch.float32/finalize_model_grads.py:_allreduce_embedding_grad:258": {
+      "24": 24
+    },
+    "step_other/AR/torch.int32/rerun_state_machine.py:_reduce_any:268": {
+      "1": 24
+    },
+    "optimizer/AR/torch.float32/clip_grads.py:get_grad_norm_fp32:136": {
+      "1": 24
+    },
+    "optimizer/AG/torch.bfloat16/param_and_grad_buffer.py:start_param_sync:476": {
+      "24": 264
+    },
+    "step_other/AR/torch.int32/common_utils.py:logical_and_across_model_parallel_group:293": {
+      "1": 24
+    },
+    "step_other/AR/torch.float32/common_utils.py:reduce_max_stat_across_model_parallel_group:270": {
+      "1": 24
+    },
+    "step_other/AR/torch.float32/training.py:train_step:2453": {
+      "1": 12
+    }
+  },
+  "attribution": [
+    [
+      "AG",
+      "single_call_bucket",
+      true,
+      264
+    ],
+    [
+      "AR",
+      "direct",
+      true,
+      28764
+    ],
+    [
+      "BCAST",
+      "unmatched",
+      false,
+      768
+    ],
+    [
+      "P2P",
+      "direct",
+      false,
+      408
+    ],
+    [
+      "RS",
+      "single_call_bucket",
+      true,
+      264
+    ]
+  ],
+  "matched_across_steps": {
+    "pipeline/P2P": {
+      "matched": 136,
+      "message_varies": 0,
+      "split_varies": 0,
+      "cta_varies": 0,
+      "same_bytes_different_cta": 0
+    },
+    "forward/AR": {
+      "matched": 4864,
+      "message_varies": 0,
+      "split_varies": 0,
+      "cta_varies": 0,
+      "same_bytes_different_cta": 0
+    },
+    "backward/AR": {
+      "matched": 4672,
+      "message_varies": 0,
+      "split_varies": 0,
+      "cta_varies": 0,
+      "same_bytes_different_cta": 0
+    },
+    "step_other/RS": {
+      "matched": 8,
+      "message_varies": 0,
+      "split_varies": 0,
+      "cta_varies": 0,
+      "same_bytes_different_cta": 0
+    },
+    "backward/RS": {
+      "matched": 80,
+      "message_varies": 0,
+      "split_varies": 0,
+      "cta_varies": 0,
+      "same_bytes_different_cta": 0
+    },
+    "step_other/AR": {
+      "matched": 44,
+      "message_varies": 0,
+      "split_varies": 0,
+      "cta_varies": 0,
+      "same_bytes_different_cta": 0
+    },
+    "optimizer/AR": {
+      "matched": 8,
+      "message_varies": 0,
+      "split_varies": 0,
+      "cta_varies": 0,
+      "same_bytes_different_cta": 0
+    },
+    "optimizer/AG": {
+      "matched": 88,
+      "message_varies": 0,
+      "split_varies": 0,
+      "cta_varies": 0,
+      "same_bytes_different_cta": 0
+    }
+  },
+  "matched_across_microbatches": {
+    "forward/AR": {
+      "matched": 912,
+      "message_varies": 0,
+      "split_varies": 0,
+      "cta_varies": 0,
+      "same_bytes_different_cta": 0
+    },
+    "backward/AR": {
+      "matched": 876,
+      "message_varies": 0,
+      "split_varies": 0,
+      "cta_varies": 0,
+      "same_bytes_different_cta": 0
+    }
+  },
+  "cta_change_examples_steps": [],
+  "cta_change_examples_microbatches": [],
+  "tuning": [
+    [
+      "AG",
+      8,
+      1,
+      "RING",
+      "LL",
+      3
+    ],
+    [
+      "AG",
+      40,
+      1,
+      "RING",
+      "LL",
+      1
+    ],
+    [
+      "AG",
+      46,
+      1,
+      "RING",
+      "LL",
+      2
+    ],
+    [
+      "AG",
+      13112576,
+      24,
+      "RING",
+      "SIMPLE",
+      8
+    ],
+    [
+      "AG",
+      42600960,
+      24,
+      "RING",
+      "SIMPLE",
+      8
+    ],
+    [
+      "AG",
+      45222656,
+      24,
+      "RING",
+      "SIMPLE",
+      8
+    ],
+    [
+      "AG",
+      50468096,
+      24,
+      "RING",
+      "SIMPLE",
+      128
+    ],
+    [
+      "AG",
+      194641920,
+      24,
+      "RING",
+      "SIMPLE",
+      16
+    ],
+    [
+      "AG",
+      908428288,
+      24,
+      "RING",
+      "SIMPLE",
+      8
+    ],
+    [
+      "AR",
+      4,
+      1,
+      "RING",
+      "LL",
+      57
+    ],
+    [
+      "AR",
+      8,
+      1,
+      "RING",
+      "LL",
+      10
+    ],
+    [
+      "AR",
+      8192,
+      1,
+      "RING",
+      "LL",
+      384
+    ],
+    [
+      "AR",
+      18432,
+      2,
+      "RING",
+      "LL",
+      16
+    ],
+    [
+      "AR",
+      10485760,
+      24,
+      "RING",
+      "SIMPLE",
+      18688
+    ],
+    [
+      "AR",
+      389283840,
+      24,
+      "RING",
+      "SIMPLE",
+      4
+    ],
+    [
+      "AR",
+      778567680,
+      24,
+      "RING",
+      "SIMPLE",
+      16
+    ],
+    [
+      "RS",
+      26225152,
+      24,
+      "RING",
+      "SIMPLE",
+      8
+    ],
+    [
+      "RS",
+      85201920,
+      24,
+      "RING",
+      "SIMPLE",
+      8
+    ],
+    [
+      "RS",
+      90445312,
+      24,
+      "RING",
+      "SIMPLE",
+      8
+    ],
+    [
+      "RS",
+      100936192,
+      24,
+      "RING",
+      "SIMPLE",
+      128
+    ],
+    [
+      "RS",
+      389283840,
+      24,
+      "RING",
+      "SIMPLE",
+      16
+    ],
+    [
+      "RS",
+      1816856576,
+      24,
+      "RING",
+      "SIMPLE",
+      8
+    ]
+  ]
+}
