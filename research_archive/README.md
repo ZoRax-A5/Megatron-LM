@@ -64,3 +64,7 @@
 ## P22 前置调查：真实 Megatron 训练的 NCCL CTA
 
 [P22 前置调查报告](p22_megatron_nccl_cta_survey_20261201/EXPERIMENT_REPORT.md) 在默认 NCCL 调优下采集了 Qwen3-4B TP2/DP4、同架构 PP2 和小型 MoE EP8 的三条全 rank 训练 trace。Dense 主 AG/RS/AR 为 24 CTA，流水线批量 P2P 为 16 CTA。MoE 的 token A2A 为 29–32 CTA，probability A2A 为 8 CTA，metadata AG 为 1 CTA。同一 token A2A 在相同调用位置跨步也会改变 CTA。后续应按训练调用、消息和 split 校准资源模型。逐调用网格、消息、调优证据及历史复核已归档，原始 NSYS 路径见报告附录。
+
+## P23：默认 NCCL CTA 与真实训练 QKV Replay × DP RS
+
+[P23 实验报告](p23_nccl_cta_replay_training_20261201/EXPERIMENT_REPORT.md) 在 Qwen3-4B TP2/DP4 晚桶 Replay 路径上，对比 NCCL 默认调优与 `NCCL_MAX_CTAS=8`。NSYS 验证目标 RS 从 24 CTA 降至 8 CTA，两个设置均在 8/8 rank 观察到 Replay GEMM × RS Kernel 交叠；但 CTA cap 也同时降低大型 TP AG/AR 的 CTA 数。三组无 profiler 配对步时方向不一致，启动中位数差仅 0.055%，没有稳定真实训练收益。CTA 优化方向 **NO-GO**，当前配置保留 NCCL 默认自动调优；完整逐 rank 数据、trace 校验和复现命令见报告附录。
