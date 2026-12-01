@@ -56,3 +56,7 @@
 [P20 实验报告](proactive_p20_moe_ep_dispatch_20261130/EXPERIMENT_REPORT.md) 在完整 8-rank 确定性对照下建立了 layer 3 Dispatch 两条 All-to-All 与 TEGroupedMLP FC1 消费者的消息/张量映射。Cdispatch 与 token payload NCCL Kernel 在 3 条独立 NSYS trace 中共 161/240 rank-step 真实交叠；Replay GEMM 约 53 μs，主机 `prefetch()` 约 1.2 ms。将 Replay 插入 payload 与 routing-probability A2A 之间会使第二条 A2A 的提交间隔增至约 1.34 ms，并伴随更长的概率通信 Kernel residency。五组无 Profiler 配对未显示稳定端到端收益。P20 **PASS（窄范围依赖及并发验证）**；P21 **NO-GO（暂不开发调度策略）**，优先评估更大 Expert 计算负载或其他通信候选。
 
 跨阶段观察：[Replay 主机与 GPU 成本记录](observations/replay_host_gpu_cost_20261130.md) 汇总 P19/P20 数据，强调分别测量 GPU Kernel、线程 CPU 时间、CUDA Runtime API 与未归因主机工作，不能把 `prefetch()` wall 时间直接叫作 Python 瓶颈。
+
+## P21：通信原语 × 重计算 GEMM 的 GPU 资源竞争
+
+[P21 实验报告](p21_gpu_resource_contention_20261201/EXPERIMENT_REPORT.md) 与 [实验设计](p21_gpu_resource_contention_20261201/DESIGN.md) 记录独立 NCCL × BF16 GEMM 对照。8 卡固定负载下，五类原语均发生真实并发，但 GEMM 干扰和联合收益差别明显。RS 固定 Ring/LL128 后将 CTA 上限从 24 降至 8，通信变慢而联合时间缩短约 20%。固定原语速率模型未能稳定跨消息规模预测；优先复核 CTA、GEMM 分块和实际启动窗口对训练消费者的影响。**受控资源表征 PASS，训练调度器 NO-GO。** 逐 rank 原始计时、统计、NCCL 选择和 NSYS 节点摘要随分支归档，大型 trace 路径及复现命令见报告附录。
