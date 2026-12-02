@@ -68,3 +68,7 @@
 ## P23：默认 NCCL CTA 与真实训练 QKV Replay × DP RS
 
 [P23 实验报告](p23_nccl_cta_replay_training_20261201/EXPERIMENT_REPORT.md) 在 Qwen3-4B TP2/DP4 晚桶 Replay 路径上，对比 NCCL 默认调优与 `NCCL_MAX_CTAS=8`。NSYS 验证目标 RS 从 24 CTA 降至 8 CTA，两个设置均在 8/8 rank 观察到 Replay GEMM × RS Kernel 交叠；但 CTA cap 也同时降低大型 TP AG/AR 的 CTA 数。三组无 profiler 配对步时方向不一致，启动中位数差仅 0.055%，没有稳定真实训练收益。CTA 优化方向 **NO-GO**，当前配置保留 NCCL 默认自动调优；完整逐 rank 数据、trace 校验和复现命令见报告附录。
+
+## P24：原生重叠与高强度主动 Replay 下的 CTA 自适应能力
+
+[P24 实验报告](p24_nccl_cta_adaptive_overlap_20261202/EXPERIMENT_REPORT.md) 与 [实验设计](p24_nccl_cta_adaptive_overlap_20261202/DESIGN.md) 在 Qwen3-4B TP2/DP4 的原生训练重叠、三层 QKV 主动 Replay × DP RS 两种场景中比较 NCCL default、固定 8 CTA、固定 32 CTA。七个条件各完成三次无 Profiler 独立训练；正确性覆盖 8 rank 的完整梯度分片与更新参数哈希。固定 CTA 影响大型 AG/RS/AR 多种操作，未稳定改善 Step Time；主动 Replay 场景 cap8/32 中位步时分别慢 0.98%/2.31%。CTA 优化方向 **NO-GO**，保留 NCCL 默认自动调优。详细 trace 诊断、长 step 异常、显存/正确性统计和本地大型 Trace 路径见报告附录。

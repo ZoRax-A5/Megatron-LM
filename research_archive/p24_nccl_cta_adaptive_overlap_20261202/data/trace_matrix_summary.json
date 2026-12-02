@@ -1,0 +1,1934 @@
+{
+  "native:default": {
+    "nccl_kernel_count": 10464,
+    "cta_frequency": {
+      "allgather:24": 296,
+      "allreduce:1": 264,
+      "allreduce:4": 8,
+      "allreduce:24": 9344,
+      "broadcast:1": 64,
+      "broadcast:2": 192,
+      "reducescatter:24": 296
+    },
+    "nccl_gemm_kernel_pairs": [
+      {
+        "rank": 0,
+        "trace_pid": 18425518,
+        "nccl_kernel_count": 1308,
+        "gemm_kernel_count": 3480,
+        "overlapping_kernel_pairs": 678,
+        "overlapping_gemm_kernels": 678,
+        "pair_overlap_union_ms": 93.48765,
+        "pair_overlap_by_operation": {
+          "allreduce": {
+            "pairs": 584,
+            "overlap_union_ms": 75.438819
+          },
+          "reducescatter": {
+            "pairs": 94,
+            "overlap_union_ms": 19.204889
+          }
+        }
+      },
+      {
+        "rank": 1,
+        "trace_pid": 18425548,
+        "nccl_kernel_count": 1308,
+        "gemm_kernel_count": 3480,
+        "overlapping_kernel_pairs": 678,
+        "overlapping_gemm_kernels": 678,
+        "pair_overlap_union_ms": 103.121172,
+        "pair_overlap_by_operation": {
+          "allreduce": {
+            "pairs": 584,
+            "overlap_union_ms": 85.150015
+          },
+          "reducescatter": {
+            "pairs": 94,
+            "overlap_union_ms": 18.758895
+          }
+        }
+      },
+      {
+        "rank": 2,
+        "trace_pid": 18425625,
+        "nccl_kernel_count": 1308,
+        "gemm_kernel_count": 3480,
+        "overlapping_kernel_pairs": 649,
+        "overlapping_gemm_kernels": 649,
+        "pair_overlap_union_ms": 102.339658,
+        "pair_overlap_by_operation": {
+          "allreduce": {
+            "pairs": 578,
+            "overlap_union_ms": 90.049354
+          },
+          "reducescatter": {
+            "pairs": 71,
+            "overlap_union_ms": 12.290304
+          }
+        }
+      },
+      {
+        "rank": 3,
+        "trace_pid": 18425654,
+        "nccl_kernel_count": 1308,
+        "gemm_kernel_count": 3480,
+        "overlapping_kernel_pairs": 649,
+        "overlapping_gemm_kernels": 649,
+        "pair_overlap_union_ms": 96.211773,
+        "pair_overlap_by_operation": {
+          "allreduce": {
+            "pairs": 578,
+            "overlap_union_ms": 84.078124
+          },
+          "reducescatter": {
+            "pairs": 71,
+            "overlap_union_ms": 12.133649
+          }
+        }
+      },
+      {
+        "rank": 4,
+        "trace_pid": 18425723,
+        "nccl_kernel_count": 1308,
+        "gemm_kernel_count": 3480,
+        "overlapping_kernel_pairs": 670,
+        "overlapping_gemm_kernels": 670,
+        "pair_overlap_union_ms": 95.595328,
+        "pair_overlap_by_operation": {
+          "allreduce": {
+            "pairs": 580,
+            "overlap_union_ms": 78.204032
+          },
+          "reducescatter": {
+            "pairs": 90,
+            "overlap_union_ms": 18.445024
+          }
+        }
+      },
+      {
+        "rank": 5,
+        "trace_pid": 18425803,
+        "nccl_kernel_count": 1308,
+        "gemm_kernel_count": 3480,
+        "overlapping_kernel_pairs": 673,
+        "overlapping_gemm_kernels": 673,
+        "pair_overlap_union_ms": 109.287234,
+        "pair_overlap_by_operation": {
+          "allreduce": {
+            "pairs": 583,
+            "overlap_union_ms": 92.110735
+          },
+          "reducescatter": {
+            "pairs": 90,
+            "overlap_union_ms": 18.737235
+          }
+        }
+      },
+      {
+        "rank": 6,
+        "trace_pid": 18425832,
+        "nccl_kernel_count": 1308,
+        "gemm_kernel_count": 3480,
+        "overlapping_kernel_pairs": 674,
+        "overlapping_gemm_kernels": 674,
+        "pair_overlap_union_ms": 98.827577,
+        "pair_overlap_by_operation": {
+          "allreduce": {
+            "pairs": 581,
+            "overlap_union_ms": 81.029078
+          },
+          "reducescatter": {
+            "pairs": 93,
+            "overlap_union_ms": 19.154179
+          }
+        }
+      },
+      {
+        "rank": 7,
+        "trace_pid": 18425909,
+        "nccl_kernel_count": 1308,
+        "gemm_kernel_count": 3480,
+        "overlapping_kernel_pairs": 677,
+        "overlapping_gemm_kernels": 677,
+        "pair_overlap_union_ms": 97.828692,
+        "pair_overlap_by_operation": {
+          "allreduce": {
+            "pairs": 583,
+            "overlap_union_ms": 79.926794
+          },
+          "reducescatter": {
+            "pairs": 94,
+            "overlap_union_ms": 18.635111
+          }
+        }
+      }
+    ],
+    "rank_native_rs_gemm_intersection_ms": {
+      "0": 56.418959,
+      "1": 56.032155,
+      "2": 27.907648,
+      "3": 28.188155,
+      "4": 50.931458,
+      "5": 52.389625,
+      "6": 57.39746,
+      "7": 58.00574
+    },
+    "rank_active_replay_rs_intersection_ms": {
+      "0": 0.0,
+      "1": 0.0,
+      "2": 0.0,
+      "3": 0.0,
+      "4": 0.0,
+      "5": 0.0,
+      "6": 0.0,
+      "7": 0.0
+    },
+    "replay_target_task_count": 0,
+    "replay_target_overlap_ranks": [],
+    "replay_target_overlap_ms_by_rank": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0
+    },
+    "target_group0": {
+      "bucket_numel": [
+        45225216
+      ],
+      "bucket_dtype": [
+        "torch.float32"
+      ],
+      "rs_tensor_numel": [
+        11306304,
+        45225216
+      ],
+      "rs_tensor_bytes": [
+        45225216,
+        180900864
+      ],
+      "rank_intersections": [
+        {
+          "rank": 0,
+          "group_ordinal": 0,
+          "rs_kernel_count": 1,
+          "rs_cta": [
+            24
+          ],
+          "target_replay_gemm_count": 0,
+          "overlapping_kernel_pairs": 0,
+          "replay_gemm_rs_intersection_union_ms": 0.0
+        },
+        {
+          "rank": 1,
+          "group_ordinal": 0,
+          "rs_kernel_count": 1,
+          "rs_cta": [
+            24
+          ],
+          "target_replay_gemm_count": 0,
+          "overlapping_kernel_pairs": 0,
+          "replay_gemm_rs_intersection_union_ms": 0.0
+        },
+        {
+          "rank": 2,
+          "group_ordinal": 0,
+          "rs_kernel_count": 1,
+          "rs_cta": [
+            24
+          ],
+          "target_replay_gemm_count": 0,
+          "overlapping_kernel_pairs": 0,
+          "replay_gemm_rs_intersection_union_ms": 0.0
+        },
+        {
+          "rank": 3,
+          "group_ordinal": 0,
+          "rs_kernel_count": 1,
+          "rs_cta": [
+            24
+          ],
+          "target_replay_gemm_count": 0,
+          "overlapping_kernel_pairs": 0,
+          "replay_gemm_rs_intersection_union_ms": 0.0
+        },
+        {
+          "rank": 4,
+          "group_ordinal": 0,
+          "rs_kernel_count": 1,
+          "rs_cta": [
+            24
+          ],
+          "target_replay_gemm_count": 0,
+          "overlapping_kernel_pairs": 0,
+          "replay_gemm_rs_intersection_union_ms": 0.0
+        },
+        {
+          "rank": 5,
+          "group_ordinal": 0,
+          "rs_kernel_count": 1,
+          "rs_cta": [
+            24
+          ],
+          "target_replay_gemm_count": 0,
+          "overlapping_kernel_pairs": 0,
+          "replay_gemm_rs_intersection_union_ms": 0.0
+        },
+        {
+          "rank": 6,
+          "group_ordinal": 0,
+          "rs_kernel_count": 1,
+          "rs_cta": [
+            24
+          ],
+          "target_replay_gemm_count": 0,
+          "overlapping_kernel_pairs": 0,
+          "replay_gemm_rs_intersection_union_ms": 0.0
+        },
+        {
+          "rank": 7,
+          "group_ordinal": 0,
+          "rs_kernel_count": 1,
+          "rs_cta": [
+            24
+          ],
+          "target_replay_gemm_count": 0,
+          "overlapping_kernel_pairs": 0,
+          "replay_gemm_rs_intersection_union_ms": 0.0
+        }
+      ],
+      "overlap_ranks": [],
+      "overlap_union_ms_by_rank": {
+        "0": 0.0,
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0
+      }
+    }
+  },
+  "native:cta8": {
+    "nccl_kernel_count": 10464,
+    "cta_frequency": {
+      "allgather:8": 296,
+      "allreduce:1": 264,
+      "allreduce:4": 8,
+      "allreduce:8": 9344,
+      "broadcast:1": 64,
+      "broadcast:2": 192,
+      "reducescatter:8": 296
+    },
+    "nccl_gemm_kernel_pairs": [
+      {
+        "rank": 0,
+        "trace_pid": 18527122,
+        "nccl_kernel_count": 1308,
+        "gemm_kernel_count": 3480,
+        "overlapping_kernel_pairs": 716,
+        "overlapping_gemm_kernels": 715,
+        "pair_overlap_union_ms": 124.13832,
+        "pair_overlap_by_operation": {
+          "allreduce": {
+            "pairs": 580,
+            "overlap_union_ms": 107.662633
+          },
+          "reducescatter": {
+            "pairs": 136,
+            "overlap_union_ms": 18.022178
+          }
+        }
+      },
+      {
+        "rank": 1,
+        "trace_pid": 18527131,
+        "nccl_kernel_count": 1308,
+        "gemm_kernel_count": 3480,
+        "overlapping_kernel_pairs": 715,
+        "overlapping_gemm_kernels": 714,
+        "pair_overlap_union_ms": 132.039528,
+        "pair_overlap_by_operation": {
+          "allreduce": {
+            "pairs": 583,
+            "overlap_union_ms": 115.704963
+          },
+          "reducescatter": {
+            "pairs": 132,
+            "overlap_union_ms": 17.643136
+          }
+        }
+      },
+      {
+        "rank": 2,
+        "trace_pid": 18527146,
+        "nccl_kernel_count": 1308,
+        "gemm_kernel_count": 3480,
+        "overlapping_kernel_pairs": 765,
+        "overlapping_gemm_kernels": 752,
+        "pair_overlap_union_ms": 132.818673,
+        "pair_overlap_by_operation": {
+          "allreduce": {
+            "pairs": 581,
+            "overlap_union_ms": 111.021448
+          },
+          "reducescatter": {
+            "pairs": 184,
+            "overlap_union_ms": 28.882286
+          }
+        }
+      },
+      {
+        "rank": 3,
+        "trace_pid": 18527193,
+        "nccl_kernel_count": 1308,
+        "gemm_kernel_count": 3480,
+        "overlapping_kernel_pairs": 767,
+        "overlapping_gemm_kernels": 736,
+        "pair_overlap_union_ms": 133.101035,
+        "pair_overlap_by_operation": {
+          "allreduce": {
+            "pairs": 583,
+            "overlap_union_ms": 111.797214
+          },
+          "reducescatter": {
+            "pairs": 184,
+            "overlap_union_ms": 28.436934
+          }
+        }
+      },
+      {
+        "rank": 4,
+        "trace_pid": 18527226,
+        "nccl_kernel_count": 1308,
+        "gemm_kernel_count": 3480,
+        "overlapping_kernel_pairs": 746,
+        "overlapping_gemm_kernels": 741,
+        "pair_overlap_union_ms": 130.839341,
+        "pair_overlap_by_operation": {
+          "allreduce": {
+            "pairs": 583,
+            "overlap_union_ms": 111.043912
+          },
+          "reducescatter": {
+            "pairs": 163,
+            "overlap_union_ms": 24.428166
+          }
+        }
+      },
+      {
+        "rank": 5,
+        "trace_pid": 18527270,
+        "nccl_kernel_count": 1308,
+        "gemm_kernel_count": 3480,
+        "overlapping_kernel_pairs": 746,
+        "overlapping_gemm_kernels": 735,
+        "pair_overlap_union_ms": 130.839409,
+        "pair_overlap_by_operation": {
+          "allreduce": {
+            "pairs": 584,
+            "overlap_union_ms": 111.300307
+          },
+          "reducescatter": {
+            "pairs": 162,
+            "overlap_union_ms": 24.416542
+          }
+        }
+      },
+      {
+        "rank": 6,
+        "trace_pid": 18527454,
+        "nccl_kernel_count": 1308,
+        "gemm_kernel_count": 3480,
+        "overlapping_kernel_pairs": 788,
+        "overlapping_gemm_kernels": 761,
+        "pair_overlap_union_ms": 139.741014,
+        "pair_overlap_by_operation": {
+          "allreduce": {
+            "pairs": 583,
+            "overlap_union_ms": 111.781893
+          },
+          "reducescatter": {
+            "pairs": 205,
+            "overlap_union_ms": 35.389044
+          }
+        }
+      },
+      {
+        "rank": 7,
+        "trace_pid": 18527623,
+        "nccl_kernel_count": 1308,
+        "gemm_kernel_count": 3480,
+        "overlapping_kernel_pairs": 784,
+        "overlapping_gemm_kernels": 766,
+        "pair_overlap_union_ms": 136.43198,
+        "pair_overlap_by_operation": {
+          "allreduce": {
+            "pairs": 584,
+            "overlap_union_ms": 109.174664
+          },
+          "reducescatter": {
+            "pairs": 200,
+            "overlap_union_ms": 34.336112
+          }
+        }
+      }
+    ],
+    "rank_native_rs_gemm_intersection_ms": {
+      "0": 57.205053,
+      "1": 56.596785,
+      "2": 70.823081,
+      "3": 70.274402,
+      "4": 64.138549,
+      "5": 64.645208,
+      "6": 76.888876,
+      "7": 76.153347
+    },
+    "rank_active_replay_rs_intersection_ms": {
+      "0": 0.0,
+      "1": 0.0,
+      "2": 0.0,
+      "3": 0.0,
+      "4": 0.0,
+      "5": 0.0,
+      "6": 0.0,
+      "7": 0.0
+    },
+    "replay_target_task_count": 0,
+    "replay_target_overlap_ranks": [],
+    "replay_target_overlap_ms_by_rank": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0
+    },
+    "target_group0": {
+      "bucket_numel": [
+        45225216
+      ],
+      "bucket_dtype": [
+        "torch.float32"
+      ],
+      "rs_tensor_numel": [
+        11306304,
+        45225216
+      ],
+      "rs_tensor_bytes": [
+        45225216,
+        180900864
+      ],
+      "rank_intersections": [
+        {
+          "rank": 0,
+          "group_ordinal": 0,
+          "rs_kernel_count": 1,
+          "rs_cta": [
+            8
+          ],
+          "target_replay_gemm_count": 0,
+          "overlapping_kernel_pairs": 0,
+          "replay_gemm_rs_intersection_union_ms": 0.0
+        },
+        {
+          "rank": 1,
+          "group_ordinal": 0,
+          "rs_kernel_count": 1,
+          "rs_cta": [
+            8
+          ],
+          "target_replay_gemm_count": 0,
+          "overlapping_kernel_pairs": 0,
+          "replay_gemm_rs_intersection_union_ms": 0.0
+        },
+        {
+          "rank": 2,
+          "group_ordinal": 0,
+          "rs_kernel_count": 1,
+          "rs_cta": [
+            8
+          ],
+          "target_replay_gemm_count": 0,
+          "overlapping_kernel_pairs": 0,
+          "replay_gemm_rs_intersection_union_ms": 0.0
+        },
+        {
+          "rank": 3,
+          "group_ordinal": 0,
+          "rs_kernel_count": 1,
+          "rs_cta": [
+            8
+          ],
+          "target_replay_gemm_count": 0,
+          "overlapping_kernel_pairs": 0,
+          "replay_gemm_rs_intersection_union_ms": 0.0
+        },
+        {
+          "rank": 4,
+          "group_ordinal": 0,
+          "rs_kernel_count": 1,
+          "rs_cta": [
+            8
+          ],
+          "target_replay_gemm_count": 0,
+          "overlapping_kernel_pairs": 0,
+          "replay_gemm_rs_intersection_union_ms": 0.0
+        },
+        {
+          "rank": 5,
+          "group_ordinal": 0,
+          "rs_kernel_count": 1,
+          "rs_cta": [
+            8
+          ],
+          "target_replay_gemm_count": 0,
+          "overlapping_kernel_pairs": 0,
+          "replay_gemm_rs_intersection_union_ms": 0.0
+        },
+        {
+          "rank": 6,
+          "group_ordinal": 0,
+          "rs_kernel_count": 1,
+          "rs_cta": [
+            8
+          ],
+          "target_replay_gemm_count": 0,
+          "overlapping_kernel_pairs": 0,
+          "replay_gemm_rs_intersection_union_ms": 0.0
+        },
+        {
+          "rank": 7,
+          "group_ordinal": 0,
+          "rs_kernel_count": 1,
+          "rs_cta": [
+            8
+          ],
+          "target_replay_gemm_count": 0,
+          "overlapping_kernel_pairs": 0,
+          "replay_gemm_rs_intersection_union_ms": 0.0
+        }
+      ],
+      "overlap_ranks": [],
+      "overlap_union_ms_by_rank": {
+        "0": 0.0,
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0
+      }
+    }
+  },
+  "native:cta32": {
+    "nccl_kernel_count": 10464,
+    "cta_frequency": {
+      "allgather:32": 296,
+      "allreduce:1": 264,
+      "allreduce:4": 8,
+      "allreduce:32": 9344,
+      "broadcast:1": 64,
+      "broadcast:2": 192,
+      "reducescatter:32": 296
+    },
+    "nccl_gemm_kernel_pairs": [
+      {
+        "rank": 0,
+        "trace_pid": 18558137,
+        "nccl_kernel_count": 1308,
+        "gemm_kernel_count": 3480,
+        "overlapping_kernel_pairs": 662,
+        "overlapping_gemm_kernels": 662,
+        "pair_overlap_union_ms": 92.106905,
+        "pair_overlap_by_operation": {
+          "allreduce": {
+            "pairs": 580,
+            "overlap_union_ms": 73.55004
+          },
+          "reducescatter": {
+            "pairs": 82,
+            "overlap_union_ms": 18.707265
+          }
+        }
+      },
+      {
+        "rank": 1,
+        "trace_pid": 18558167,
+        "nccl_kernel_count": 1308,
+        "gemm_kernel_count": 3480,
+        "overlapping_kernel_pairs": 666,
+        "overlapping_gemm_kernels": 666,
+        "pair_overlap_union_ms": 107.63101,
+        "pair_overlap_by_operation": {
+          "allreduce": {
+            "pairs": 583,
+            "overlap_union_ms": 88.811049
+          },
+          "reducescatter": {
+            "pairs": 83,
+            "overlap_union_ms": 18.930616
+          }
+        }
+      },
+      {
+        "rank": 2,
+        "trace_pid": 18558213,
+        "nccl_kernel_count": 1308,
+        "gemm_kernel_count": 3480,
+        "overlapping_kernel_pairs": 666,
+        "overlapping_gemm_kernels": 666,
+        "pair_overlap_union_ms": 95.14901,
+        "pair_overlap_by_operation": {
+          "allreduce": {
+            "pairs": 584,
+            "overlap_union_ms": 76.31716
+          },
+          "reducescatter": {
+            "pairs": 82,
+            "overlap_union_ms": 18.945194
+          }
+        }
+      },
+      {
+        "rank": 3,
+        "trace_pid": 18558287,
+        "nccl_kernel_count": 1308,
+        "gemm_kernel_count": 3480,
+        "overlapping_kernel_pairs": 667,
+        "overlapping_gemm_kernels": 667,
+        "pair_overlap_union_ms": 97.430612,
+        "pair_overlap_by_operation": {
+          "allreduce": {
+            "pairs": 584,
+            "overlap_union_ms": 78.089454
+          },
+          "reducescatter": {
+            "pairs": 83,
+            "overlap_union_ms": 19.42743
+          }
+        }
+      },
+      {
+        "rank": 4,
+        "trace_pid": 18558369,
+        "nccl_kernel_count": 1308,
+        "gemm_kernel_count": 3480,
+        "overlapping_kernel_pairs": 656,
+        "overlapping_gemm_kernels": 656,
+        "pair_overlap_union_ms": 101.710552,
+        "pair_overlap_by_operation": {
+          "allreduce": {
+            "pairs": 584,
+            "overlap_union_ms": 86.994098
+          },
+          "reducescatter": {
+            "pairs": 72,
+            "overlap_union_ms": 14.716454
+          }
+        }
+      },
+      {
+        "rank": 5,
+        "trace_pid": 18558396,
+        "nccl_kernel_count": 1308,
+        "gemm_kernel_count": 3480,
+        "overlapping_kernel_pairs": 650,
+        "overlapping_gemm_kernels": 650,
+        "pair_overlap_union_ms": 88.545722,
+        "pair_overlap_by_operation": {
+          "allreduce": {
+            "pairs": 579,
+            "overlap_union_ms": 74.467998
+          },
+          "reducescatter": {
+            "pairs": 71,
+            "overlap_union_ms": 14.077724
+          }
+        }
+      },
+      {
+        "rank": 6,
+        "trace_pid": 18558480,
+        "nccl_kernel_count": 1308,
+        "gemm_kernel_count": 3480,
+        "overlapping_kernel_pairs": 664,
+        "overlapping_gemm_kernels": 664,
+        "pair_overlap_union_ms": 97.726153,
+        "pair_overlap_by_operation": {
+          "allreduce": {
+            "pairs": 582,
+            "overlap_union_ms": 79.048353
+          },
+          "reducescatter": {
+            "pairs": 82,
+            "overlap_union_ms": 18.792264
+          }
+        }
+      },
+      {
+        "rank": 7,
+        "trace_pid": 18558562,
+        "nccl_kernel_count": 1308,
+        "gemm_kernel_count": 3480,
+        "overlapping_kernel_pairs": 664,
+        "overlapping_gemm_kernels": 664,
+        "pair_overlap_union_ms": 98.597365,
+        "pair_overlap_by_operation": {
+          "allreduce": {
+            "pairs": 581,
+            "overlap_union_ms": 79.660937
+          },
+          "reducescatter": {
+            "pairs": 83,
+            "overlap_union_ms": 19.04718
+          }
+        }
+      }
+    ],
+    "rank_native_rs_gemm_intersection_ms": {
+      "0": 37.022879,
+      "1": 37.329043,
+      "2": 36.828499,
+      "3": 37.923316,
+      "4": 28.050342,
+      "5": 26.090007,
+      "6": 37.931245,
+      "7": 38.218552
+    },
+    "rank_active_replay_rs_intersection_ms": {
+      "0": 0.0,
+      "1": 0.0,
+      "2": 0.0,
+      "3": 0.0,
+      "4": 0.0,
+      "5": 0.0,
+      "6": 0.0,
+      "7": 0.0
+    },
+    "replay_target_task_count": 0,
+    "replay_target_overlap_ranks": [],
+    "replay_target_overlap_ms_by_rank": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0
+    },
+    "target_group0": {
+      "bucket_numel": [
+        45225216
+      ],
+      "bucket_dtype": [
+        "torch.float32"
+      ],
+      "rs_tensor_numel": [
+        11306304,
+        45225216
+      ],
+      "rs_tensor_bytes": [
+        45225216,
+        180900864
+      ],
+      "rank_intersections": [
+        {
+          "rank": 0,
+          "group_ordinal": 0,
+          "rs_kernel_count": 1,
+          "rs_cta": [
+            32
+          ],
+          "target_replay_gemm_count": 0,
+          "overlapping_kernel_pairs": 0,
+          "replay_gemm_rs_intersection_union_ms": 0.0
+        },
+        {
+          "rank": 1,
+          "group_ordinal": 0,
+          "rs_kernel_count": 1,
+          "rs_cta": [
+            32
+          ],
+          "target_replay_gemm_count": 0,
+          "overlapping_kernel_pairs": 0,
+          "replay_gemm_rs_intersection_union_ms": 0.0
+        },
+        {
+          "rank": 2,
+          "group_ordinal": 0,
+          "rs_kernel_count": 1,
+          "rs_cta": [
+            32
+          ],
+          "target_replay_gemm_count": 0,
+          "overlapping_kernel_pairs": 0,
+          "replay_gemm_rs_intersection_union_ms": 0.0
+        },
+        {
+          "rank": 3,
+          "group_ordinal": 0,
+          "rs_kernel_count": 1,
+          "rs_cta": [
+            32
+          ],
+          "target_replay_gemm_count": 0,
+          "overlapping_kernel_pairs": 0,
+          "replay_gemm_rs_intersection_union_ms": 0.0
+        },
+        {
+          "rank": 4,
+          "group_ordinal": 0,
+          "rs_kernel_count": 1,
+          "rs_cta": [
+            32
+          ],
+          "target_replay_gemm_count": 0,
+          "overlapping_kernel_pairs": 0,
+          "replay_gemm_rs_intersection_union_ms": 0.0
+        },
+        {
+          "rank": 5,
+          "group_ordinal": 0,
+          "rs_kernel_count": 1,
+          "rs_cta": [
+            32
+          ],
+          "target_replay_gemm_count": 0,
+          "overlapping_kernel_pairs": 0,
+          "replay_gemm_rs_intersection_union_ms": 0.0
+        },
+        {
+          "rank": 6,
+          "group_ordinal": 0,
+          "rs_kernel_count": 1,
+          "rs_cta": [
+            32
+          ],
+          "target_replay_gemm_count": 0,
+          "overlapping_kernel_pairs": 0,
+          "replay_gemm_rs_intersection_union_ms": 0.0
+        },
+        {
+          "rank": 7,
+          "group_ordinal": 0,
+          "rs_kernel_count": 1,
+          "rs_cta": [
+            32
+          ],
+          "target_replay_gemm_count": 0,
+          "overlapping_kernel_pairs": 0,
+          "replay_gemm_rs_intersection_union_ms": 0.0
+        }
+      ],
+      "overlap_ranks": [],
+      "overlap_union_ms_by_rank": {
+        "0": 0.0,
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0
+      }
+    }
+  },
+  "replay:default": {
+    "nccl_kernel_count": 10464,
+    "cta_frequency": {
+      "allgather:24": 296,
+      "allreduce:1": 264,
+      "allreduce:4": 8,
+      "allreduce:24": 9344,
+      "broadcast:1": 64,
+      "broadcast:2": 192,
+      "reducescatter:24": 296
+    },
+    "nccl_gemm_kernel_pairs": [
+      {
+        "rank": 0,
+        "trace_pid": 18361576,
+        "nccl_kernel_count": 1308,
+        "gemm_kernel_count": 3504,
+        "overlapping_kernel_pairs": 679,
+        "overlapping_gemm_kernels": 678,
+        "pair_overlap_union_ms": 99.601501,
+        "pair_overlap_by_operation": {
+          "allreduce": {
+            "pairs": 576,
+            "overlap_union_ms": 77.85285
+          },
+          "reducescatter": {
+            "pairs": 103,
+            "overlap_union_ms": 24.914237
+          }
+        }
+      },
+      {
+        "rank": 1,
+        "trace_pid": 18361594,
+        "nccl_kernel_count": 1308,
+        "gemm_kernel_count": 3504,
+        "overlapping_kernel_pairs": 687,
+        "overlapping_gemm_kernels": 686,
+        "pair_overlap_union_ms": 113.437829,
+        "pair_overlap_by_operation": {
+          "allreduce": {
+            "pairs": 582,
+            "overlap_union_ms": 91.391937
+          },
+          "reducescatter": {
+            "pairs": 105,
+            "overlap_union_ms": 24.102329
+          }
+        }
+      },
+      {
+        "rank": 2,
+        "trace_pid": 18361623,
+        "nccl_kernel_count": 1308,
+        "gemm_kernel_count": 3504,
+        "overlapping_kernel_pairs": 687,
+        "overlapping_gemm_kernels": 686,
+        "pair_overlap_union_ms": 102.021138,
+        "pair_overlap_by_operation": {
+          "allreduce": {
+            "pairs": 582,
+            "overlap_union_ms": 80.943442
+          },
+          "reducescatter": {
+            "pairs": 105,
+            "overlap_union_ms": 25.965183
+          }
+        }
+      },
+      {
+        "rank": 3,
+        "trace_pid": 18361678,
+        "nccl_kernel_count": 1308,
+        "gemm_kernel_count": 3504,
+        "overlapping_kernel_pairs": 686,
+        "overlapping_gemm_kernels": 686,
+        "pair_overlap_union_ms": 101.380408,
+        "pair_overlap_by_operation": {
+          "allreduce": {
+            "pairs": 583,
+            "overlap_union_ms": 79.589559
+          },
+          "reducescatter": {
+            "pairs": 103,
+            "overlap_union_ms": 23.008412
+          }
+        }
+      },
+      {
+        "rank": 4,
+        "trace_pid": 18361705,
+        "nccl_kernel_count": 1308,
+        "gemm_kernel_count": 3504,
+        "overlapping_kernel_pairs": 651,
+        "overlapping_gemm_kernels": 651,
+        "pair_overlap_union_ms": 99.663499,
+        "pair_overlap_by_operation": {
+          "allreduce": {
+            "pairs": 579,
+            "overlap_union_ms": 87.333359
+          },
+          "reducescatter": {
+            "pairs": 72,
+            "overlap_union_ms": 12.443196
+          }
+        }
+      },
+      {
+        "rank": 5,
+        "trace_pid": 18361820,
+        "nccl_kernel_count": 1308,
+        "gemm_kernel_count": 3504,
+        "overlapping_kernel_pairs": 647,
+        "overlapping_gemm_kernels": 647,
+        "pair_overlap_union_ms": 90.302112,
+        "pair_overlap_by_operation": {
+          "allreduce": {
+            "pairs": 577,
+            "overlap_union_ms": 78.421639
+          },
+          "reducescatter": {
+            "pairs": 70,
+            "overlap_union_ms": 11.880473
+          }
+        }
+      },
+      {
+        "rank": 6,
+        "trace_pid": 18361920,
+        "nccl_kernel_count": 1308,
+        "gemm_kernel_count": 3504,
+        "overlapping_kernel_pairs": 692,
+        "overlapping_gemm_kernels": 690,
+        "pair_overlap_union_ms": 112.108738,
+        "pair_overlap_by_operation": {
+          "allreduce": {
+            "pairs": 583,
+            "overlap_union_ms": 89.855777
+          },
+          "reducescatter": {
+            "pairs": 109,
+            "overlap_union_ms": 27.628769
+          }
+        }
+      },
+      {
+        "rank": 7,
+        "trace_pid": 18361968,
+        "nccl_kernel_count": 1308,
+        "gemm_kernel_count": 3504,
+        "overlapping_kernel_pairs": 690,
+        "overlapping_gemm_kernels": 690,
+        "pair_overlap_union_ms": 97.960885,
+        "pair_overlap_by_operation": {
+          "allreduce": {
+            "pairs": 582,
+            "overlap_union_ms": 75.80307
+          },
+          "reducescatter": {
+            "pairs": 108,
+            "overlap_union_ms": 23.669172
+          }
+        }
+      }
+    ],
+    "rank_native_rs_gemm_intersection_ms": {
+      "0": 61.665451,
+      "1": 61.122907,
+      "2": 64.368439,
+      "3": 59.329153,
+      "4": 28.789849,
+      "5": 27.975145,
+      "6": 66.555233,
+      "7": 62.078067
+    },
+    "rank_active_replay_rs_intersection_ms": {
+      "0": 0.947613,
+      "1": 0.947325,
+      "2": 0.948704,
+      "3": 0.959357,
+      "4": 0.0,
+      "5": 0.0,
+      "6": 0.949504,
+      "7": 0.950845
+    },
+    "replay_target_task_count": 24,
+    "replay_target_overlap_ranks": [
+      0,
+      1,
+      2,
+      3,
+      6,
+      7
+    ],
+    "replay_target_overlap_ms_by_rank": {
+      "0": 0.947613,
+      "1": 0.947325,
+      "2": 0.948704,
+      "3": 0.959357,
+      "4": 0.0,
+      "5": 0.0,
+      "6": 0.9495039999999999,
+      "7": 0.9508449999999999
+    },
+    "target_group0": {
+      "bucket_numel": [
+        45225216
+      ],
+      "bucket_dtype": [
+        "torch.float32"
+      ],
+      "rs_tensor_numel": [
+        11306304,
+        45225216
+      ],
+      "rs_tensor_bytes": [
+        45225216,
+        180900864
+      ],
+      "rank_intersections": [
+        {
+          "rank": 0,
+          "group_ordinal": 0,
+          "rs_kernel_count": 1,
+          "rs_cta": [
+            24
+          ],
+          "target_replay_gemm_count": 3,
+          "overlapping_kernel_pairs": 3,
+          "replay_gemm_rs_intersection_union_ms": 0.788285
+        },
+        {
+          "rank": 1,
+          "group_ordinal": 0,
+          "rs_kernel_count": 1,
+          "rs_cta": [
+            24
+          ],
+          "target_replay_gemm_count": 3,
+          "overlapping_kernel_pairs": 3,
+          "replay_gemm_rs_intersection_union_ms": 0.789693
+        },
+        {
+          "rank": 2,
+          "group_ordinal": 0,
+          "rs_kernel_count": 1,
+          "rs_cta": [
+            24
+          ],
+          "target_replay_gemm_count": 3,
+          "overlapping_kernel_pairs": 3,
+          "replay_gemm_rs_intersection_union_ms": 0.789056
+        },
+        {
+          "rank": 3,
+          "group_ordinal": 0,
+          "rs_kernel_count": 1,
+          "rs_cta": [
+            24
+          ],
+          "target_replay_gemm_count": 3,
+          "overlapping_kernel_pairs": 3,
+          "replay_gemm_rs_intersection_union_ms": 0.793597
+        },
+        {
+          "rank": 4,
+          "group_ordinal": 0,
+          "rs_kernel_count": 1,
+          "rs_cta": [
+            24
+          ],
+          "target_replay_gemm_count": 3,
+          "overlapping_kernel_pairs": 0,
+          "replay_gemm_rs_intersection_union_ms": 0.0
+        },
+        {
+          "rank": 5,
+          "group_ordinal": 0,
+          "rs_kernel_count": 1,
+          "rs_cta": [
+            24
+          ],
+          "target_replay_gemm_count": 3,
+          "overlapping_kernel_pairs": 0,
+          "replay_gemm_rs_intersection_union_ms": 0.0
+        },
+        {
+          "rank": 6,
+          "group_ordinal": 0,
+          "rs_kernel_count": 1,
+          "rs_cta": [
+            24
+          ],
+          "target_replay_gemm_count": 3,
+          "overlapping_kernel_pairs": 3,
+          "replay_gemm_rs_intersection_union_ms": 0.792512
+        },
+        {
+          "rank": 7,
+          "group_ordinal": 0,
+          "rs_kernel_count": 1,
+          "rs_cta": [
+            24
+          ],
+          "target_replay_gemm_count": 3,
+          "overlapping_kernel_pairs": 3,
+          "replay_gemm_rs_intersection_union_ms": 0.792669
+        }
+      ],
+      "overlap_ranks": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      "overlap_union_ms_by_rank": {
+        "0": 0.788285,
+        "1": 0.789693,
+        "2": 0.789056,
+        "3": 0.793597,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.792512,
+        "7": 0.792669
+      }
+    }
+  },
+  "replay:cta8": {
+    "nccl_kernel_count": 10464,
+    "cta_frequency": {
+      "allgather:8": 296,
+      "allreduce:1": 264,
+      "allreduce:4": 8,
+      "allreduce:8": 9344,
+      "broadcast:1": 64,
+      "broadcast:2": 192,
+      "reducescatter:8": 296
+    },
+    "nccl_gemm_kernel_pairs": [
+      {
+        "rank": 0,
+        "trace_pid": 18459979,
+        "nccl_kernel_count": 1308,
+        "gemm_kernel_count": 3504,
+        "overlapping_kernel_pairs": 836,
+        "overlapping_gemm_kernels": 810,
+        "pair_overlap_union_ms": 160.578505,
+        "pair_overlap_by_operation": {
+          "allreduce": {
+            "pairs": 584,
+            "overlap_union_ms": 113.28604
+          },
+          "reducescatter": {
+            "pairs": 252,
+            "overlap_union_ms": 59.18746
+          }
+        }
+      },
+      {
+        "rank": 1,
+        "trace_pid": 18459988,
+        "nccl_kernel_count": 1308,
+        "gemm_kernel_count": 3504,
+        "overlapping_kernel_pairs": 838,
+        "overlapping_gemm_kernels": 826,
+        "pair_overlap_union_ms": 160.460589,
+        "pair_overlap_by_operation": {
+          "allreduce": {
+            "pairs": 584,
+            "overlap_union_ms": 112.065292
+          },
+          "reducescatter": {
+            "pairs": 254,
+            "overlap_union_ms": 58.788633
+          }
+        }
+      },
+      {
+        "rank": 2,
+        "trace_pid": 18460071,
+        "nccl_kernel_count": 1308,
+        "gemm_kernel_count": 3504,
+        "overlapping_kernel_pairs": 786,
+        "overlapping_gemm_kernels": 759,
+        "pair_overlap_union_ms": 144.109413,
+        "pair_overlap_by_operation": {
+          "allreduce": {
+            "pairs": 581,
+            "overlap_union_ms": 112.413022
+          },
+          "reducescatter": {
+            "pairs": 205,
+            "overlap_union_ms": 40.007625
+          }
+        }
+      },
+      {
+        "rank": 3,
+        "trace_pid": 18460148,
+        "nccl_kernel_count": 1308,
+        "gemm_kernel_count": 3504,
+        "overlapping_kernel_pairs": 783,
+        "overlapping_gemm_kernels": 777,
+        "pair_overlap_union_ms": 144.113009,
+        "pair_overlap_by_operation": {
+          "allreduce": {
+            "pairs": 582,
+            "overlap_union_ms": 112.087799
+          },
+          "reducescatter": {
+            "pairs": 201,
+            "overlap_union_ms": 39.210001
+          }
+        }
+      },
+      {
+        "rank": 4,
+        "trace_pid": 18460280,
+        "nccl_kernel_count": 1308,
+        "gemm_kernel_count": 3504,
+        "overlapping_kernel_pairs": 729,
+        "overlapping_gemm_kernels": 718,
+        "pair_overlap_union_ms": 132.468596,
+        "pair_overlap_by_operation": {
+          "allreduce": {
+            "pairs": 582,
+            "overlap_union_ms": 113.468818
+          },
+          "reducescatter": {
+            "pairs": 147,
+            "overlap_union_ms": 22.903652
+          }
+        }
+      },
+      {
+        "rank": 5,
+        "trace_pid": 18460420,
+        "nccl_kernel_count": 1308,
+        "gemm_kernel_count": 3504,
+        "overlapping_kernel_pairs": 722,
+        "overlapping_gemm_kernels": 719,
+        "pair_overlap_union_ms": 129.172638,
+        "pair_overlap_by_operation": {
+          "allreduce": {
+            "pairs": 582,
+            "overlap_union_ms": 110.599272
+          },
+          "reducescatter": {
+            "pairs": 140,
+            "overlap_union_ms": 21.205718
+          }
+        }
+      },
+      {
+        "rank": 6,
+        "trace_pid": 18460495,
+        "nccl_kernel_count": 1308,
+        "gemm_kernel_count": 3504,
+        "overlapping_kernel_pairs": 837,
+        "overlapping_gemm_kernels": 814,
+        "pair_overlap_union_ms": 156.369808,
+        "pair_overlap_by_operation": {
+          "allreduce": {
+            "pairs": 582,
+            "overlap_union_ms": 108.008099
+          },
+          "reducescatter": {
+            "pairs": 255,
+            "overlap_union_ms": 59.650131
+          }
+        }
+      },
+      {
+        "rank": 7,
+        "trace_pid": 18460638,
+        "nccl_kernel_count": 1308,
+        "gemm_kernel_count": 3504,
+        "overlapping_kernel_pairs": 839,
+        "overlapping_gemm_kernels": 824,
+        "pair_overlap_union_ms": 165.467635,
+        "pair_overlap_by_operation": {
+          "allreduce": {
+            "pairs": 584,
+            "overlap_union_ms": 116.952315
+          },
+          "reducescatter": {
+            "pairs": 255,
+            "overlap_union_ms": 59.78403
+          }
+        }
+      }
+    ],
+    "rank_native_rs_gemm_intersection_ms": {
+      "0": 110.831269,
+      "1": 110.827438,
+      "2": 81.606228,
+      "3": 80.571069,
+      "4": 63.751143,
+      "5": 63.83936,
+      "6": 111.63066,
+      "7": 112.24045
+    },
+    "rank_active_replay_rs_intersection_ms": {
+      "0": 0.747261,
+      "1": 0.757245,
+      "2": 0.0,
+      "3": 0.0,
+      "4": 0.758208,
+      "5": 0.754016,
+      "6": 0.752384,
+      "7": 0.753309
+    },
+    "replay_target_task_count": 24,
+    "replay_target_overlap_ranks": [
+      0,
+      1,
+      4,
+      5,
+      6,
+      7
+    ],
+    "replay_target_overlap_ms_by_rank": {
+      "0": 0.747261,
+      "1": 0.7572450000000001,
+      "2": 0.0,
+      "3": 0.0,
+      "4": 0.758208,
+      "5": 0.754016,
+      "6": 0.7523839999999999,
+      "7": 0.753309
+    },
+    "target_group0": {
+      "bucket_numel": [
+        45225216
+      ],
+      "bucket_dtype": [
+        "torch.float32"
+      ],
+      "rs_tensor_numel": [
+        11306304,
+        45225216
+      ],
+      "rs_tensor_bytes": [
+        45225216,
+        180900864
+      ],
+      "rank_intersections": [
+        {
+          "rank": 0,
+          "group_ordinal": 0,
+          "rs_kernel_count": 1,
+          "rs_cta": [
+            8
+          ],
+          "target_replay_gemm_count": 3,
+          "overlapping_kernel_pairs": 3,
+          "replay_gemm_rs_intersection_union_ms": 0.592317
+        },
+        {
+          "rank": 1,
+          "group_ordinal": 0,
+          "rs_kernel_count": 1,
+          "rs_cta": [
+            8
+          ],
+          "target_replay_gemm_count": 3,
+          "overlapping_kernel_pairs": 3,
+          "replay_gemm_rs_intersection_union_ms": 0.601021
+        },
+        {
+          "rank": 2,
+          "group_ordinal": 0,
+          "rs_kernel_count": 1,
+          "rs_cta": [
+            8
+          ],
+          "target_replay_gemm_count": 3,
+          "overlapping_kernel_pairs": 0,
+          "replay_gemm_rs_intersection_union_ms": 0.0
+        },
+        {
+          "rank": 3,
+          "group_ordinal": 0,
+          "rs_kernel_count": 1,
+          "rs_cta": [
+            8
+          ],
+          "target_replay_gemm_count": 3,
+          "overlapping_kernel_pairs": 0,
+          "replay_gemm_rs_intersection_union_ms": 0.0
+        },
+        {
+          "rank": 4,
+          "group_ordinal": 0,
+          "rs_kernel_count": 1,
+          "rs_cta": [
+            8
+          ],
+          "target_replay_gemm_count": 3,
+          "overlapping_kernel_pairs": 3,
+          "replay_gemm_rs_intersection_union_ms": 0.601888
+        },
+        {
+          "rank": 5,
+          "group_ordinal": 0,
+          "rs_kernel_count": 1,
+          "rs_cta": [
+            8
+          ],
+          "target_replay_gemm_count": 3,
+          "overlapping_kernel_pairs": 3,
+          "replay_gemm_rs_intersection_union_ms": 0.597792
+        },
+        {
+          "rank": 6,
+          "group_ordinal": 0,
+          "rs_kernel_count": 1,
+          "rs_cta": [
+            8
+          ],
+          "target_replay_gemm_count": 3,
+          "overlapping_kernel_pairs": 3,
+          "replay_gemm_rs_intersection_union_ms": 0.594784
+        },
+        {
+          "rank": 7,
+          "group_ordinal": 0,
+          "rs_kernel_count": 1,
+          "rs_cta": [
+            8
+          ],
+          "target_replay_gemm_count": 3,
+          "overlapping_kernel_pairs": 3,
+          "replay_gemm_rs_intersection_union_ms": 0.598015
+        }
+      ],
+      "overlap_ranks": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        7
+      ],
+      "overlap_union_ms_by_rank": {
+        "0": 0.592317,
+        "1": 0.601021,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.601888,
+        "5": 0.597792,
+        "6": 0.594784,
+        "7": 0.598015
+      }
+    }
+  },
+  "replay:cta32": {
+    "nccl_kernel_count": 10464,
+    "cta_frequency": {
+      "allgather:32": 296,
+      "allreduce:1": 264,
+      "allreduce:4": 8,
+      "allreduce:32": 9344,
+      "broadcast:1": 64,
+      "broadcast:2": 192,
+      "reducescatter:32": 296
+    },
+    "nccl_gemm_kernel_pairs": [
+      {
+        "rank": 0,
+        "trace_pid": 18492825,
+        "nccl_kernel_count": 1308,
+        "gemm_kernel_count": 3504,
+        "overlapping_kernel_pairs": 653,
+        "overlapping_gemm_kernels": 653,
+        "pair_overlap_union_ms": 95.112237,
+        "pair_overlap_by_operation": {
+          "allreduce": {
+            "pairs": 583,
+            "overlap_union_ms": 81.213824
+          },
+          "reducescatter": {
+            "pairs": 70,
+            "overlap_union_ms": 13.898413
+          }
+        }
+      },
+      {
+        "rank": 1,
+        "trace_pid": 18492827,
+        "nccl_kernel_count": 1308,
+        "gemm_kernel_count": 3504,
+        "overlapping_kernel_pairs": 653,
+        "overlapping_gemm_kernels": 653,
+        "pair_overlap_union_ms": 93.690916,
+        "pair_overlap_by_operation": {
+          "allreduce": {
+            "pairs": 583,
+            "overlap_union_ms": 79.74303
+          },
+          "reducescatter": {
+            "pairs": 70,
+            "overlap_union_ms": 13.947886
+          }
+        }
+      },
+      {
+        "rank": 2,
+        "trace_pid": 18492831,
+        "nccl_kernel_count": 1308,
+        "gemm_kernel_count": 3504,
+        "overlapping_kernel_pairs": 676,
+        "overlapping_gemm_kernels": 676,
+        "pair_overlap_union_ms": 103.127569,
+        "pair_overlap_by_operation": {
+          "allreduce": {
+            "pairs": 583,
+            "overlap_union_ms": 79.293671
+          },
+          "reducescatter": {
+            "pairs": 93,
+            "overlap_union_ms": 23.979882
+          }
+        }
+      },
+      {
+        "rank": 3,
+        "trace_pid": 18492842,
+        "nccl_kernel_count": 1308,
+        "gemm_kernel_count": 3504,
+        "overlapping_kernel_pairs": 676,
+        "overlapping_gemm_kernels": 676,
+        "pair_overlap_union_ms": 98.52934,
+        "pair_overlap_by_operation": {
+          "allreduce": {
+            "pairs": 583,
+            "overlap_union_ms": 74.622422
+          },
+          "reducescatter": {
+            "pairs": 93,
+            "overlap_union_ms": 24.036774
+          }
+        }
+      },
+      {
+        "rank": 4,
+        "trace_pid": 18492908,
+        "nccl_kernel_count": 1308,
+        "gemm_kernel_count": 3504,
+        "overlapping_kernel_pairs": 678,
+        "overlapping_gemm_kernels": 678,
+        "pair_overlap_union_ms": 110.636148,
+        "pair_overlap_by_operation": {
+          "allreduce": {
+            "pairs": 584,
+            "overlap_union_ms": 86.749968
+          },
+          "reducescatter": {
+            "pairs": 94,
+            "overlap_union_ms": 23.992388
+          }
+        }
+      },
+      {
+        "rank": 5,
+        "trace_pid": 18492980,
+        "nccl_kernel_count": 1308,
+        "gemm_kernel_count": 3504,
+        "overlapping_kernel_pairs": 676,
+        "overlapping_gemm_kernels": 676,
+        "pair_overlap_union_ms": 95.614984,
+        "pair_overlap_by_operation": {
+          "allreduce": {
+            "pairs": 583,
+            "overlap_union_ms": 71.551247
+          },
+          "reducescatter": {
+            "pairs": 93,
+            "overlap_union_ms": 24.174905
+          }
+        }
+      },
+      {
+        "rank": 6,
+        "trace_pid": 18493038,
+        "nccl_kernel_count": 1308,
+        "gemm_kernel_count": 3504,
+        "overlapping_kernel_pairs": 678,
+        "overlapping_gemm_kernels": 678,
+        "pair_overlap_union_ms": 102.207475,
+        "pair_overlap_by_operation": {
+          "allreduce": {
+            "pairs": 584,
+            "overlap_union_ms": 78.149481
+          },
+          "reducescatter": {
+            "pairs": 94,
+            "overlap_union_ms": 24.174442
+          }
+        }
+      },
+      {
+        "rank": 7,
+        "trace_pid": 18493102,
+        "nccl_kernel_count": 1308,
+        "gemm_kernel_count": 3504,
+        "overlapping_kernel_pairs": 677,
+        "overlapping_gemm_kernels": 677,
+        "pair_overlap_union_ms": 102.824241,
+        "pair_overlap_by_operation": {
+          "allreduce": {
+            "pairs": 583,
+            "overlap_union_ms": 78.629075
+          },
+          "reducescatter": {
+            "pairs": 94,
+            "overlap_union_ms": 24.317214
+          }
+        }
+      }
+    ],
+    "rank_native_rs_gemm_intersection_ms": {
+      "0": 24.92388,
+      "1": 24.461701,
+      "2": 48.029172,
+      "3": 48.060524,
+      "4": 46.895787,
+      "5": 46.993811,
+      "6": 47.820887,
+      "7": 48.127006
+    },
+    "rank_active_replay_rs_intersection_ms": {
+      "0": 0.0,
+      "1": 0.0,
+      "2": 1.149857,
+      "3": 1.148031,
+      "4": 1.150976,
+      "5": 1.14848,
+      "6": 1.160032,
+      "7": 1.16086
+    },
+    "replay_target_task_count": 24,
+    "replay_target_overlap_ranks": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "replay_target_overlap_ms_by_rank": {
+      "0": 0.0,
+      "1": 0.0,
+      "2": 1.149857,
+      "3": 1.148031,
+      "4": 1.150976,
+      "5": 1.14848,
+      "6": 1.160032,
+      "7": 1.16086
+    },
+    "target_group0": {
+      "bucket_numel": [
+        45225216
+      ],
+      "bucket_dtype": [
+        "torch.float32"
+      ],
+      "rs_tensor_numel": [
+        11306304,
+        45225216
+      ],
+      "rs_tensor_bytes": [
+        45225216,
+        180900864
+      ],
+      "rank_intersections": [
+        {
+          "rank": 0,
+          "group_ordinal": 0,
+          "rs_kernel_count": 1,
+          "rs_cta": [
+            32
+          ],
+          "target_replay_gemm_count": 3,
+          "overlapping_kernel_pairs": 0,
+          "replay_gemm_rs_intersection_union_ms": 0.0
+        },
+        {
+          "rank": 1,
+          "group_ordinal": 0,
+          "rs_kernel_count": 1,
+          "rs_cta": [
+            32
+          ],
+          "target_replay_gemm_count": 3,
+          "overlapping_kernel_pairs": 0,
+          "replay_gemm_rs_intersection_union_ms": 0.0
+        },
+        {
+          "rank": 2,
+          "group_ordinal": 0,
+          "rs_kernel_count": 1,
+          "rs_cta": [
+            32
+          ],
+          "target_replay_gemm_count": 3,
+          "overlapping_kernel_pairs": 3,
+          "replay_gemm_rs_intersection_union_ms": 0.983777
+        },
+        {
+          "rank": 3,
+          "group_ordinal": 0,
+          "rs_kernel_count": 1,
+          "rs_cta": [
+            32
+          ],
+          "target_replay_gemm_count": 3,
+          "overlapping_kernel_pairs": 3,
+          "replay_gemm_rs_intersection_union_ms": 0.983807
+        },
+        {
+          "rank": 4,
+          "group_ordinal": 0,
+          "rs_kernel_count": 1,
+          "rs_cta": [
+            32
+          ],
+          "target_replay_gemm_count": 3,
+          "overlapping_kernel_pairs": 3,
+          "replay_gemm_rs_intersection_union_ms": 0.986496
+        },
+        {
+          "rank": 5,
+          "group_ordinal": 0,
+          "rs_kernel_count": 1,
+          "rs_cta": [
+            32
+          ],
+          "target_replay_gemm_count": 3,
+          "overlapping_kernel_pairs": 3,
+          "replay_gemm_rs_intersection_union_ms": 0.985888
+        },
+        {
+          "rank": 6,
+          "group_ordinal": 0,
+          "rs_kernel_count": 1,
+          "rs_cta": [
+            32
+          ],
+          "target_replay_gemm_count": 3,
+          "overlapping_kernel_pairs": 3,
+          "replay_gemm_rs_intersection_union_ms": 0.988544
+        },
+        {
+          "rank": 7,
+          "group_ordinal": 0,
+          "rs_kernel_count": 1,
+          "rs_cta": [
+            32
+          ],
+          "target_replay_gemm_count": 3,
+          "overlapping_kernel_pairs": 3,
+          "replay_gemm_rs_intersection_union_ms": 0.990109
+        }
+      ],
+      "overlap_ranks": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "overlap_union_ms_by_rank": {
+        "0": 0.0,
+        "1": 0.0,
+        "2": 0.983777,
+        "3": 0.983807,
+        "4": 0.986496,
+        "5": 0.985888,
+        "6": 0.988544,
+        "7": 0.990109
+      }
+    }
+  }
+}
