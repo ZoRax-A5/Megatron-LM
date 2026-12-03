@@ -2,13 +2,18 @@
 
 本目录汇集 Megatron 细粒度重计算与主动重计算实验，供在线审阅和规划后续实验。
 
-## 阅读顺序
+## 当前研究入口
 
-| 综合研究 | 报告 | 主要内容 |
+| 读者 | 文档 | 用途 |
 |---|---|---|
-| P0–P20 跨阶段综合 | [RESEARCH_SYNTHESIS_REPORT.md](RESEARCH_SYNTHESIS_REPORT.md) | 技术机制、DP/TP/PP/EP 证据、主机 Replay 成本、已证实结论与下一阶段实验计划 |
+| 人类快速了解进展 | [CURRENT_STATUS.md](CURRENT_STATUS.md) | 每个阶段的研究内容和最主要结论，保持简短 |
+| 研究方向 | [RESEARCH_DIRECTION.md](../docs/research/RESEARCH_DIRECTION.md) | 最终显存与时间目标、P21 核心主线和当前边界 |
+| Codex 实验规范 | [EXPERIMENT_PROTOCOL.md](../docs/research/EXPERIMENT_PROTOCOL.md) | P 阶段统一执行流程、Definition of Done 和逐 Gate 验收 |
+| 新阶段任务模板 | [EXPERIMENT_TEMPLATE.md](../docs/research/EXPERIMENT_TEMPLATE.md) | 创建新 P 阶段 DESIGN.md 的模板 |
+| 历史综合报告 | [RESEARCH_SYNTHESIS_REPORT.md](RESEARCH_SYNTHESIS_REPORT.md) | P0–P20 的历史综合分析，不代表 P27 之后的最新状态 |
 
-综合报告从已有阶段报告和归档数据提炼结论，不替代原始报告；各阶段的适用范围、统计口径和失败记录以其正式报告为准。当前没有批准 P21 自动调度器开发。下一步建议先拆分 Replay 主机准备成本，再以一个较大真实 Expert FC1 负载作为条件验证。
+P27 是当前归档中最新的完整实验阶段。最新阶段结论以 CURRENT_STATUS.md 和对应实验报告为准；历史综合报告保留为 P0–P20 快照，不覆盖后续阶段证据。
+
 
 | 阶段 | 报告 | 主要内容 |
 |---|---|---|
