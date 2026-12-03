@@ -1,0 +1,2175 @@
+{
+  "baseline": {
+    "launches": {
+      "r1": {
+        "steps": 12,
+        "median_ms": 948.637498,
+        "step_ms": [
+          1021.621539,
+          944.844959,
+          936.956262,
+          928.363663,
+          956.776479,
+          944.678882,
+          930.186722,
+          965.219129,
+          952.430037,
+          936.770292,
+          974.119954,
+          954.705453
+        ],
+        "tokens_s": 17271.08619946204,
+        "allocated_gib": 2.941728115081787,
+        "reserved_gib": 3.126953125,
+        "jobs": {
+          "0/ondemand": 2304,
+          "1/ondemand": 2304
+        },
+        "flops": {
+          "0/ondemand": 9895604649984,
+          "1/ondemand": 9895604649984
+        },
+        "early_layers": [],
+        "workload_sha256": "24e5d232e6118205768b284a87968ac6d8d2d17f82249858e26a439f18297965"
+      },
+      "r2": {
+        "steps": 12,
+        "median_ms": 963.1370489999999,
+        "step_ms": [
+          957.236681,
+          960.897517,
+          988.522538,
+          964.02391,
+          956.436897,
+          937.30814,
+          975.50829,
+          1013.917044,
+          986.860511,
+          1010.441325,
+          924.355355,
+          962.250188
+        ],
+        "tokens_s": 17011.078555238924,
+        "allocated_gib": 2.9472951889038086,
+        "reserved_gib": 3.125,
+        "jobs": {
+          "0/ondemand": 2304,
+          "1/ondemand": 2304
+        },
+        "flops": {
+          "0/ondemand": 9895604649984,
+          "1/ondemand": 9895604649984
+        },
+        "early_layers": [],
+        "workload_sha256": "24e5d232e6118205768b284a87968ac6d8d2d17f82249858e26a439f18297965"
+      },
+      "r3": {
+        "steps": 12,
+        "median_ms": 952.4095004999999,
+        "step_ms": [
+          951.526354,
+          969.532361,
+          996.250392,
+          953.292647,
+          956.616385,
+          940.0342,
+          953.622203,
+          960.492271,
+          928.460681,
+          931.523497,
+          931.368671,
+          927.969971
+        ],
+        "tokens_s": 17202.684340505486,
+        "allocated_gib": 2.9448156356811523,
+        "reserved_gib": 3.115234375,
+        "jobs": {
+          "0/ondemand": 2304,
+          "1/ondemand": 2304
+        },
+        "flops": {
+          "0/ondemand": 9895604649984,
+          "1/ondemand": 9895604649984
+        },
+        "early_layers": [],
+        "workload_sha256": "24e5d232e6118205768b284a87968ac6d8d2d17f82249858e26a439f18297965"
+      },
+      "r4": {
+        "steps": 12,
+        "median_ms": 946.4357004999999,
+        "step_ms": [
+          957.404437,
+          935.069706,
+          931.906885,
+          995.769121,
+          945.701438,
+          924.204575,
+          946.392697,
+          953.536567,
+          933.267126,
+          977.112248,
+          947.21211,
+          946.478704
+        ],
+        "tokens_s": 17311.265827508796,
+        "allocated_gib": 2.9428958892822266,
+        "reserved_gib": 3.115234375,
+        "jobs": {
+          "0/ondemand": 2304,
+          "1/ondemand": 2304
+        },
+        "flops": {
+          "0/ondemand": 9895604649984,
+          "1/ondemand": 9895604649984
+        },
+        "early_layers": [],
+        "workload_sha256": "24e5d232e6118205768b284a87968ac6d8d2d17f82249858e26a439f18297965"
+      }
+    },
+    "comparisons": {},
+    "trace": {
+      "case": "baseline",
+      "complete": true,
+      "sites": {
+        "p2p": 80,
+        "ag": 584,
+        "dispatch": 1024,
+        "dispatch_probability": 1024,
+        "combine": 1024,
+        "ar": 96,
+        "rs": 584
+      },
+      "absent_windows": {},
+      "kernel_names": {
+        "p2p": [
+          "ncclDevKernel_SendRecv"
+        ],
+        "ag": [
+          "ncclDevKernel_AllGather_RING_LL"
+        ],
+        "dispatch": [
+          "ncclDevKernel_SendRecv"
+        ],
+        "dispatch_probability": [
+          "ncclDevKernel_SendRecv"
+        ],
+        "combine": [
+          "ncclDevKernel_SendRecv"
+        ],
+        "ar": [
+          "ncclDevKernel_AllReduce_Sum_f32_RING_LL"
+        ],
+        "rs": [
+          "ncclDevKernel_ReduceScatter_Sum_f32_RING_LL"
+        ]
+      },
+      "totals": {
+        "gemm_ns": 35036086,
+        "target_overlap_ns": 0,
+        "other_overlap_ns": 0,
+        "total_flops": 3298534883328,
+        "jobs": 768,
+        "expected_jobs": 768,
+        "matched_jobs": 768,
+        "early_with_target": 0
+      },
+      "nccl_kernel_sums_ns": {
+        "p2p": 3196307423,
+        "ag": 346842658,
+        "dispatch": 307593468,
+        "dispatch_probability": 75314870,
+        "combine": 535394251,
+        "ar": 14675950,
+        "rs": 537750998
+      },
+      "dispatch_host_gap": {
+        "n": 1024,
+        "median_ns": 33244.5
+      },
+      "trace_errors": [],
+      "notices": [
+        "Installed CUDA driver version (12.9) is not supported by this build of Nsight Systems. CUDA trace will be collected using libraries for driver version 12.8"
+      ]
+    },
+    "verify": {
+      "passed": true
+    },
+    "metrics": {
+      "median_ms": {
+        "n": 4,
+        "mean": 952.654937,
+        "median": 950.52349925,
+        "sd": 7.410659660644894,
+        "minimum": 946.4357004999999,
+        "maximum": 963.1370489999999
+      },
+      "tokens_s": {
+        "n": 4,
+        "mean": 17199.028730678812,
+        "median": 17236.885269983763,
+        "sd": 133.07651513741808,
+        "minimum": 17011.078555238924,
+        "maximum": 17311.265827508796
+      },
+      "allocated_gib": {
+        "n": 4,
+        "mean": 2.9441837072372437,
+        "median": 2.9438557624816895,
+        "sd": 0.002433725514432192,
+        "minimum": 2.941728115081787,
+        "maximum": 2.9472951889038086
+      },
+      "reserved_gib": {
+        "n": 4,
+        "mean": 3.12060546875,
+        "median": 3.1201171875,
+        "sd": 0.006253051013118016,
+        "minimum": 3.115234375,
+        "maximum": 3.126953125
+      }
+    }
+  },
+  "ag": {
+    "launches": {
+      "r1": {
+        "steps": 12,
+        "median_ms": 979.220596,
+        "step_ms": [
+          978.965195,
+          992.388062,
+          999.922222,
+          986.803157,
+          987.586549,
+          956.861676,
+          983.496608,
+          979.463047,
+          978.978145,
+          974.020568,
+          956.835699,
+          946.43182
+        ],
+        "tokens_s": 16731.67421817586,
+        "allocated_gib": 3.036806583404541,
+        "reserved_gib": 3.2578125,
+        "jobs": {
+          "0/early": 576,
+          "0/ondemand": 1728,
+          "1/ondemand": 2304
+        },
+        "flops": {
+          "0/early": 2473901162496,
+          "0/ondemand": 7421703487488,
+          "1/ondemand": 9895604649984
+        },
+        "early_layers": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7,
+          9,
+          10,
+          11,
+          13,
+          14,
+          15
+        ],
+        "workload_sha256": "24e5d232e6118205768b284a87968ac6d8d2d17f82249858e26a439f18297965"
+      },
+      "r2": {
+        "steps": 12,
+        "median_ms": 983.541019,
+        "step_ms": [
+          994.006373,
+          1002.850817,
+          970.340323,
+          1061.381456,
+          963.411956,
+          1002.465537,
+          1062.751983,
+          1030.037677,
+          946.555685,
+          973.075665,
+          965.424527,
+          946.721028
+        ],
+        "tokens_s": 16658.176612357434,
+        "allocated_gib": 3.0378756523132324,
+        "reserved_gib": 3.2578125,
+        "jobs": {
+          "0/early": 576,
+          "0/ondemand": 1728,
+          "1/ondemand": 2304
+        },
+        "flops": {
+          "0/early": 2473901162496,
+          "0/ondemand": 7421703487488,
+          "1/ondemand": 9895604649984
+        },
+        "early_layers": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7,
+          9,
+          10,
+          11,
+          13,
+          14,
+          15
+        ],
+        "workload_sha256": "24e5d232e6118205768b284a87968ac6d8d2d17f82249858e26a439f18297965"
+      },
+      "r3": {
+        "steps": 12,
+        "median_ms": 951.795521,
+        "step_ms": [
+          958.311858,
+          952.575816,
+          951.015226,
+          932.417373,
+          933.480162,
+          932.353429,
+          931.936456,
+          965.344104,
+          1007.325593,
+          963.338963,
+          954.435435,
+          934.292902
+        ],
+        "tokens_s": 17213.78136218399,
+        "allocated_gib": 3.0378756523132324,
+        "reserved_gib": 3.2578125,
+        "jobs": {
+          "0/early": 576,
+          "0/ondemand": 1728,
+          "1/ondemand": 2304
+        },
+        "flops": {
+          "0/early": 2473901162496,
+          "0/ondemand": 7421703487488,
+          "1/ondemand": 9895604649984
+        },
+        "early_layers": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7,
+          9,
+          10,
+          11,
+          13,
+          14,
+          15
+        ],
+        "workload_sha256": "24e5d232e6118205768b284a87968ac6d8d2d17f82249858e26a439f18297965"
+      }
+    },
+    "comparisons": {
+      "r1": {
+        "same_workload": true,
+        "step_pct": 3.2238972278112454,
+        "tokens_pct": -3.123208205069239,
+        "allocated_pct": 3.232061720296353,
+        "reserved_pct": 4.184884447220494
+      },
+      "r2": {
+        "same_workload": true,
+        "step_pct": 2.118490823417596,
+        "tokens_pct": -2.0745418448073982,
+        "allocated_pct": 3.0733420849885507,
+        "reserved_pct": 4.249999999999998
+      },
+      "r3": {
+        "same_workload": true,
+        "step_pct": -0.06446591510034239,
+        "tokens_pct": 0.06450750045081666,
+        "allocated_pct": 3.160130485063628,
+        "reserved_pct": 4.576802507836986
+      }
+    },
+    "trace": {
+      "case": "ag",
+      "complete": true,
+      "sites": {
+        "ag": 584,
+        "p2p": 80,
+        "dispatch": 1024,
+        "dispatch_probability": 1024,
+        "combine": 1024,
+        "ar": 96,
+        "rs": 584
+      },
+      "absent_windows": {},
+      "kernel_names": {
+        "ag": [
+          "ncclDevKernel_AllGather_RING_LL"
+        ],
+        "p2p": [
+          "ncclDevKernel_SendRecv"
+        ],
+        "dispatch": [
+          "ncclDevKernel_SendRecv"
+        ],
+        "dispatch_probability": [
+          "ncclDevKernel_SendRecv"
+        ],
+        "combine": [
+          "ncclDevKernel_SendRecv"
+        ],
+        "ar": [
+          "ncclDevKernel_AllReduce_Sum_f32_RING_LL"
+        ],
+        "rs": [
+          "ncclDevKernel_ReduceScatter_Sum_f32_RING_LL"
+        ]
+      },
+      "totals": {
+        "gemm_ns": 35023021,
+        "target_overlap_ns": 1951734,
+        "other_overlap_ns": 0,
+        "early": 96,
+        "early_flops": 412316860416,
+        "early_gemm_ns": 4401831,
+        "total_flops": 3298534883328,
+        "positive": 42,
+        "positive_flops": 179660914688,
+        "positive_with_other_nccl": 0,
+        "jobs": 768,
+        "expected_jobs": 768,
+        "matched_jobs": 768,
+        "early_with_target": 96
+      },
+      "nccl_kernel_sums_ns": {
+        "ag": 271805745,
+        "p2p": 3746192965,
+        "dispatch": 379324003,
+        "dispatch_probability": 80379268,
+        "combine": 745734492,
+        "ar": 14588949,
+        "rs": 691393158
+      },
+      "dispatch_host_gap": {
+        "n": 1024,
+        "median_ns": 33232.5
+      },
+      "trace_errors": [],
+      "notices": [
+        "Installed CUDA driver version (12.9) is not supported by this build of Nsight Systems. CUDA trace will be collected using libraries for driver version 12.8"
+      ],
+      "paired": {
+        "n": 42,
+        "gemm_ratio_median": 0.991371615449333,
+        "comm_n": 42,
+        "comm_ratio_median": 3.009762288737264,
+        "clean_n": 42,
+        "clean_gemm_ratio_median": 0.991371615449333
+      }
+    },
+    "verify": {
+      "passed": true,
+      "mismatch_count": 0,
+      "examples": [],
+      "paired_rank_steps": 24,
+      "jobs": {
+        "0/ondemand": 480,
+        "0/early": 96,
+        "1/ondemand": 576
+      },
+      "flops": {
+        "0/ondemand": 2061584302080,
+        "0/early": 412316860416,
+        "1/ondemand": 2473901162496
+      }
+    },
+    "metrics": {
+      "median_ms": {
+        "n": 3,
+        "mean": 971.5190453333333,
+        "median": 979.220596,
+        "sd": 17.21713021442384,
+        "minimum": 951.795521,
+        "maximum": 983.541019
+      },
+      "tokens_s": {
+        "n": 3,
+        "mean": 16867.87739757243,
+        "median": 16731.67421817586,
+        "sd": 301.8072879599782,
+        "minimum": 16658.176612357434,
+        "maximum": 17213.78136218399
+      },
+      "allocated_gib": {
+        "n": 3,
+        "mean": 3.0375192960103354,
+        "median": 3.0378756523132324,
+        "sd": 0.0006172272222152429,
+        "minimum": 3.036806583404541,
+        "maximum": 3.0378756523132324
+      },
+      "reserved_gib": {
+        "n": 3,
+        "mean": 3.2578125,
+        "median": 3.2578125,
+        "sd": 0.0,
+        "minimum": 3.2578125,
+        "maximum": 3.2578125
+      }
+    },
+    "step_delta_pct": {
+      "n": 3,
+      "mean": 1.7593073787094997,
+      "median": 2.118490823417596,
+      "sd": 1.6733477224202757,
+      "minimum": -0.06446591510034239,
+      "maximum": 3.2238972278112454
+    },
+    "near_noise": false
+  },
+  "rs": {
+    "launches": {
+      "r1": {
+        "steps": 12,
+        "median_ms": 958.6702355,
+        "step_ms": [
+          1006.620463,
+          956.603126,
+          955.909562,
+          1003.477707,
+          1030.330337,
+          967.673662,
+          944.289086,
+          944.881434,
+          960.737345,
+          969.311938,
+          945.488527,
+          955.841477
+        ],
+        "tokens_s": 17090.339715673796,
+        "allocated_gib": 2.950606346130371,
+        "reserved_gib": 3.234375,
+        "jobs": {
+          "0/ondemand": 1824,
+          "0/early": 480,
+          "1/ondemand": 2304
+        },
+        "flops": {
+          "0/ondemand": 7834020347904,
+          "0/early": 2061584302080,
+          "1/ondemand": 9895604649984
+        },
+        "early_layers": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7,
+          9,
+          10,
+          11,
+          13
+        ],
+        "workload_sha256": "24e5d232e6118205768b284a87968ac6d8d2d17f82249858e26a439f18297965"
+      },
+      "r2": {
+        "steps": 12,
+        "median_ms": 955.098224,
+        "step_ms": [
+          987.785285,
+          943.839467,
+          951.254249,
+          967.243175,
+          945.556729,
+          967.062077,
+          969.021461,
+          974.56391,
+          958.942199,
+          934.653218,
+          933.340247,
+          946.560626
+        ],
+        "tokens_s": 17154.256586702646,
+        "allocated_gib": 2.9446353912353516,
+        "reserved_gib": 3.234375,
+        "jobs": {
+          "0/ondemand": 1824,
+          "0/early": 480,
+          "1/ondemand": 2304
+        },
+        "flops": {
+          "0/ondemand": 7834020347904,
+          "0/early": 2061584302080,
+          "1/ondemand": 9895604649984
+        },
+        "early_layers": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7,
+          9,
+          10,
+          11,
+          13
+        ],
+        "workload_sha256": "24e5d232e6118205768b284a87968ac6d8d2d17f82249858e26a439f18297965"
+      },
+      "r3": {
+        "steps": 12,
+        "median_ms": 972.55141,
+        "step_ms": [
+          994.704679,
+          961.459489,
+          969.51612,
+          957.039029,
+          978.719617,
+          999.429513,
+          974.491629,
+          970.611191,
+          962.872305,
+          1004.165718,
+          966.445908,
+          994.247673
+        ],
+        "tokens_s": 16846.410206736524,
+        "allocated_gib": 2.94580078125,
+        "reserved_gib": 3.234375,
+        "jobs": {
+          "0/ondemand": 1824,
+          "0/early": 480,
+          "1/ondemand": 2304
+        },
+        "flops": {
+          "0/ondemand": 7834020347904,
+          "0/early": 2061584302080,
+          "1/ondemand": 9895604649984
+        },
+        "early_layers": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7,
+          9,
+          10,
+          11,
+          13
+        ],
+        "workload_sha256": "24e5d232e6118205768b284a87968ac6d8d2d17f82249858e26a439f18297965"
+      },
+      "r4": {
+        "steps": 12,
+        "median_ms": 966.7699745,
+        "step_ms": [
+          965.851841,
+          989.120926,
+          967.688108,
+          999.083866,
+          1028.179044,
+          949.69871,
+          959.812823,
+          951.951715,
+          965.393593,
+          964.140676,
+          983.316265,
+          990.387721
+        ],
+        "tokens_s": 16947.154371931727,
+        "allocated_gib": 2.950606346130371,
+        "reserved_gib": 3.234375,
+        "jobs": {
+          "0/ondemand": 1824,
+          "0/early": 480,
+          "1/ondemand": 2304
+        },
+        "flops": {
+          "0/ondemand": 7834020347904,
+          "0/early": 2061584302080,
+          "1/ondemand": 9895604649984
+        },
+        "early_layers": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7,
+          9,
+          10,
+          11,
+          13
+        ],
+        "workload_sha256": "24e5d232e6118205768b284a87968ac6d8d2d17f82249858e26a439f18297965"
+      }
+    },
+    "comparisons": {
+      "r1": {
+        "same_workload": true,
+        "step_pct": 1.0575944468937726,
+        "tokens_pct": -1.0465264413646036,
+        "allocated_pct": 0.3018032496975742,
+        "reserved_pct": 3.4353529044347297
+      },
+      "r2": {
+        "same_workload": true,
+        "step_pct": -0.8346501682545027,
+        "tokens_pct": 0.841675211826165,
+        "allocated_pct": -0.09024537747256423,
+        "reserved_pct": 3.499999999999992
+      },
+      "r3": {
+        "same_workload": true,
+        "step_pct": 2.1148371041475267,
+        "tokens_pct": -2.071038023583782,
+        "allocated_pct": 0.03345355671544592,
+        "reserved_pct": 3.8244514106583027
+      },
+      "r4": {
+        "same_workload": true,
+        "step_pct": 2.148510880269794,
+        "tokens_pct": -2.1033208039499374,
+        "allocated_pct": 0.2620023656366932,
+        "reserved_pct": 3.8244514106583027
+      }
+    },
+    "trace": {
+      "case": "rs",
+      "complete": true,
+      "sites": {
+        "p2p": 80,
+        "ag": 584,
+        "dispatch": 1024,
+        "dispatch_probability": 1024,
+        "combine": 1024,
+        "ar": 96,
+        "rs": 584
+      },
+      "absent_windows": {},
+      "kernel_names": {
+        "p2p": [
+          "ncclDevKernel_SendRecv"
+        ],
+        "ag": [
+          "ncclDevKernel_AllGather_RING_LL"
+        ],
+        "dispatch": [
+          "ncclDevKernel_SendRecv"
+        ],
+        "dispatch_probability": [
+          "ncclDevKernel_SendRecv"
+        ],
+        "combine": [
+          "ncclDevKernel_SendRecv"
+        ],
+        "ar": [
+          "ncclDevKernel_AllReduce_Sum_f32_RING_LL"
+        ],
+        "rs": [
+          "ncclDevKernel_ReduceScatter_Sum_f32_RING_LL"
+        ]
+      },
+      "totals": {
+        "gemm_ns": 35211658,
+        "target_overlap_ns": 2020340,
+        "other_overlap_ns": 0,
+        "total_flops": 3298534883328,
+        "early": 80,
+        "early_flops": 343597383680,
+        "early_gemm_ns": 3907296,
+        "positive": 40,
+        "positive_flops": 171798691840,
+        "positive_with_other_nccl": 0,
+        "jobs": 768,
+        "expected_jobs": 768,
+        "matched_jobs": 768,
+        "early_with_target": 80
+      },
+      "nccl_kernel_sums_ns": {
+        "p2p": 3566426291,
+        "ag": 298725287,
+        "dispatch": 348875198,
+        "dispatch_probability": 75758665,
+        "combine": 452336304,
+        "ar": 12208404,
+        "rs": 661621034
+      },
+      "dispatch_host_gap": {
+        "n": 1024,
+        "median_ns": 33120.5
+      },
+      "trace_errors": [],
+      "notices": [
+        "Installed CUDA driver version (12.9) is not supported by this build of Nsight Systems. CUDA trace will be collected using libraries for driver version 12.8"
+      ],
+      "paired": {
+        "n": 40,
+        "gemm_ratio_median": 1.027332186599733,
+        "comm_n": 40,
+        "comm_ratio_median": 39.13825326158887,
+        "clean_n": 40,
+        "clean_gemm_ratio_median": 1.027332186599733
+      }
+    },
+    "verify": {
+      "passed": true,
+      "mismatch_count": 0,
+      "examples": [],
+      "paired_rank_steps": 24,
+      "jobs": {
+        "0/ondemand": 496,
+        "0/early": 80,
+        "1/ondemand": 576
+      },
+      "flops": {
+        "0/ondemand": 2130303778816,
+        "0/early": 343597383680,
+        "1/ondemand": 2473901162496
+      }
+    },
+    "metrics": {
+      "median_ms": {
+        "n": 4,
+        "mean": 963.272461,
+        "median": 962.720105,
+        "sd": 7.880992435649709,
+        "minimum": 955.098224,
+        "maximum": 972.55141
+      },
+      "tokens_s": {
+        "n": 4,
+        "mean": 17009.540220261173,
+        "median": 17018.74704380276,
+        "sd": 139.01412465320922,
+        "minimum": 16846.410206736524,
+        "maximum": 17154.256586702646
+      },
+      "allocated_gib": {
+        "n": 4,
+        "mean": 2.9479122161865234,
+        "median": 2.9482035636901855,
+        "sd": 0.0031470839179822455,
+        "minimum": 2.9446353912353516,
+        "maximum": 2.950606346130371
+      },
+      "reserved_gib": {
+        "n": 4,
+        "mean": 3.234375,
+        "median": 3.234375,
+        "sd": 0.0,
+        "minimum": 3.234375,
+        "maximum": 3.234375
+      }
+    },
+    "step_delta_pct": {
+      "n": 4,
+      "mean": 1.1215730657641476,
+      "median": 1.5862157755206496,
+      "sd": 1.3990565070544554,
+      "minimum": -0.8346501682545027,
+      "maximum": 2.148510880269794
+    },
+    "near_noise": false
+  },
+  "ar": {
+    "launches": {
+      "r1": {
+        "steps": 12,
+        "median_ms": 963.835761,
+        "step_ms": [
+          972.056874,
+          944.209912,
+          975.238774,
+          960.188973,
+          979.320403,
+          961.834224,
+          1059.278852,
+          965.19927,
+          957.489491,
+          951.833357,
+          977.399027,
+          962.472252
+        ],
+        "tokens_s": 16998.746739798546,
+        "allocated_gib": 2.942626953125,
+        "reserved_gib": 3.125,
+        "jobs": {
+          "0/ondemand": 2304,
+          "1/early": 576,
+          "1/ondemand": 1728
+        },
+        "flops": {
+          "0/ondemand": 9895604649984,
+          "1/early": 2473901162496,
+          "1/ondemand": 7421703487488
+        },
+        "early_layers": [
+          17,
+          18,
+          19
+        ],
+        "workload_sha256": "24e5d232e6118205768b284a87968ac6d8d2d17f82249858e26a439f18297965"
+      },
+      "r2": {
+        "steps": 12,
+        "median_ms": 965.160391,
+        "step_ms": [
+          969.378215,
+          967.830909,
+          1041.891383,
+          961.165005,
+          972.478528,
+          1032.073458,
+          966.779758,
+          963.541024,
+          951.38543,
+          949.592864,
+          927.065193,
+          956.217512
+        ],
+        "tokens_s": 16975.416886953455,
+        "allocated_gib": 2.94580078125,
+        "reserved_gib": 3.115234375,
+        "jobs": {
+          "0/ondemand": 2304,
+          "1/early": 576,
+          "1/ondemand": 1728
+        },
+        "flops": {
+          "0/ondemand": 9895604649984,
+          "1/early": 2473901162496,
+          "1/ondemand": 7421703487488
+        },
+        "early_layers": [
+          17,
+          18,
+          19
+        ],
+        "workload_sha256": "24e5d232e6118205768b284a87968ac6d8d2d17f82249858e26a439f18297965"
+      },
+      "r3": {
+        "steps": 12,
+        "median_ms": 945.679355,
+        "step_ms": [
+          960.712614,
+          943.102877,
+          947.692001,
+          943.70848,
+          936.168518,
+          966.140923,
+          940.492425,
+          947.65023,
+          936.462007,
+          926.384208,
+          1037.039387,
+          1036.403183
+        ],
+        "tokens_s": 17325.111215946974,
+        "allocated_gib": 2.94580078125,
+        "reserved_gib": 3.115234375,
+        "jobs": {
+          "0/ondemand": 2304,
+          "1/early": 576,
+          "1/ondemand": 1728
+        },
+        "flops": {
+          "0/ondemand": 9895604649984,
+          "1/early": 2473901162496,
+          "1/ondemand": 7421703487488
+        },
+        "early_layers": [
+          17,
+          18,
+          19
+        ],
+        "workload_sha256": "24e5d232e6118205768b284a87968ac6d8d2d17f82249858e26a439f18297965"
+      },
+      "r4": {
+        "steps": 12,
+        "median_ms": 970.369967,
+        "step_ms": [
+          967.80513,
+          976.615122,
+          975.480046,
+          1042.019127,
+          958.438629,
+          956.283227,
+          951.461177,
+          985.274371,
+          972.934804,
+          1025.441694,
+          942.735257,
+          930.11588
+        ],
+        "tokens_s": 16884.28182773715,
+        "allocated_gib": 2.943012237548828,
+        "reserved_gib": 3.11328125,
+        "jobs": {
+          "0/ondemand": 2304,
+          "1/early": 576,
+          "1/ondemand": 1728
+        },
+        "flops": {
+          "0/ondemand": 9895604649984,
+          "1/early": 2473901162496,
+          "1/ondemand": 7421703487488
+        },
+        "early_layers": [
+          17,
+          18,
+          19
+        ],
+        "workload_sha256": "24e5d232e6118205768b284a87968ac6d8d2d17f82249858e26a439f18297965"
+      }
+    },
+    "comparisons": {
+      "r1": {
+        "same_workload": true,
+        "step_pct": 1.6021149313665495,
+        "tokens_pct": -1.5768519508169487,
+        "allocated_pct": 0.030554762644596778,
+        "reserved_pct": -0.06246096189881367
+      },
+      "r2": {
+        "same_workload": true,
+        "step_pct": 0.21007830631174507,
+        "tokens_pct": -0.2096379025566586,
+        "allocated_pct": -0.050704376658128325,
+        "reserved_pct": -0.31250000000000444
+      },
+      "r3": {
+        "same_workload": true,
+        "step_pct": -0.7066440954722419,
+        "tokens_pct": 0.7116730913513392,
+        "allocated_pct": 0.03345355671544592,
+        "reserved_pct": 0.0
+      },
+      "r4": {
+        "same_workload": true,
+        "step_pct": 2.5288845811031413,
+        "tokens_pct": -2.466509405066941,
+        "allocated_pct": 0.003953529821609791,
+        "reserved_pct": -0.06269592476488839
+      }
+    },
+    "trace": {
+      "case": "ar",
+      "complete": true,
+      "sites": {
+        "ag": 584,
+        "p2p": 80,
+        "dispatch": 1024,
+        "dispatch_probability": 1024,
+        "combine": 1024,
+        "ar": 96,
+        "rs": 584
+      },
+      "absent_windows": {},
+      "kernel_names": {
+        "ag": [
+          "ncclDevKernel_AllGather_RING_LL"
+        ],
+        "p2p": [
+          "ncclDevKernel_SendRecv"
+        ],
+        "dispatch": [
+          "ncclDevKernel_SendRecv"
+        ],
+        "dispatch_probability": [
+          "ncclDevKernel_SendRecv"
+        ],
+        "combine": [
+          "ncclDevKernel_SendRecv"
+        ],
+        "ar": [
+          "ncclDevKernel_AllReduce_Sum_f32_RING_LL"
+        ],
+        "rs": [
+          "ncclDevKernel_ReduceScatter_Sum_f32_RING_LL"
+        ]
+      },
+      "totals": {
+        "gemm_ns": 35018588,
+        "target_overlap_ns": 948935,
+        "other_overlap_ns": 0,
+        "early": 96,
+        "early_flops": 412316860416,
+        "early_gemm_ns": 4293641,
+        "positive": 23,
+        "positive_flops": 91528101888,
+        "positive_with_other_nccl": 0,
+        "total_flops": 3298534883328,
+        "jobs": 768,
+        "expected_jobs": 768,
+        "matched_jobs": 768,
+        "early_with_target": 96
+      },
+      "nccl_kernel_sums_ns": {
+        "ag": 497995256,
+        "p2p": 3554074903,
+        "dispatch": 352443911,
+        "dispatch_probability": 79195222,
+        "combine": 1711419986,
+        "ar": 48304036,
+        "rs": 942961427
+      },
+      "dispatch_host_gap": {
+        "n": 1024,
+        "median_ns": 33405.0
+      },
+      "trace_errors": [],
+      "notices": [
+        "Installed CUDA driver version (12.9) is not supported by this build of Nsight Systems. CUDA trace will be collected using libraries for driver version 12.8"
+      ],
+      "paired": {
+        "n": 23,
+        "gemm_ratio_median": 0.9573077824660103,
+        "comm_n": 23,
+        "comm_ratio_median": 30.194018031189085,
+        "clean_n": 23,
+        "clean_gemm_ratio_median": 0.9573077824660103
+      }
+    },
+    "verify": {
+      "passed": true,
+      "mismatch_count": 0,
+      "examples": [],
+      "paired_rank_steps": 24,
+      "jobs": {
+        "0/ondemand": 576,
+        "1/early": 144,
+        "1/ondemand": 432
+      },
+      "flops": {
+        "0/ondemand": 2473901162496,
+        "1/early": 618475290624,
+        "1/ondemand": 1855425871872
+      }
+    },
+    "metrics": {
+      "median_ms": {
+        "n": 4,
+        "mean": 961.2613685,
+        "median": 964.4980760000001,
+        "sd": 10.764069623024358,
+        "minimum": 945.679355,
+        "maximum": 970.369967
+      },
+      "tokens_s": {
+        "n": 4,
+        "mean": 17045.88916760903,
+        "median": 16987.081813376,
+        "sd": 192.58819228184507,
+        "minimum": 16884.28182773715,
+        "maximum": 17325.111215946974
+      },
+      "allocated_gib": {
+        "n": 4,
+        "mean": 2.944310188293457,
+        "median": 2.944406509399414,
+        "sd": 0.0017283606386789688,
+        "minimum": 2.942626953125,
+        "maximum": 2.94580078125
+      },
+      "reserved_gib": {
+        "n": 4,
+        "mean": 3.1171875,
+        "median": 3.115234375,
+        "sd": 0.005289087503018203,
+        "minimum": 3.11328125,
+        "maximum": 3.125
+      }
+    },
+    "step_delta_pct": {
+      "n": 4,
+      "mean": 0.9086084308272985,
+      "median": 0.9060966188391473,
+      "sd": 1.4379651279980872,
+      "minimum": -0.7066440954722419,
+      "maximum": 2.5288845811031413
+    },
+    "near_noise": true
+  },
+  "dispatch": {
+    "launches": {
+      "r1": {
+        "steps": 12,
+        "median_ms": 1033.6589935000002,
+        "step_ms": [
+          1031.518933,
+          1035.799054,
+          1161.066953,
+          1058.633924,
+          1066.886643,
+          1012.241226,
+          1028.3252,
+          1065.217658,
+          1022.950291,
+          1010.31941,
+          995.853698,
+          1061.385052
+        ],
+        "tokens_s": 15850.488510261288,
+        "allocated_gib": 3.15130615234375,
+        "reserved_gib": 3.388671875,
+        "jobs": {
+          "0/early": 2304,
+          "1/early": 2304
+        },
+        "flops": {
+          "0/early": 9895604649984,
+          "1/early": 9895604649984
+        },
+        "early_layers": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7,
+          9,
+          10,
+          11,
+          13,
+          14,
+          15,
+          17,
+          18,
+          19,
+          21,
+          22,
+          23,
+          25,
+          26,
+          27,
+          29,
+          30,
+          31
+        ],
+        "workload_sha256": "24e5d232e6118205768b284a87968ac6d8d2d17f82249858e26a439f18297965"
+      },
+      "r2": {
+        "steps": 12,
+        "median_ms": 1034.489934,
+        "step_ms": [
+          1062.7919,
+          1115.315698,
+          1083.408696,
+          1004.589258,
+          1006.928121,
+          991.807917,
+          1102.701491,
+          1018.874166,
+          1007.327973,
+          1050.805307,
+          1018.768759,
+          1050.105702
+        ],
+        "tokens_s": 15837.756812817863,
+        "allocated_gib": 3.155181884765625,
+        "reserved_gib": 3.37109375,
+        "jobs": {
+          "0/early": 2304,
+          "1/early": 2304
+        },
+        "flops": {
+          "0/early": 9895604649984,
+          "1/early": 9895604649984
+        },
+        "early_layers": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7,
+          9,
+          10,
+          11,
+          13,
+          14,
+          15,
+          17,
+          18,
+          19,
+          21,
+          22,
+          23,
+          25,
+          26,
+          27,
+          29,
+          30,
+          31
+        ],
+        "workload_sha256": "24e5d232e6118205768b284a87968ac6d8d2d17f82249858e26a439f18297965"
+      },
+      "r3": {
+        "steps": 12,
+        "median_ms": 1023.4027205,
+        "step_ms": [
+          1002.368968,
+          1036.325657,
+          1036.787763,
+          1013.872904,
+          1026.480968,
+          1024.283703,
+          1018.103737,
+          995.00775,
+          1022.521738,
+          1013.217595,
+          1037.32724,
+          1056.331704
+        ],
+        "tokens_s": 16009.337938827572,
+        "allocated_gib": 3.152008056640625,
+        "reserved_gib": 3.38671875,
+        "jobs": {
+          "0/early": 2304,
+          "1/early": 2304
+        },
+        "flops": {
+          "0/early": 9895604649984,
+          "1/early": 9895604649984
+        },
+        "early_layers": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7,
+          9,
+          10,
+          11,
+          13,
+          14,
+          15,
+          17,
+          18,
+          19,
+          21,
+          22,
+          23,
+          25,
+          26,
+          27,
+          29,
+          30,
+          31
+        ],
+        "workload_sha256": "24e5d232e6118205768b284a87968ac6d8d2d17f82249858e26a439f18297965"
+      }
+    },
+    "comparisons": {
+      "r1": {
+        "same_workload": true,
+        "step_pct": 8.962485214768524,
+        "tokens_pct": -8.225294418627826,
+        "allocated_pct": 7.124317036217209,
+        "reserved_pct": 8.369768894440966
+      },
+      "r2": {
+        "same_workload": true,
+        "step_pct": 7.408383373278382,
+        "tokens_pct": -6.897397708270015,
+        "allocated_pct": 7.053473864595694,
+        "reserved_pct": 7.87500000000001
+      },
+      "r3": {
+        "same_workload": true,
+        "step_pct": 7.454064660498427,
+        "tokens_pct": -6.936977846347259,
+        "allocated_pct": 7.035836758301772,
+        "reserved_pct": 8.714733542319753
+      }
+    },
+    "trace": {
+      "case": "dispatch",
+      "complete": true,
+      "sites": {
+        "p2p": 80,
+        "ag": 584,
+        "dispatch": 1024,
+        "dispatch_probability": 1024,
+        "combine": 1024,
+        "ar": 96,
+        "rs": 584
+      },
+      "absent_windows": {},
+      "kernel_names": {
+        "p2p": [
+          "ncclDevKernel_SendRecv"
+        ],
+        "ag": [
+          "ncclDevKernel_AllGather_RING_LL"
+        ],
+        "dispatch": [
+          "ncclDevKernel_SendRecv"
+        ],
+        "dispatch_probability": [
+          "ncclDevKernel_SendRecv"
+        ],
+        "combine": [
+          "ncclDevKernel_SendRecv"
+        ],
+        "ar": [
+          "ncclDevKernel_AllReduce_Sum_f32_RING_LL"
+        ],
+        "rs": [
+          "ncclDevKernel_ReduceScatter_Sum_f32_RING_LL"
+        ]
+      },
+      "totals": {
+        "gemm_ns": 34764066,
+        "target_overlap_ns": 6115393,
+        "other_overlap_ns": 0,
+        "early": 768,
+        "early_flops": 3298534883328,
+        "early_gemm_ns": 34764066,
+        "total_flops": 3298534883328,
+        "positive": 153,
+        "positive_flops": 608415252480,
+        "positive_with_other_nccl": 0,
+        "jobs": 768,
+        "expected_jobs": 768,
+        "matched_jobs": 768,
+        "early_with_target": 768
+      },
+      "nccl_kernel_sums_ns": {
+        "p2p": 3505929728,
+        "ag": 252865381,
+        "dispatch": 330020809,
+        "dispatch_probability": 233514891,
+        "combine": 447483737,
+        "ar": 12789847,
+        "rs": 309900369
+      },
+      "dispatch_host_gap": {
+        "n": 1024,
+        "median_ns": 1273088.0
+      },
+      "trace_errors": [],
+      "notices": [
+        "Installed CUDA driver version (12.9) is not supported by this build of Nsight Systems. CUDA trace will be collected using libraries for driver version 12.8"
+      ],
+      "paired": {
+        "n": 153,
+        "gemm_ratio_median": 1.0767369923857868,
+        "comm_n": 153,
+        "comm_ratio_median": 1.6849753543249344,
+        "clean_n": 153,
+        "clean_gemm_ratio_median": 1.0767369923857868
+      }
+    },
+    "verify": {
+      "passed": true,
+      "mismatch_count": 0,
+      "examples": [],
+      "paired_rank_steps": 24,
+      "jobs": {
+        "0/early": 576,
+        "1/early": 576
+      },
+      "flops": {
+        "0/early": 2473901162496,
+        "1/early": 2473901162496
+      }
+    },
+    "metrics": {
+      "median_ms": {
+        "n": 3,
+        "mean": 1030.517216,
+        "median": 1033.6589935000002,
+        "sd": 6.175325917980014,
+        "minimum": 1023.4027205,
+        "maximum": 1034.489934
+      },
+      "tokens_s": {
+        "n": 3,
+        "mean": 15899.194420635575,
+        "median": 15850.488510261288,
+        "sd": 95.5992676736119,
+        "minimum": 15837.756812817863,
+        "maximum": 16009.337938827572
+      },
+      "allocated_gib": {
+        "n": 3,
+        "mean": 3.15283203125,
+        "median": 3.152008056640625,
+        "sd": 0.0020650728968160605,
+        "minimum": 3.15130615234375,
+        "maximum": 3.155181884765625
+      },
+      "reserved_gib": {
+        "n": 3,
+        "mean": 3.3821614583333335,
+        "median": 3.38671875,
+        "sd": 0.00963453684046142,
+        "minimum": 3.37109375,
+        "maximum": 3.388671875
+      }
+    },
+    "step_delta_pct": {
+      "n": 3,
+      "mean": 7.941644416181778,
+      "median": 7.454064660498427,
+      "sd": 0.884369067213988,
+      "minimum": 7.408383373278382,
+      "maximum": 8.962485214768524
+    },
+    "near_noise": false
+  },
+  "combine": {
+    "launches": {
+      "r1": {
+        "steps": 12,
+        "median_ms": 1003.8950385,
+        "step_ms": [
+          1011.974803,
+          1090.630803,
+          995.511361,
+          984.157958,
+          990.304695,
+          1004.077934,
+          1046.075881,
+          1101.061917,
+          1003.712143,
+          1123.807787,
+          1000.210421,
+          998.180097
+        ],
+        "tokens_s": 16320.431291781904,
+        "allocated_gib": 3.1528844833374023,
+        "reserved_gib": 3.37890625,
+        "jobs": {
+          "0/early": 2304,
+          "1/early": 2304
+        },
+        "flops": {
+          "0/early": 9895604649984,
+          "1/early": 9895604649984
+        },
+        "early_layers": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7,
+          9,
+          10,
+          11,
+          13,
+          14,
+          15,
+          17,
+          18,
+          19,
+          21,
+          22,
+          23,
+          25,
+          26,
+          27,
+          29,
+          30,
+          31
+        ],
+        "workload_sha256": "24e5d232e6118205768b284a87968ac6d8d2d17f82249858e26a439f18297965"
+      },
+      "r2": {
+        "steps": 12,
+        "median_ms": 1026.6324805,
+        "step_ms": [
+          1033.845665,
+          1047.398878,
+          1022.915781,
+          1119.550535,
+          1029.224639,
+          1024.040322,
+          1079.543905,
+          994.269326,
+          1015.657239,
+          1002.430246,
+          1020.747418,
+          1051.048519
+        ],
+        "tokens_s": 15958.972963743086,
+        "allocated_gib": 3.1526498794555664,
+        "reserved_gib": 3.388671875,
+        "jobs": {
+          "0/early": 2304,
+          "1/early": 2304
+        },
+        "flops": {
+          "0/early": 9895604649984,
+          "1/early": 9895604649984
+        },
+        "early_layers": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7,
+          9,
+          10,
+          11,
+          13,
+          14,
+          15,
+          17,
+          18,
+          19,
+          21,
+          22,
+          23,
+          25,
+          26,
+          27,
+          29,
+          30,
+          31
+        ],
+        "workload_sha256": "24e5d232e6118205768b284a87968ac6d8d2d17f82249858e26a439f18297965"
+      },
+      "r3": {
+        "steps": 12,
+        "median_ms": 1022.051603,
+        "step_ms": [
+          1047.67429,
+          1023.165861,
+          1020.937345,
+          1016.488356,
+          1005.027574,
+          1076.568548,
+          990.911748,
+          1003.577811,
+          1027.786838,
+          1077.840995,
+          1025.702342,
+          1017.358893
+        ],
+        "tokens_s": 16030.501739744348,
+        "allocated_gib": 3.1593542098999023,
+        "reserved_gib": 3.3984375,
+        "jobs": {
+          "0/early": 2304,
+          "1/early": 2304
+        },
+        "flops": {
+          "0/early": 9895604649984,
+          "1/early": 9895604649984
+        },
+        "early_layers": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7,
+          9,
+          10,
+          11,
+          13,
+          14,
+          15,
+          17,
+          18,
+          19,
+          21,
+          22,
+          23,
+          25,
+          26,
+          27,
+          29,
+          30,
+          31
+        ],
+        "workload_sha256": "24e5d232e6118205768b284a87968ac6d8d2d17f82249858e26a439f18297965"
+      }
+    },
+    "comparisons": {
+      "r1": {
+        "same_workload": true,
+        "step_pct": 5.824937409336939,
+        "tokens_pct": -5.5043145329779275,
+        "allocated_pct": 7.177970226855734,
+        "reserved_pct": 8.057464084946918
+      },
+      "r2": {
+        "same_workload": true,
+        "step_pct": 6.592564533357503,
+        "tokens_pct": -6.184825894956669,
+        "allocated_pct": 6.967564407016047,
+        "reserved_pct": 8.437500000000009
+      },
+      "r3": {
+        "same_workload": true,
+        "step_pct": 7.312201575418875,
+        "tokens_pct": -6.813951692417641,
+        "allocated_pct": 7.285297307555427,
+        "reserved_pct": 9.090909090909083
+      }
+    },
+    "trace": {
+      "case": "combine",
+      "complete": true,
+      "sites": {
+        "p2p": 80,
+        "ag": 584,
+        "dispatch": 1024,
+        "dispatch_probability": 1024,
+        "combine": 1024,
+        "ar": 96,
+        "rs": 584
+      },
+      "absent_windows": {},
+      "kernel_names": {
+        "p2p": [
+          "ncclDevKernel_SendRecv"
+        ],
+        "ag": [
+          "ncclDevKernel_AllGather_RING_LL"
+        ],
+        "dispatch": [
+          "ncclDevKernel_SendRecv"
+        ],
+        "dispatch_probability": [
+          "ncclDevKernel_SendRecv"
+        ],
+        "combine": [
+          "ncclDevKernel_SendRecv"
+        ],
+        "ar": [
+          "ncclDevKernel_AllReduce_Sum_f32_RING_LL"
+        ],
+        "rs": [
+          "ncclDevKernel_ReduceScatter_Sum_f32_RING_LL"
+        ]
+      },
+      "totals": {
+        "gemm_ns": 34417228,
+        "target_overlap_ns": 7694859,
+        "other_overlap_ns": 811278,
+        "early": 768,
+        "early_flops": 3298534883328,
+        "early_gemm_ns": 34417228,
+        "positive": 201,
+        "positive_flops": 785832214528,
+        "positive_with_other_nccl": 32,
+        "total_flops": 3298534883328,
+        "jobs": 768,
+        "expected_jobs": 768,
+        "matched_jobs": 768,
+        "early_with_target": 768
+      },
+      "nccl_kernel_sums_ns": {
+        "p2p": 3885732029,
+        "ag": 364880922,
+        "dispatch": 364020174,
+        "dispatch_probability": 77842762,
+        "combine": 489752326,
+        "ar": 12801901,
+        "rs": 435598907
+      },
+      "dispatch_host_gap": {
+        "n": 1024,
+        "median_ns": 33599.5
+      },
+      "trace_errors": [],
+      "notices": [
+        "Installed CUDA driver version (12.9) is not supported by this build of Nsight Systems. CUDA trace will be collected using libraries for driver version 12.8"
+      ],
+      "paired": {
+        "n": 201,
+        "gemm_ratio_median": 0.985291871249318,
+        "comm_n": 201,
+        "comm_ratio_median": 1.925986842105263,
+        "clean_n": 169,
+        "clean_gemm_ratio_median": 0.9977743964753707
+      }
+    },
+    "verify": {
+      "passed": true,
+      "mismatch_count": 0,
+      "examples": [],
+      "paired_rank_steps": 24,
+      "jobs": {
+        "0/early": 576,
+        "1/early": 576
+      },
+      "flops": {
+        "0/early": 2473901162496,
+        "1/early": 2473901162496
+      }
+    },
+    "metrics": {
+      "median_ms": {
+        "n": 3,
+        "mean": 1017.526374,
+        "median": 1022.051603,
+        "sd": 12.025227245365068,
+        "minimum": 1003.8950385,
+        "maximum": 1026.6324805
+      },
+      "tokens_s": {
+        "n": 3,
+        "mean": 16103.301998423112,
+        "median": 16030.501739744348,
+        "sd": 191.4103941141278,
+        "minimum": 15958.972963743086,
+        "maximum": 16320.431291781904
+      },
+      "allocated_gib": {
+        "n": 3,
+        "mean": 3.1549628575642905,
+        "median": 3.1528844833374023,
+        "sd": 0.0038048313033506114,
+        "minimum": 3.1526498794555664,
+        "maximum": 3.1593542098999023
+      },
+      "reserved_gib": {
+        "n": 3,
+        "mean": 3.388671875,
+        "median": 3.388671875,
+        "sd": 0.009765625,
+        "minimum": 3.37890625,
+        "maximum": 3.3984375
+      }
+    },
+    "step_delta_pct": {
+      "n": 3,
+      "mean": 6.576567839371106,
+      "median": 6.592564533357503,
+      "sd": 0.7437611146004611,
+      "minimum": 5.824937409336939,
+      "maximum": 7.312201575418875
+    },
+    "near_noise": false
+  },
+  "p2p": {
+    "launches": {
+      "r1": {
+        "steps": 12,
+        "median_ms": 945.6281805000001,
+        "step_ms": [
+          952.583756,
+          967.454878,
+          1048.451014,
+          949.00521,
+          938.697777,
+          940.635173,
+          983.147547,
+          931.67354,
+          942.251151,
+          934.129206,
+          931.19995,
+          987.24532
+        ],
+        "tokens_s": 17326.048797886895,
+        "allocated_gib": 2.952882766723633,
+        "reserved_gib": 3.154296875,
+        "jobs": {
+          "0/early": 240,
+          "0/ondemand": 2064,
+          "1/ondemand": 2304
+        },
+        "flops": {
+          "0/early": 1030792151040,
+          "0/ondemand": 8864812498944,
+          "1/ondemand": 9895604649984
+        },
+        "early_layers": [
+          1,
+          2
+        ],
+        "workload_sha256": "24e5d232e6118205768b284a87968ac6d8d2d17f82249858e26a439f18297965"
+      },
+      "r2": {
+        "steps": 12,
+        "median_ms": 974.1793935000001,
+        "step_ms": [
+          987.939399,
+          990.359854,
+          965.72078,
+          1018.393384,
+          989.636947,
+          982.638007,
+          945.193114,
+          936.925025,
+          964.769689,
+          934.513409,
+          936.671056,
+          1001.933551
+        ],
+        "tokens_s": 16818.25761181018,
+        "allocated_gib": 2.956088066101074,
+        "reserved_gib": 3.154296875,
+        "jobs": {
+          "0/early": 240,
+          "0/ondemand": 2064,
+          "1/ondemand": 2304
+        },
+        "flops": {
+          "0/early": 1030792151040,
+          "0/ondemand": 8864812498944,
+          "1/ondemand": 9895604649984
+        },
+        "early_layers": [
+          1,
+          2
+        ],
+        "workload_sha256": "24e5d232e6118205768b284a87968ac6d8d2d17f82249858e26a439f18297965"
+      },
+      "r3": {
+        "steps": 12,
+        "median_ms": 953.5651330000001,
+        "step_ms": [
+          977.115416,
+          969.890151,
+          945.415853,
+          946.573683,
+          1001.77315,
+          936.746577,
+          960.556583,
+          937.479911,
+          929.962221,
+          935.054821,
+          967.688948,
+          961.775311
+        ],
+        "tokens_s": 17181.836282598222,
+        "allocated_gib": 2.950974464416504,
+        "reserved_gib": 3.162109375,
+        "jobs": {
+          "0/early": 240,
+          "0/ondemand": 2064,
+          "1/ondemand": 2304
+        },
+        "flops": {
+          "0/early": 1030792151040,
+          "0/ondemand": 8864812498944,
+          "1/ondemand": 9895604649984
+        },
+        "early_layers": [
+          1,
+          2
+        ],
+        "workload_sha256": "24e5d232e6118205768b284a87968ac6d8d2d17f82249858e26a439f18297965"
+      },
+      "r4": {
+        "steps": 12,
+        "median_ms": 943.7704175,
+        "step_ms": [
+          952.288263,
+          955.781222,
+          935.251333,
+          935.984493,
+          958.967285,
+          962.291466,
+          948.015807,
+          919.537665,
+          939.525028,
+          930.343265,
+          925.942053,
+          953.357776
+        ],
+        "tokens_s": 17360.154224160135,
+        "allocated_gib": 2.9583120346069336,
+        "reserved_gib": 3.15234375,
+        "jobs": {
+          "0/early": 240,
+          "0/ondemand": 2064,
+          "1/ondemand": 2304
+        },
+        "flops": {
+          "0/early": 1030792151040,
+          "0/ondemand": 8864812498944,
+          "1/ondemand": 9895604649984
+        },
+        "early_layers": [
+          1,
+          2
+        ],
+        "workload_sha256": "24e5d232e6118205768b284a87968ac6d8d2d17f82249858e26a439f18297965"
+      }
+    },
+    "comparisons": {
+      "r1": {
+        "same_workload": true,
+        "step_pct": -0.3172252315920998,
+        "tokens_pct": 0.31823475252279465,
+        "allocated_pct": 0.3791870358330396,
+        "reserved_pct": 0.8744534665833914
+      },
+      "r2": {
+        "same_workload": true,
+        "step_pct": 1.146497740011676,
+        "tokens_pct": -1.133502163326161,
+        "allocated_pct": 0.298337174721075,
+        "reserved_pct": 0.9374999999999911
+      },
+      "r3": {
+        "same_workload": true,
+        "step_pct": 0.12133777533649415,
+        "tokens_pct": -0.12119072520662133,
+        "allocated_pct": 0.20914140297028094,
+        "reserved_pct": 1.5047021943573657
+      },
+      "r4": {
+        "same_workload": true,
+        "step_pct": -0.2816126862703827,
+        "tokens_pct": 0.28240798297749503,
+        "allocated_pct": 0.5238427013626756,
+        "reserved_pct": 1.1912225705329238
+      }
+    },
+    "trace": {
+      "case": "p2p",
+      "complete": true,
+      "sites": {
+        "ag": 584,
+        "p2p": 80,
+        "dispatch": 1024,
+        "dispatch_probability": 1024,
+        "combine": 1024,
+        "ar": 96,
+        "rs": 584
+      },
+      "absent_windows": {},
+      "kernel_names": {
+        "ag": [
+          "ncclDevKernel_AllGather_RING_LL"
+        ],
+        "p2p": [
+          "ncclDevKernel_SendRecv"
+        ],
+        "dispatch": [
+          "ncclDevKernel_SendRecv"
+        ],
+        "dispatch_probability": [
+          "ncclDevKernel_SendRecv"
+        ],
+        "combine": [
+          "ncclDevKernel_SendRecv"
+        ],
+        "ar": [
+          "ncclDevKernel_AllReduce_Sum_f32_RING_LL"
+        ],
+        "rs": [
+          "ncclDevKernel_ReduceScatter_Sum_f32_RING_LL"
+        ]
+      },
+      "totals": {
+        "gemm_ns": 34891553,
+        "target_overlap_ns": 1235783,
+        "other_overlap_ns": 0,
+        "early": 40,
+        "early_flops": 171798691840,
+        "early_gemm_ns": 1887066,
+        "positive": 29,
+        "positive_flops": 124575023104,
+        "positive_with_other_nccl": 0,
+        "total_flops": 3298534883328,
+        "jobs": 768,
+        "expected_jobs": 768,
+        "matched_jobs": 768,
+        "early_with_target": 40
+      },
+      "nccl_kernel_sums_ns": {
+        "ag": 299138598,
+        "p2p": 3559228440,
+        "dispatch": 306123786,
+        "dispatch_probability": 76265127,
+        "combine": 595054927,
+        "ar": 9771921,
+        "rs": 316129662
+      },
+      "dispatch_host_gap": {
+        "n": 1024,
+        "median_ns": 33715.0
+      },
+      "trace_errors": [],
+      "notices": [
+        "Installed CUDA driver version (12.9) is not supported by this build of Nsight Systems. CUDA trace will be collected using libraries for driver version 12.8"
+      ],
+      "paired": {
+        "n": 29,
+        "gemm_ratio_median": 0.9500158763759525,
+        "comm_n": 29,
+        "comm_ratio_median": 1.239730295032259,
+        "clean_n": 29,
+        "clean_gemm_ratio_median": 0.9500158763759525
+      }
+    },
+    "verify": {
+      "passed": true,
+      "mismatch_count": 0,
+      "examples": [],
+      "paired_rank_steps": 24,
+      "jobs": {
+        "0/early": 60,
+        "0/ondemand": 516,
+        "1/ondemand": 576
+      },
+      "flops": {
+        "0/early": 257698037760,
+        "0/ondemand": 2216203124736,
+        "1/ondemand": 2473901162496
+      }
+    },
+    "metrics": {
+      "median_ms": {
+        "n": 4,
+        "mean": 954.2857811250001,
+        "median": 949.5966567500001,
+        "sd": 13.926019625085424,
+        "minimum": 943.7704175,
+        "maximum": 974.1793935000001
+      },
+      "tokens_s": {
+        "n": 4,
+        "mean": 17171.57422911386,
+        "median": 17253.94254024256,
+        "sd": 247.89967643780145,
+        "minimum": 16818.25761181018,
+        "maximum": 17360.154224160135
+      },
+      "allocated_gib": {
+        "n": 4,
+        "mean": 2.954564332962036,
+        "median": 2.9544854164123535,
+        "sd": 0.003270160622278848,
+        "minimum": 2.950974464416504,
+        "maximum": 2.9583120346069336
+      },
+      "reserved_gib": {
+        "n": 4,
+        "mean": 3.15576171875,
+        "median": 3.154296875,
+        "sd": 0.004330773012906924,
+        "minimum": 3.15234375,
+        "maximum": 3.162109375
+      }
+    },
+    "step_delta_pct": {
+      "n": 4,
+      "mean": 0.16724939937142191,
+      "median": -0.08013745546694429,
+      "sd": 0.6824534245016693,
+      "minimum": -0.3172252315920998,
+      "maximum": 1.146497740011676
+    },
+    "near_noise": true
+  }
+}

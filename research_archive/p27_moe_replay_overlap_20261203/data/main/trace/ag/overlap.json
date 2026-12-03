@@ -1,0 +1,500 @@
+{
+  "case": "ag",
+  "complete": true,
+  "sites": {
+    "ag": 584,
+    "p2p": 80,
+    "dispatch": 1024,
+    "dispatch_probability": 1024,
+    "combine": 1024,
+    "ar": 96,
+    "rs": 584
+  },
+  "absent_windows": {},
+  "kernel_names": {
+    "ag": [
+      "ncclDevKernel_AllGather_RING_LL"
+    ],
+    "p2p": [
+      "ncclDevKernel_SendRecv"
+    ],
+    "dispatch": [
+      "ncclDevKernel_SendRecv"
+    ],
+    "dispatch_probability": [
+      "ncclDevKernel_SendRecv"
+    ],
+    "combine": [
+      "ncclDevKernel_SendRecv"
+    ],
+    "ar": [
+      "ncclDevKernel_AllReduce_Sum_f32_RING_LL"
+    ],
+    "rs": [
+      "ncclDevKernel_ReduceScatter_Sum_f32_RING_LL"
+    ]
+  },
+  "totals": {
+    "gemm_ns": 35023021,
+    "target_overlap_ns": 1951734,
+    "other_overlap_ns": 0,
+    "early": 96,
+    "early_flops": 412316860416,
+    "early_gemm_ns": 4401831,
+    "total_flops": 3298534883328,
+    "positive": 42,
+    "positive_flops": 179660914688,
+    "positive_with_other_nccl": 0,
+    "jobs": 768,
+    "expected_jobs": 768,
+    "matched_jobs": 768,
+    "early_with_target": 96
+  },
+  "nccl_kernel_sums_ns": {
+    "ag": 271805745,
+    "p2p": 3746192965,
+    "dispatch": 379324003,
+    "dispatch_probability": 80379268,
+    "combine": 745734492,
+    "ar": 14588949,
+    "rs": 691393158
+  },
+  "dispatch_host_gap": {
+    "n": 1024,
+    "median_ns": 33232.5
+  },
+  "trace_errors": [],
+  "notices": [
+    "Installed CUDA driver version (12.9) is not supported by this build of Nsight Systems. CUDA trace will be collected using libraries for driver version 12.8"
+  ],
+  "paired": {
+    "n": 42,
+    "gemm_ratio_median": 0.991371615449333,
+    "comm_n": 42,
+    "comm_ratio_median": 3.009762288737264,
+    "clean_n": 42,
+    "clean_gemm_ratio_median": 0.991371615449333,
+    "sample": [
+      {
+        "rank": 3,
+        "step": 1,
+        "layer": 2,
+        "mb": 0,
+        "ratio": 1.0895949965010496,
+        "overlap_ns": 49825,
+        "other_ns": 0,
+        "baseline_other_ns": 0
+      },
+      {
+        "rank": 2,
+        "step": 1,
+        "layer": 2,
+        "mb": 0,
+        "ratio": 1.0523782280179133,
+        "overlap_ns": 53344,
+        "other_ns": 0,
+        "baseline_other_ns": 0
+      },
+      {
+        "rank": 1,
+        "step": 1,
+        "layer": 5,
+        "mb": 0,
+        "ratio": 0.9070587421934413,
+        "overlap_ns": 39360,
+        "other_ns": 0,
+        "baseline_other_ns": 0
+      },
+      {
+        "rank": 0,
+        "step": 1,
+        "layer": 5,
+        "mb": 0,
+        "ratio": 1.0078918098197418,
+        "overlap_ns": 57088,
+        "other_ns": 0,
+        "baseline_other_ns": 0
+      },
+      {
+        "rank": 1,
+        "step": 1,
+        "layer": 6,
+        "mb": 0,
+        "ratio": 0.9919893190921228,
+        "overlap_ns": 47552,
+        "other_ns": 0,
+        "baseline_other_ns": 0
+      },
+      {
+        "rank": 0,
+        "step": 1,
+        "layer": 6,
+        "mb": 0,
+        "ratio": 0.933444014794889,
+        "overlap_ns": 44417,
+        "other_ns": 0,
+        "baseline_other_ns": 0
+      },
+      {
+        "rank": 1,
+        "step": 1,
+        "layer": 7,
+        "mb": 0,
+        "ratio": 0.9119601328903655,
+        "overlap_ns": 35136,
+        "other_ns": 0,
+        "baseline_other_ns": 0
+      },
+      {
+        "rank": 0,
+        "step": 1,
+        "layer": 7,
+        "mb": 0,
+        "ratio": 0.9725941118521988,
+        "overlap_ns": 60224,
+        "other_ns": 0,
+        "baseline_other_ns": 0
+      },
+      {
+        "rank": 3,
+        "step": 1,
+        "layer": 9,
+        "mb": 0,
+        "ratio": 1.1435233291938058,
+        "overlap_ns": 45120,
+        "other_ns": 0,
+        "baseline_other_ns": 0
+      },
+      {
+        "rank": 2,
+        "step": 1,
+        "layer": 10,
+        "mb": 0,
+        "ratio": 0.896780303030303,
+        "overlap_ns": 30304,
+        "other_ns": 0,
+        "baseline_other_ns": 0
+      },
+      {
+        "rank": 3,
+        "step": 1,
+        "layer": 10,
+        "mb": 0,
+        "ratio": 1.1518631908842232,
+        "overlap_ns": 63584,
+        "other_ns": 0,
+        "baseline_other_ns": 0
+      },
+      {
+        "rank": 2,
+        "step": 1,
+        "layer": 11,
+        "mb": 0,
+        "ratio": 1.0203840203840204,
+        "overlap_ns": 56065,
+        "other_ns": 0,
+        "baseline_other_ns": 0
+      },
+      {
+        "rank": 3,
+        "step": 1,
+        "layer": 11,
+        "mb": 0,
+        "ratio": 0.9650852569307505,
+        "overlap_ns": 41600,
+        "other_ns": 0,
+        "baseline_other_ns": 0
+      },
+      {
+        "rank": 3,
+        "step": 1,
+        "layer": 13,
+        "mb": 0,
+        "ratio": 1.0214278881413221,
+        "overlap_ns": 32033,
+        "other_ns": 0,
+        "baseline_other_ns": 0
+      },
+      {
+        "rank": 2,
+        "step": 1,
+        "layer": 13,
+        "mb": 0,
+        "ratio": 1.3604894576688176,
+        "overlap_ns": 63041,
+        "other_ns": 0,
+        "baseline_other_ns": 0
+      },
+      {
+        "rank": 3,
+        "step": 1,
+        "layer": 14,
+        "mb": 0,
+        "ratio": 1.06775956284153,
+        "overlap_ns": 31264,
+        "other_ns": 0,
+        "baseline_other_ns": 0
+      },
+      {
+        "rank": 2,
+        "step": 1,
+        "layer": 14,
+        "mb": 0,
+        "ratio": 1.1287487073422957,
+        "overlap_ns": 69856,
+        "other_ns": 0,
+        "baseline_other_ns": 0
+      },
+      {
+        "rank": 3,
+        "step": 1,
+        "layer": 15,
+        "mb": 0,
+        "ratio": 1.0580272698612863,
+        "overlap_ns": 53697,
+        "other_ns": 0,
+        "baseline_other_ns": 0
+      },
+      {
+        "rank": 2,
+        "step": 1,
+        "layer": 15,
+        "mb": 0,
+        "ratio": 0.7667532598552297,
+        "overlap_ns": 30401,
+        "other_ns": 0,
+        "baseline_other_ns": 0
+      },
+      {
+        "rank": 2,
+        "step": 2,
+        "layer": 1,
+        "mb": 0,
+        "ratio": 1.0426251691474966,
+        "overlap_ns": 49312,
+        "other_ns": 0,
+        "baseline_other_ns": 0
+      },
+      {
+        "rank": 3,
+        "step": 2,
+        "layer": 2,
+        "mb": 0,
+        "ratio": 0.9595965871438038,
+        "overlap_ns": 46337,
+        "other_ns": 0,
+        "baseline_other_ns": 0
+      },
+      {
+        "rank": 2,
+        "step": 2,
+        "layer": 2,
+        "mb": 0,
+        "ratio": 0.9142857142857143,
+        "overlap_ns": 47456,
+        "other_ns": 0,
+        "baseline_other_ns": 0
+      },
+      {
+        "rank": 3,
+        "step": 2,
+        "layer": 3,
+        "mb": 0,
+        "ratio": 0.9418566043631961,
+        "overlap_ns": 48224,
+        "other_ns": 0,
+        "baseline_other_ns": 0
+      },
+      {
+        "rank": 2,
+        "step": 2,
+        "layer": 3,
+        "mb": 0,
+        "ratio": 0.8500155520995334,
+        "overlap_ns": 40992,
+        "other_ns": 0,
+        "baseline_other_ns": 0
+      },
+      {
+        "rank": 3,
+        "step": 2,
+        "layer": 5,
+        "mb": 0,
+        "ratio": 0.9978479678988544,
+        "overlap_ns": 44513,
+        "other_ns": 0,
+        "baseline_other_ns": 0
+      },
+      {
+        "rank": 2,
+        "step": 2,
+        "layer": 5,
+        "mb": 0,
+        "ratio": 0.8807544233289646,
+        "overlap_ns": 43009,
+        "other_ns": 0,
+        "baseline_other_ns": 0
+      },
+      {
+        "rank": 3,
+        "step": 2,
+        "layer": 6,
+        "mb": 0,
+        "ratio": 0.8967451328583494,
+        "overlap_ns": 41409,
+        "other_ns": 0,
+        "baseline_other_ns": 0
+      },
+      {
+        "rank": 2,
+        "step": 2,
+        "layer": 6,
+        "mb": 0,
+        "ratio": 0.9811447264156694,
+        "overlap_ns": 48289,
+        "other_ns": 0,
+        "baseline_other_ns": 0
+      },
+      {
+        "rank": 3,
+        "step": 2,
+        "layer": 7,
+        "mb": 0,
+        "ratio": 0.9752451823812801,
+        "overlap_ns": 45345,
+        "other_ns": 0,
+        "baseline_other_ns": 0
+      },
+      {
+        "rank": 2,
+        "step": 2,
+        "layer": 7,
+        "mb": 0,
+        "ratio": 1.0665205504214024,
+        "overlap_ns": 47201,
+        "other_ns": 0,
+        "baseline_other_ns": 0
+      },
+      {
+        "rank": 3,
+        "step": 2,
+        "layer": 9,
+        "mb": 0,
+        "ratio": 1.0525837195068637,
+        "overlap_ns": 60192,
+        "other_ns": 0,
+        "baseline_other_ns": 0
+      },
+      {
+        "rank": 2,
+        "step": 2,
+        "layer": 9,
+        "mb": 0,
+        "ratio": 0.9527896995708155,
+        "overlap_ns": 35520,
+        "other_ns": 0,
+        "baseline_other_ns": 0
+      },
+      {
+        "rank": 3,
+        "step": 2,
+        "layer": 10,
+        "mb": 0,
+        "ratio": 0.966493705935733,
+        "overlap_ns": 41537,
+        "other_ns": 0,
+        "baseline_other_ns": 0
+      },
+      {
+        "rank": 2,
+        "step": 2,
+        "layer": 10,
+        "mb": 0,
+        "ratio": 1.1244980755227296,
+        "overlap_ns": 54049,
+        "other_ns": 0,
+        "baseline_other_ns": 0
+      },
+      {
+        "rank": 3,
+        "step": 2,
+        "layer": 11,
+        "mb": 0,
+        "ratio": 0.9907539118065434,
+        "overlap_ns": 44576,
+        "other_ns": 0,
+        "baseline_other_ns": 0
+      },
+      {
+        "rank": 2,
+        "step": 2,
+        "layer": 11,
+        "mb": 0,
+        "ratio": 1.001245305780943,
+        "overlap_ns": 51457,
+        "other_ns": 0,
+        "baseline_other_ns": 0
+      },
+      {
+        "rank": 3,
+        "step": 2,
+        "layer": 13,
+        "mb": 0,
+        "ratio": 0.8593947036569988,
+        "overlap_ns": 43616,
+        "other_ns": 0,
+        "baseline_other_ns": 0
+      },
+      {
+        "rank": 2,
+        "step": 2,
+        "layer": 13,
+        "mb": 0,
+        "ratio": 0.8944661458333333,
+        "overlap_ns": 41217,
+        "other_ns": 0,
+        "baseline_other_ns": 0
+      },
+      {
+        "rank": 3,
+        "step": 2,
+        "layer": 14,
+        "mb": 0,
+        "ratio": 0.8062498436288124,
+        "overlap_ns": 32225,
+        "other_ns": 0,
+        "baseline_other_ns": 0
+      },
+      {
+        "rank": 2,
+        "step": 2,
+        "layer": 14,
+        "mb": 0,
+        "ratio": 0.9992862400463944,
+        "overlap_ns": 44801,
+        "other_ns": 0,
+        "baseline_other_ns": 0
+      },
+      {
+        "rank": 3,
+        "step": 2,
+        "layer": 15,
+        "mb": 0,
+        "ratio": 1.1370255235602094,
+        "overlap_ns": 41697,
+        "other_ns": 0,
+        "baseline_other_ns": 0
+      },
+      {
+        "rank": 2,
+        "step": 2,
+        "layer": 15,
+        "mb": 0,
+        "ratio": 1.041311487859055,
+        "overlap_ns": 54849,
+        "other_ns": 0,
+        "baseline_other_ns": 0
+      }
+    ]
+  }
+}

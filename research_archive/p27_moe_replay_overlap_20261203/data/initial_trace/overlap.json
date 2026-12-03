@@ -1,0 +1,64 @@
+{
+  "case": "baseline",
+  "complete": true,
+  "sites": {
+    "p2p": 80,
+    "ag": 584,
+    "dispatch": 1024,
+    "dispatch_probability": 1024,
+    "combine": 1024,
+    "ar": 96,
+    "rs": 584
+  },
+  "absent_windows": {},
+  "kernel_names": {
+    "p2p": [
+      "ncclDevKernel_SendRecv"
+    ],
+    "ag": [
+      "ncclDevKernel_AllGather_RING_LL"
+    ],
+    "dispatch": [
+      "ncclDevKernel_SendRecv"
+    ],
+    "dispatch_probability": [
+      "ncclDevKernel_SendRecv"
+    ],
+    "combine": [
+      "ncclDevKernel_SendRecv"
+    ],
+    "ar": [
+      "ncclDevKernel_AllReduce_Sum_f32_RING_LL"
+    ],
+    "rs": [
+      "ncclDevKernel_ReduceScatter_Sum_f32_RING_LL"
+    ]
+  },
+  "totals": {
+    "gemm_ns": 35036086,
+    "target_overlap_ns": 0,
+    "other_overlap_ns": 0,
+    "total_flops": 3298534883328,
+    "jobs": 768,
+    "expected_jobs": 768,
+    "matched_jobs": 768,
+    "early_with_target": 0
+  },
+  "nccl_kernel_sums_ns": {
+    "p2p": 3196307423,
+    "ag": 346842658,
+    "dispatch": 307593468,
+    "dispatch_probability": 75314870,
+    "combine": 535394251,
+    "ar": 14675950,
+    "rs": 537750998
+  },
+  "dispatch_host_gap": {
+    "n": 1024,
+    "median_ns": 33244.5
+  },
+  "trace_errors": [],
+  "notices": [
+    "Installed CUDA driver version (12.9) is not supported by this build of Nsight Systems. CUDA trace will be collected using libraries for driver version 12.8"
+  ]
+}

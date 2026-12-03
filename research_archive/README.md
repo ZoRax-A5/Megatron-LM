@@ -72,3 +72,8 @@
 ## P24：原生重叠与高强度主动 Replay 下的 CTA 自适应能力
 
 [P24 实验报告](p24_nccl_cta_adaptive_overlap_20261202/EXPERIMENT_REPORT.md) 与 [实验设计](p24_nccl_cta_adaptive_overlap_20261202/DESIGN.md) 在 Qwen3-4B TP2/DP4 的原生训练重叠、三层 QKV 主动 Replay × DP RS 两种场景中比较 NCCL default、固定 8 CTA、固定 32 CTA。七个条件各完成三次无 Profiler 独立训练；正确性覆盖 8 rank 的完整梯度分片与更新参数哈希。固定 CTA 影响大型 AG/RS/AR 多种操作，未稳定改善 Step Time；主动 Replay 场景 cap8/32 中位步时分别慢 0.98%/2.31%。CTA 优化方向 **NO-GO**，保留 NCCL 默认自动调优。详细 trace 诊断、长 step 异常、显存/正确性统计和本地大型 Trace 路径见报告附录。
+
+
+## P27：32 层 MoE 中主动 Replay 与五种通信原语的性能
+
+[P27 实验报告](p27_moe_replay_overlap_20261203/EXPERIMENT_REPORT.md) 在同一 TP2/DP2/PP2/EP2、SP 开启配置下验证五种原语，分别测量 A2A Dispatch 和 Combine。24 层全 micro-batch 的固定 Expert FC1 负载通过八卡逐位正确性与真实 GPU 交叠检查。25 次无 Profiler 正式启动中，A2A 两路拥有最大的交叠比例，但配对中位步时分别慢 7.45% 和 6.59%，allocated 显存也增加。其它窗口未建立稳定步时收益。**正确性和并发 PASS，当前触发策略上线 NO-GO。**配置、逐 rank 数据、诊断区间及原始 Trace 清单随报告归档。
