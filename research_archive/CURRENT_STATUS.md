@@ -29,7 +29,8 @@
 P27 的关键数据：AG、RS、AR、A2A Dispatch、A2A Combine、P2P 的配对 Step Time 变化分别为 +2.12%、+1.59%、+0.91%、+7.45%、+6.59%、−0.08%。五种通信原语均未证明峰值 allocated 显存下降；Dispatch/Combine 的 allocated 分别增加 7.05%/7.18%。正值表示比基线更慢或显存更多，P2P 的 −0.08% 不构成稳定加速证据。
 
 P0–P2：[主动重计算 P0–P2 报告](proactive_recompute_qkv_20261119/EXPERIMENT_REPORT.md)  
-P8–P15：各阶段报告见本目录对应 proactive_p* 子目录。  
-P17–P20：各阶段报告见本目录对应 proactive_p17 至 proactive_p20 子目录。  
+P8：[P8 报告](proactive_cross_microbatch_20261119/EXPERIMENT_REPORT.md)。P9：[P9 报告](proactive_p9_20261119/EXPERIMENT_REPORT.md)。  
+P10–P15：[P10](proactive_p10_20261120/EXPERIMENT_REPORT.md)、[P11](proactive_p11_20261120/EXPERIMENT_REPORT.md)、[P12](proactive_p12_20261120/EXPERIMENT_REPORT.md)、[P13](proactive_p13_20261124/EXPERIMENT_REPORT.md)、[P14](proactive_p14_20261124/EXPERIMENT_REPORT.md)、[P15](proactive_p15_20261124/EXPERIMENT_REPORT.md)。  
+P17–P20：[P17](proactive_p17_moe_ep_20261124/EXPERIMENT_REPORT.md)、[P18](proactive_p18_moe_ep_20261127/EXPERIMENT_REPORT.md)、[P19](proactive_p19_moe_ep_20261130/EXPERIMENT_REPORT.md)、[P20](proactive_p20_moe_ep_dispatch_20261130/EXPERIMENT_REPORT.md)。  
 P21–P24：[P21](p21_gpu_resource_contention_20261201/EXPERIMENT_REPORT.md)、[P22](p22_megatron_nccl_cta_survey_20261201/EXPERIMENT_REPORT.md)、[P23](p23_nccl_cta_replay_training_20261201/EXPERIMENT_REPORT.md)、[P24](p24_nccl_cta_adaptive_overlap_20261202/EXPERIMENT_REPORT.md)。  
 P27：[P27 实验报告](p27_moe_replay_overlap_20261203/EXPERIMENT_REPORT.md)。
