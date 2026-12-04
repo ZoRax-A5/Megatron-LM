@@ -77,3 +77,5 @@
 ## P27：32 层 MoE 中主动 Replay 与五种通信原语的性能
 
 [P27 实验报告](p27_moe_replay_overlap_20261203/EXPERIMENT_REPORT.md) 在同一 TP2/DP2/PP2/EP2、SP 开启配置下验证五种原语，分别测量 A2A Dispatch 和 Combine。24 层全 micro-batch 的固定 Expert FC1 负载通过八卡逐位正确性与真实 GPU 交叠检查。25 次无 Profiler 正式启动中，A2A 两路拥有最大的交叠比例，但配对中位步时分别慢 7.45% 和 6.59%，allocated 显存也增加。其它窗口未建立稳定步时收益。**正确性和并发 PASS，当前触发策略上线 NO-GO。**配置、逐 rank 数据、诊断区间及原始 Trace 清单随报告归档。
+
+[P27 原生 BL 补测](p27_moe_replay_overlap_20261203/BASELINE_FOLLOWUP.md) 增加四轮无重计算 BL／按需 RO 对照，以及六条 CO 各一次同轮测量。RO 相对 BL 的配对中位步时增加 5.99%（53.2 ms/步），峰值 allocated 变化 −0.02%。六条 CO 在同轮对照中均慢于 BL。完整逐 rank 记录与配置已归档。

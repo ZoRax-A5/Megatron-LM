@@ -1,6 +1,7 @@
 """Audit complete rank/step digests and the fixed FC1 workload."""
 
 import argparse
+import gzip
 import json
 from collections import Counter
 from pathlib import Path
@@ -17,7 +18,13 @@ def load_run(folder):
     for rank in range(WORLD):
         if not (folder / f"complete.rank{rank}").exists():
             raise ValueError(f"Missing completion marker for rank {rank} in {folder}")
-        rows = [json.loads(x) for x in (folder / f"rank{rank}.jsonl").read_text().splitlines()]
+        sidecar = folder / f"rank{rank}.jsonl"
+        if sidecar.is_file():
+            with sidecar.open() as stream:
+                rows = [json.loads(line) for line in stream]
+        else:
+            with gzip.open(sidecar.with_suffix(".jsonl.gz"), "rt") as stream:
+                rows = [json.loads(line) for line in stream]
         if [row["step"] for row in rows] != list(range(steps)):
             raise ValueError(f"Incomplete step sequence on rank {rank} in {folder}")
         ranks[rank] = rows
@@ -28,6 +35,7 @@ def compare(baseline, active):
     a, b = load_run(baseline), load_run(active)
     if a[0]["steps"] != b[0]["steps"] or a[0]["warmup"] != b[0]["warmup"]:
         raise ValueError("Different training schedules")
+    native = b[0]["case"] == "bl"
     errors, counts, totals = [], Counter(), Counter()
     for rank, base_steps in a[1].items():
         for left, right in zip(base_steps, b[1][rank], strict=True):
@@ -42,8 +50,11 @@ def compare(baseline, active):
             check(left["loss"] == right["loss"], "reported loss")
             check(not left["skipped"] and not right["skipped"], "skipped optimizer")
             check(left["windows"] == right["windows"], "native window counts")
-            check([job[:4] for job in left["jobs"]] == [job[:4] for job in right["jobs"]],
-                  "FC1 layer/microbatch/tokens/FLOPs")
+            if native:
+                check(not right["jobs"], "BL must have zero FC1 replay")
+            else:
+                check([job[:4] for job in left["jobs"]] == [job[:4] for job in right["jobs"]],
+                      "FC1 layer/microbatch/tokens/FLOPs")
             check(all(job[4] == "ondemand" for job in left["jobs"]), "baseline timing")
             for layer, mb, tokens, flops, style, window in right["jobs"]:
                 counts[f"{right['stage']}/{style}"] += 1

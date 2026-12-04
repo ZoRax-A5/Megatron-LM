@@ -8,6 +8,8 @@
 - Combine 和 Dispatch 分别覆盖全量 Replay GEMM 时间的 22.36% 和 17.59%。DP AG、DP RS、TP AR 和 P2P 均有实际交叠，覆盖范围为 2.71%–5.74%。
 - 正式性能包含 25 次独立启动。AG 的配对中位步时慢 2.12%。RS、AR、P2P 已按噪声判据补测，仍未建立稳定步时收益。
 
+**原生基线补测。**四轮 BL／RO 对照表明，RO 的配对中位步时比无重计算 BL 增加 5.99%（53.2 ms/步），峰值 allocated 变化 −0.02%。六条 CO 各补一次同轮对照，步时均长于 BL 和 RO。
+
 ## 2. 实验环境与方法
 
 | 项目 | 配置 |
@@ -19,8 +21,10 @@
 | 训练 | 随机初始化，seed 42，mock tokens，Seq2048、MBS1、GBS8，共 4 个 micro-batch/rank/步 |
 | 优化器与通信 | AdamW Distributed Optimizer，原生异步梯度 RS 与参数 AG，首流水段配置 2M-element bucket。NCCL 默认算法、协议与 CTA |
 | 固定工作量 | 24 层 Expert FC1，两个物理 stage 各 12 层，所有 micro-batch 均纳入。每步共 384 个 rank-local FC1，约 1.649 TFLOP |
-| Baseline | 1.649 TFLOP | — | 选定 FC1 在反向按需执行 |
+| Recompute-Only（RO） | 1.649 TFLOP | — | 选定 FC1 在反向按需执行 |
 | 主动组 | 仅在对应的原生通信提交后尝试提前一个已就绪 FC1。余下 FC1 在反向按需执行 |
+
+本报告的性能对照以按需重计算组 RO 为参考。原生训练 BL 的补测与三组对照另见附录。
 
 原请求的 TP2、MoE 与 SP 关闭组合在 MoE 前向被拒绝。保留四个并行度，启用 SP，并以词表并行交叉熵中的原生 TP All-Reduce 作为 AR 目标。基线独立 NSYS 采集首先证实六条通信路径在同一个训练配置中出现。
 
@@ -42,7 +46,7 @@ PP 末段的原生汇报 Loss 在正确性运行中广播到对应首段。优�
 
 | 通信原语 | 每步 FC1 工作量 | 实际交叠比例 | 独立启动 | Step Time（ms） | 配对步时变化 | Tokens/s | Peak allocated（GiB）及变化 | Peak reserved（GiB）及变化 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Baseline | 4 | 952.7 ± 7.4 | 基线 | 17,199 ± 133 | 2.944 ± 0.002 · 基线 | 3.121 ± 0.006 · 基线 |
+| Recompute-Only（RO） | 4 | 952.7 ± 7.4 | 基线 | 17,199 ± 133 | 2.944 ± 0.002 · 基线 | 3.121 ± 0.006 · 基线 |
 | All-Gather | 1.649 TFLOP | 5.57% | 3 | 971.5 ± 17.2 | +2.12% | 16,868 ± 302 | 3.038 ± 0.001 · +3.16% | 3.258 ± 0.000 · +4.25% |
 | Reduce-Scatter | 1.649 TFLOP | 5.74% | 4 | 963.3 ± 7.9 | +1.59% | 17,010 ± 139 | 2.948 ± 0.003 · +0.15% | 3.234 ± 0.000 · +3.66% |
 | All-Reduce | 1.649 TFLOP | 2.71% | 4 | 961.3 ± 10.8 | +0.91% | 17,046 ± 193 | 2.944 ± 0.002 · +0.02% | 3.117 ± 0.005 · -0.06% |
@@ -108,6 +112,7 @@ NSYS 在 CUDA 12.9 驱动上使用其 12.8 trace 库。根据训练进程的实�
 
 | 证据 | 位置与字段 |
 |---|---|
+| BL／RO／CO 三组补测 | [原生基线补充报告](BASELINE_FOLLOWUP.md) |
 | 机器可读结果 | [summary.json](summary.json) 含 `verify`、`trace`、`launches`、`metrics` 和 `comparisons`。`workload_sha256` 比较逐 rank、逐步的 FC1 层号、micro-batch、token 和 FLOP 序列，附带 Loss 与原生窗口数 |
 | 无 SP 启动失败 | [preflight 日志](data/no_sp/train.log.gz) 与 [命令](data/no_sp/manifest.json)，原生 MoE forward 抛出 SP 约束错误 |
 | 基线原语识别 | [基线 NSYS 结果](data/initial_trace/overlap.json) 中的 `sites`、`kernel_names` 和 `trace_errors` |
@@ -115,7 +120,7 @@ NSYS 在 CUDA 12.9 驱动上使用其 12.8 trace 库。根据训练进程的实�
 | 正式测量 | [逐启动配置、rank 数据及温度和时钟快照](data/main/perf/)，字段 `elapsed_ns`、`allocated`、`reserved`，step 从零计数。[追加轮范围](data/main/extension.json) |
 | 独立 NSYS 诊断 | [逐路径关联及区间](data/main/trace/)，字段 `totals`、`paired`、`dispatch_host_gap`、`nccl_kernel_sums_ns`、`other_kernels` |
 | 完整 Trace | [本地二进制及 SQLite 路径、大小和 SHA-256](data/trace_manifest.json)，原始文件位于本目录的 `runs/`，分支同步压缩的关键区间与日志 |
-| 入口与分析 | [训练入口](entry.py)、[启动](run.py)、[套件](suite.py)、[全量对照](compare.py)、[版本校验](source_sha256.txt)、[结束后 GPU 进程](gpu_processes_after.csv)、[NSYS 分析](analyze_trace.py)、[补测](extend.py)、[归档](archive.py) |
+| 入口与分析 | [训练入口](entry.py)、[启动](run.py)、[套件](suite.py)、[全量对照](compare.py)、[原阶段版本校验](source_sha256.txt)（提交 45084b2e6）、[结束后 GPU 进程](gpu_processes_after.csv)、[NSYS 分析](analyze_trace.py)、[补测](extend.py)、[归档](archive.py) |
 
 从本目录启动，输出均写入独立目录。无 SP 预检的退出码为 1，后续合法配置单独启动。
 

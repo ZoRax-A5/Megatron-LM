@@ -13,7 +13,7 @@ HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[1]
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument("mode", choices=("preflight", "verify", "trace", "perf"))
-parser.add_argument("case", choices=("baseline", "ag", "rs", "ar", "dispatch", "combine", "p2p"))
+parser.add_argument("case", choices=("bl", "baseline", "ag", "rs", "ar", "dispatch", "combine", "p2p"))
 parser.add_argument("out", type=Path)
 parser.add_argument("--warmup", type=int, default=0)
 parser.add_argument("--steps", type=int, default=3, help="Measured steps after warmup")
@@ -42,10 +42,13 @@ command = [
     "--lr-decay-style", "cosine", "--log-interval", "1", "--num-experts", "8",
     "--moe-router-topk", "2", "--moe-token-dispatcher-type", "alltoall", "--moe-grouped-gemm",
     "--disable-bias-linear", "--mock-data", "--tokenizer-type", "NullTokenizer",
-    "--vocab-size", "1024", "--bf16", "--seed", "42", "--recompute-granularity", "selective",
-    "--recompute-modules", "moe_fc1", "--use-distributed-optimizer", "--overlap-grad-reduce",
+    "--vocab-size", "1024", "--bf16", "--seed", "42", "--use-distributed-optimizer",
+    "--overlap-grad-reduce",
     "--overlap-param-gather", "--ddp-bucket-size", "2000000", "--distributed-timeout-minutes", "3",
 ]
+if args.case != "bl":
+    index = command.index("--use-distributed-optimizer")
+    command[index:index] = ["--recompute-granularity", "selective", "--recompute-modules", "moe_fc1"]
 if not args.no_sp:
     command.append("--sequence-parallel")
 if args.mode == "trace":

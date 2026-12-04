@@ -35,6 +35,7 @@ warmup = int(os.environ["P27_WARMUP"])
 steps = int(os.environ["P27_STEPS"])
 verify = mode == "verify"
 trace = mode == "trace"
+recompute = case != "bl"
 # Three of each four layers on both physical stages.
 LAYERS = frozenset(i for i in range(1, 33) if i % 4 != 0)
 state = {}
@@ -192,13 +193,15 @@ def moe_forward(self, *args, **kwargs):
     layer = self.layer_number
     mb = state["forward"][layer]
     state["forward"][layer] += 1
-    self.experts.p17_proactive_fc1 = layer in LAYERS and torch.is_grad_enabled()
-    self.experts.p17_layer = layer
-    self.experts.p17_fc1_prefetch = register
+    if recompute:
+        self.experts.p17_proactive_fc1 = layer in LAYERS and torch.is_grad_enabled()
+        self.experts.p17_layer = layer
+        self.experts.p17_fc1_prefetch = register
     previous = state.get("moe")
     state["moe"] = (layer, mb)
     try:
-        with proactive_recompute_context(step=state["step"], microbatch=mb):
+        context = proactive_recompute_context(step=state["step"], microbatch=mb) if recompute else nullcontext()
+        with context:
             return old_moe(self, *args, **kwargs)
     finally:
         state["moe"] = previous
@@ -438,7 +441,7 @@ def train_step(*args, **kwargs):
             row["pipeline_loss"] = pipeline_loss.item()
             row["observed"] = {k: fingerprint(enumerate(v)) for k, v in state["observed"].items()}
         stage_layers = range(1 + stage * 16, 17 + stage * 16)
-        expected = {(l, mb) for l in stage_layers if l in LAYERS for mb in range(num_microbatches)}
+        expected = {(l, mb) for l in stage_layers if recompute and l in LAYERS for mb in range(num_microbatches)}
         assert len(row["jobs"]) == len(expected)
         assert {(job[0], job[1]) for job in row["jobs"]} == expected
         assert not state["handles"] and not ProactiveCheckpoint._cached_ids
@@ -458,6 +461,8 @@ args = gpt.parse_and_validate_args(
     extra_args_provider=gpt.add_modelopt_args if gpt.has_nvidia_modelopt else None,
     args_defaults={"tokenizer_type": "GPT2BPETokenizer"},
 )
+if not recompute and args.recompute_granularity is not None:
+    raise RuntimeError("BL requires native training with activation recomputation disabled")
 # Keep native NCCL algorithm selection. Enable PyTorch/TE deterministic paths directly.
 args.deterministic_mode = True
 torch.use_deterministic_algorithms(True)
